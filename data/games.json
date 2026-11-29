@@ -15487,7 +15487,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1795674947454,
+    "lastActiveTime": 1795928454808,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15536,9 +15536,7 @@
         "backupLimit": 5,
         "fee": "150",
         "label": "",
-        "list": [
-          "AddieWang"
-        ]
+        "list": []
       },
       {
         "title": "10-12",
@@ -15554,6 +15552,13 @@
       }
     ],
     "history": [
+      {
+        "time": "11/29 13:00",
+        "name": "AddieWang",
+        "operator": "AddieWang",
+        "action": "-1",
+        "section": "8-10"
+      },
       {
         "time": "11/26 14:35",
         "name": "Tank Lin",
