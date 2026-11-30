@@ -15787,14 +15787,15 @@
     "tag": "",
     "active": true,
     "startTime": 1795525910113,
-    "lastActiveTime": 1796022934119,
+    "lastActiveTime": 1796055293616,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
     "anonymous": [],
     "anonymousCount": 0,
     "levelMap": {
-      "憲": "派瑞-Perry"
+      "憲": "派瑞-Perry",
+      "ken": "老新手"
     },
     "paidMap": {
       "謝東霖 Tony": true,
@@ -15837,12 +15838,20 @@
           "Sharon",
           "海棠",
           "Sean",
-          "周則鼎"
+          "周則鼎",
+          "ken"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/01 00:14",
+        "name": "ken",
+        "operator": "Ken",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "11/30 15:15",
         "name": "Ong",
