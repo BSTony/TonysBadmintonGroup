@@ -15487,7 +15487,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1795928454808,
+    "lastActiveTime": 1796023047012,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15509,7 +15509,8 @@
       "King": "U1302ddcec82bfd0d9b9eba641676ea0a",
       "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1",
       "AddieWang": "Ua25db9888517a9033e5dad6f843ff9bc",
-      "Tank Lin": "Uf077846a21900f6e03afdf8e678bc1ab"
+      "Tank Lin": "Uf077846a21900f6e03afdf8e678bc1ab",
+      "Sammy Su": "U092196c10fe7e15591482c6b7942a147"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -15527,7 +15528,8 @@
           "林淑惠Sophia",
           "林淑惠Sophia2",
           "楊程鈞",
-          "Chris Chen"
+          "Chris Chen",
+          "Sammy Su"
         ]
       },
       {
@@ -15552,6 +15554,13 @@
       }
     ],
     "history": [
+      {
+        "time": "11/30 15:17",
+        "name": "Sammy Su",
+        "operator": "Sammy Su",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "11/29 13:00",
         "name": "AddieWang",
