@@ -15200,7 +15200,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795097675243,
-    "lastActiveTime": 1796023685920,
+    "lastActiveTime": 1796027662112,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15269,13 +15269,19 @@
           "allen",
           "win",
           "Tank Lin",
-          "賴柚子",
-          "楊程鈞"
+          "賴柚子"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "11/30 16:34",
+        "name": "楊程鈞",
+        "operator": "楊程鈞",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "11/30 15:28",
         "name": "king",
