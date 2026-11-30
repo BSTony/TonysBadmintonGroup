@@ -15200,7 +15200,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795097675243,
-    "lastActiveTime": 1796027662112,
+    "lastActiveTime": 1796031381917,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15238,7 +15238,8 @@
       "賴柚子": "U2ea89b78f1546c61adda03c7dd8704d5",
       "Win Shu": "Uda2b484d86f6dcbfd1c31f792fd95ae1",
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
-      "Chris": "U8fb6700edaa07248cd4d89a684a551d3"
+      "Chris": "U8fb6700edaa07248cd4d89a684a551d3",
+      "Robert": "Uf35f2dc9288c3434a5a19186f900402a"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -15269,12 +15270,20 @@
           "allen",
           "win",
           "Tank Lin",
-          "賴柚子"
+          "賴柚子",
+          "Robert"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "11/30 17:36",
+        "name": "Robert",
+        "operator": "Robert",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "11/30 16:34",
         "name": "楊程鈞",
