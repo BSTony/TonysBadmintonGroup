@@ -15508,7 +15508,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796023047012,
+    "lastActiveTime": 1796032539719,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15569,12 +15569,18 @@
         "label": "",
         "list": [
           "King",
-          "alice",
-          "Tank Lin"
+          "alice"
         ]
       }
     ],
     "history": [
+      {
+        "time": "11/30 17:55",
+        "name": "Tank Lin",
+        "operator": "Tank Lin",
+        "action": "-1",
+        "section": "10-12"
+      },
       {
         "time": "11/30 15:17",
         "name": "Sammy Su",
