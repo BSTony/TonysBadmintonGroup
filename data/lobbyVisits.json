@@ -13595,7 +13595,7 @@
     ]
   },
   "C073dd061239f9bc2df13af0a1ecb4bdb": {
-    "viewCount": 544,
+    "viewCount": 545,
     "uniqueViewers": {
       "U9dc6c7ab7d49487c4dcb70caf20195b0": {
         "displayName": "謝東霖 Tony",
@@ -13800,8 +13800,8 @@
       "Ud0e958198f5cf93f63a8fef8629191d0": {
         "displayName": "Ken",
         "firstVisit": 1794223262769,
-        "count": 2,
-        "lastVisit": 1794223861395,
+        "count": 3,
+        "lastVisit": 1796055242809,
         "pictureUrl": "https://profile.line-scdn.net/0h_y1FjZxSAFYcPxHYV2J-aGxvAzw_TllEZA0aOHtvW2QpDkVQM10YOC0_VjNxBhUEYwkfM31rVzE-UTIIYi4TeEBnBzxYDiF3WBo5VHRAHD0pez9GQC4YdlU8CQF5VwFmaCoERWIjJyFyRCBUQ0VTZi5jNhlCUxhfYmhsABkNbtVzPXcDMVlONSE5VmOk"
       },
       "Ude1132beecd5ae53606bf1a04f22167b": {
@@ -13813,6 +13813,12 @@
       }
     },
     "logs": [
+      {
+        "time": 1796055242809,
+        "userId": "Ud0e958198f5cf93f63a8fef8629191d0",
+        "displayName": "Ken",
+        "pictureUrl": "https://profile.line-scdn.net/0h_y1FjZxSAFYcPxHYV2J-aGxvAzw_TllEZA0aOHtvW2QpDkVQM10YOC0_VjNxBhUEYwkfM31rVzE-UTIIYi4TeEBnBzxYDiF3WBo5VHRAHD0pez9GQC4YdlU8CQF5VwFmaCoERWIjJyFyRCBUQ0VTZi5jNhlCUxhfYmhsABkNbtVzPXcDMVlONSE5VmOk"
+      },
       {
         "time": 1796046560818,
         "userId": "Uab37cdfbcee7c3c2fe61df8a7b09d3cb",
