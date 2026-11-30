@@ -15478,11 +15478,11 @@
       "C73ead06e46f4c3a00a3f87d946c7d18a"
     ],
     "gameId": "1795239812982670",
-    "title": "週六 港中 8-12",
+    "title": "週六 港中 早上 8-12",
     "date": "12/5 (六)",
     "time": "08:00~12:00",
     "location": "南港高中",
-    "fee": "",
+    "fee": "300",
     "note": "",
     "tag": "",
     "active": true,
@@ -15615,7 +15615,8 @@
         "action": "+1",
         "section": "8-12"
       }
-    ]
+    ],
+    "isManualEnded": false
   },
   "1795442166126739": {
     "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
