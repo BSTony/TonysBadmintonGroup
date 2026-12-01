@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7017,
+    "viewCount": 7020,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -253,8 +253,8 @@
       "Ua158cf62dfd0ee9c8171a29263d9da11": {
         "displayName": "曾Jim凱",
         "firstVisit": 1783331916444,
-        "count": 131,
-        "lastVisit": 1796054190913,
+        "count": 132,
+        "lastVisit": 1796094026015,
         "pictureUrl": "https://profile.line-scdn.net/0h5-fiC6LKagJLEHQVLBYUPDtAaWhoYTMQbnJxM3oYZDd_cCldMnZ1Yi0RZzR3IypcNSQhMXpCYWJpWCkfOTZRASNKVWBqU0RcBX9XZSJIdFogQi0GDAl6DyxtVTV1IF8WDyJ7eD9zNmgLXk4ubnN9LCZFbXUgYWU9OUcGVE4iBIEkEh1XZnYkYXYWPDfz"
       },
       "Ud33e6f76c7549fb90abe4440b1735805": {
@@ -1406,8 +1406,8 @@
       "Ue1594129b605feab81c213ba981fc0fd": {
         "displayName": "吳霆竣 Chad Wu",
         "firstVisit": 1791557608997,
-        "count": 30,
-        "lastVisit": 1795427373181,
+        "count": 31,
+        "lastVisit": 1796096160210,
         "pictureUrl": "https://profile.line-scdn.net/0hMRnOmSWEEn1DNgaHNNxsAjNmERdgR0tvalAIE3JkS057Dgd5bFNYGyVjRBp3AFN8aQIKGXE1TRhPJWUbXWDuSUQGT0x-B1AjaVhYng"
       },
       "U756c433ab5e3c23a75e4e443e957c478": {
@@ -1545,8 +1545,8 @@
       "U2759d401267c5bcb56a298927643aab6": {
         "displayName": "語謙 ᴋᴀʀᴛɪɴᴀ¨̮",
         "firstVisit": 1795100644995,
-        "count": 5,
-        "lastVisit": 1796035176309,
+        "count": 6,
+        "lastVisit": 1796094621920,
         "pictureUrl": "https://profile.line-scdn.net/0hkltExr94NENZPCv3jYpKfSlsNyl6TW1RfVgoJm44Ono3CyBFclkvJjw8bCBjXyYXJw9yJGs_aCd7RBMTEAkAJDA6EA0sXnVtfQolLTM_aQACXCZDIyIAXQc9CzYCfA0TMyQiYTpALTQgdnJJFQAwRCQ4CisNXwl-IGtYFVwOWsA2PkMWdFp6IGQ6Ynbh"
       },
       "Ub6c596ae8c66f00185fdbf0a001a7fae": {
@@ -1592,6 +1592,24 @@
       }
     },
     "logs": [
+      {
+        "time": 1796096160210,
+        "userId": "Ue1594129b605feab81c213ba981fc0fd",
+        "displayName": "吳霆竣 Chad Wu",
+        "pictureUrl": "https://profile.line-scdn.net/0hMRnOmSWEEn1DNgaHNNxsAjNmERdgR0tvalAIE3JkS057Dgd5bFNYGyVjRBp3AFN8aQIKGXE1TRhPJWUbXWDuSUQGT0x-B1AjaVhYng"
+      },
+      {
+        "time": 1796094621920,
+        "userId": "U2759d401267c5bcb56a298927643aab6",
+        "displayName": "語謙 ᴋᴀʀᴛɪɴᴀ¨̮",
+        "pictureUrl": "https://profile.line-scdn.net/0hkltExr94NENZPCv3jYpKfSlsNyl6TW1RfVgoJm44Ono3CyBFclkvJjw8bCBjXyYXJw9yJGs_aCd7RBMTEAkAJDA6EA0sXnVtfQolLTM_aQACXCZDIyIAXQc9CzYCfA0TMyQiYTpALTQgdnJJFQAwRCQ4CisNXwl-IGtYFVwOWsA2PkMWdFp6IGQ6Ynbh"
+      },
+      {
+        "time": 1796094026015,
+        "userId": "Ua158cf62dfd0ee9c8171a29263d9da11",
+        "displayName": "曾Jim凱",
+        "pictureUrl": "https://profile.line-scdn.net/0h5-fiC6LKagJLEHQVLBYUPDtAaWhoYTMQbnJxM3oYZDd_cCldMnZ1Yi0RZzR3IypcNSQhMXpCYWJpWCkfOTZRASNKVWBqU0RcBX9XZSJIdFogQi0GDAl6DyxtVTV1IF8WDyJ7eD9zNmgLXk4ubnN9LCZFbXUgYWU9OUcGVE4iBIEkEh1XZnYkYXYWPDfz"
+      },
       {
         "time": 1796093821218,
         "userId": "U48e8f8b571a117bd2475e0920b4d514e",
@@ -13573,29 +13591,11 @@
         "userId": "Ua698eb94f633310ce3b6cf6f34265adb",
         "displayName": "煜翔Sean",
         "pictureUrl": "https://profile.line-scdn.net/0hPj6pcnEJD0UbCR0i25VxOmtZDC84eFZXMGcQd3kPBX12bB9GND8SJS5aAyYmP09HNjtBIywIBnIXGngjBV_zcRw5UnQmOE0bMWdFpg"
-      },
-      {
-        "time": 1791361890975,
-        "userId": "U1cb334975d37ef2d2ef6b7598dc2ea06",
-        "displayName": "Emily🙈🙉🙊",
-        "pictureUrl": "https://profile.line-scdn.net/0hz-HDxm_sJQJlPTqeMoNbPBVtJmhGTHwQT19oYFg9fTBQWmZTHVhiM1Y-fDcKBWRRHgk9M1k8fGdHWRcWSVsfIwY8Z3UMRGEKCgQaNxB4fHFfCjkXCkcjHFNfJFMhBSJUOxooD1RtCVU6VWdUSAUQIgdrekFcdTsEIGpJVGAPS4EKP1JXSFtrYVg7czfd"
-      },
-      {
-        "time": 1791361854854,
-        "userId": "U3c633bac1ead8ca7a7def805e6f58248",
-        "displayName": "小蔡",
-        "pictureUrl": ""
-      },
-      {
-        "time": 1791361682586,
-        "userId": "U2f34481ad7c75487414b97ec63623fba",
-        "displayName": "Sharon",
-        "pictureUrl": "https://profile.line-scdn.net/0hpwggfWLGL1hKHjMQDptRZjpOLDJpb3ZKY3FkbSodc25we29bZX80ansZdm5yJ2paYys3aXwadTxoZTxNBwcHdSZ6LWsART9wIXkAeC1qBQZ1KBtyZz8hXXhrORZ0azRUIg07ahdmEW8IXgoSJTl8fRtWBToDSh1YeklDDk8sQdslHFgNZ3hhO3cYeW3y"
       }
     ]
   },
   "C073dd061239f9bc2df13af0a1ecb4bdb": {
-    "viewCount": 545,
+    "viewCount": 546,
     "uniqueViewers": {
       "U9dc6c7ab7d49487c4dcb70caf20195b0": {
         "displayName": "謝東霖 Tony",
@@ -13745,8 +13745,8 @@
       "Ufa8dba5febf9f719da07f7e507391a21": {
         "displayName": "海棠",
         "firstVisit": 1785219366699,
-        "count": 34,
-        "lastVisit": 1795532545523,
+        "count": 35,
+        "lastVisit": 1796095239710,
         "pictureUrl": "https://profile.line-scdn.net/0hfZ2I34STOXUfMCiEe0hHCm9gOh88QWBnYwF2RiNjYUcnAHglYwUiEH5nb0AjVS12M1B3ECliYUQTI04TAWbFQRgAZEQiAXsrNV5zlg"
       },
       "U7f77be92586dcd1fc68a033961662de3": {
@@ -13813,6 +13813,12 @@
       }
     },
     "logs": [
+      {
+        "time": 1796095239710,
+        "userId": "Ufa8dba5febf9f719da07f7e507391a21",
+        "displayName": "海棠",
+        "pictureUrl": "https://profile.line-scdn.net/0hfZ2I34STOXUfMCiEe0hHCm9gOh88QWBnYwF2RiNjYUcnAHglYwUiEH5nb0AjVS12M1B3ECliYUQTI04TAWbFQRgAZEQiAXsrNV5zlg"
+      },
       {
         "time": 1796055242809,
         "userId": "Ud0e958198f5cf93f63a8fef8629191d0",
