@@ -15523,7 +15523,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796032539719,
+    "lastActiveTime": 1796110489416,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15565,7 +15565,8 @@
           "林淑惠Sophia2",
           "楊程鈞",
           "Chris Chen",
-          "Sammy Su"
+          "Sammy Su",
+          "wayne"
         ]
       },
       {
@@ -15589,6 +15590,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/01 15:34",
+        "name": "wayne",
+        "operator": "Wayne",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "11/30 17:55",
         "name": "Tank Lin",
