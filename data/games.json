@@ -15787,7 +15787,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795525910113,
-    "lastActiveTime": 1796093431614,
+    "lastActiveTime": 1796097703816,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15840,13 +15840,19 @@
           "海棠",
           "Sean",
           "周則鼎",
-          "ken",
-          "林信廷"
+          "ken"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/01 12:01",
+        "name": "林信廷",
+        "operator": "林信廷",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/01 10:50",
         "name": "林信廷",
