@@ -15787,7 +15787,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795525910113,
-    "lastActiveTime": 1796055293616,
+    "lastActiveTime": 1796093431614,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15817,7 +15817,8 @@
       "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
       "Sharon": "U2f34481ad7c75487414b97ec63623fba",
       "海棠": "Ufa8dba5febf9f719da07f7e507391a21",
-      "周則鼎": "Uf2f63c157d1e4f7e5d289d377c568582"
+      "周則鼎": "Uf2f63c157d1e4f7e5d289d377c568582",
+      "林信廷": "U48e8f8b571a117bd2475e0920b4d514e"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -15839,12 +15840,20 @@
           "海棠",
           "Sean",
           "周則鼎",
-          "ken"
+          "ken",
+          "林信廷"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/01 10:50",
+        "name": "林信廷",
+        "operator": "林信廷",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/01 00:14",
         "name": "ken",
