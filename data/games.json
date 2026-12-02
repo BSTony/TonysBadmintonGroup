@@ -15523,7 +15523,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796217102617,
+    "lastActiveTime": 1796219743114,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15546,7 +15546,8 @@
       "AddieWang": "Ua25db9888517a9033e5dad6f843ff9bc",
       "Tank Lin": "Uf077846a21900f6e03afdf8e678bc1ab",
       "Sammy Su": "U092196c10fe7e15591482c6b7942a147",
-      "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e"
+      "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e",
+      "陳沛君": "Uf3a2215c0fc68cd05d651ac0dddf1f27"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -15588,11 +15589,19 @@
         "list": [
           "King",
           "alice",
-          "Jean"
+          "Jean",
+          "陳沛君"
         ]
       }
     ],
     "history": [
+      {
+        "time": "12/02 21:55",
+        "name": "陳沛君",
+        "operator": "陳沛君",
+        "action": "+1",
+        "section": "10-12"
+      },
       {
         "time": "12/02 21:11",
         "name": "j o j o",
