@@ -15523,7 +15523,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796110625013,
+    "lastActiveTime": 1796171636214,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15546,7 +15546,8 @@
       "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1",
       "AddieWang": "Ua25db9888517a9033e5dad6f843ff9bc",
       "Tank Lin": "Uf077846a21900f6e03afdf8e678bc1ab",
-      "Sammy Su": "U092196c10fe7e15591482c6b7942a147"
+      "Sammy Su": "U092196c10fe7e15591482c6b7942a147",
+      "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -15566,7 +15567,8 @@
           "楊程鈞",
           "Chris Chen",
           "Sammy Su",
-          "wayne"
+          "wayne",
+          "Chen H.R."
         ]
       },
       {
@@ -15591,6 +15593,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/02 08:33",
+        "name": "Chen H.R.",
+        "operator": "Chen H.R.",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/01 15:37",
         "name": "Jean",
