@@ -15523,7 +15523,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796171636214,
+    "lastActiveTime": 1796173153615,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15533,7 +15533,6 @@
     "paidMap": {
       "謝東霖 Tony": true,
       "Kay": true,
-      "©️張CC～©️": true,
       "林淑惠Sophia": true
     },
     "uidMap": {
@@ -15561,7 +15560,6 @@
         "list": [
           "謝東霖 Tony",
           "Kay",
-          "©️張CC～©️",
           "林淑惠Sophia",
           "林淑惠Sophia2",
           "楊程鈞",
@@ -15593,6 +15591,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/02 08:59",
+        "name": "©️張CC～©️",
+        "operator": "©️張CC～©️",
+        "action": "-1",
+        "section": "8-12"
+      },
       {
         "time": "12/02 08:33",
         "name": "Chen H.R.",
