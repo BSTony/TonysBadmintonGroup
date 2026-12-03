@@ -15527,7 +15527,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796310214909,
+    "lastActiveTime": 1796310344514,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15580,7 +15580,8 @@
           "j o j o",
           "江こう 洋々",
           "黃政豪",
-          "Andrew Kuo"
+          "Andrew Kuo",
+          "小羅"
         ]
       },
       {
@@ -15609,6 +15610,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/03 23:05",
+        "name": "小羅",
+        "operator": "羅小羅🦝",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/03 23:03",
         "name": "兔兔",
