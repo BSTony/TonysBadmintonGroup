@@ -16157,7 +16157,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796305376120,
+    "lastActiveTime": 1796305387312,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16222,12 +16222,20 @@
           "鴻仁",
           "King",
           "柚子",
-          "Emily🙈🙉🙊"
+          "Emily🙈🙉🙊",
+          "winnie"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/03 21:43",
+        "name": "winnie",
+        "operator": "Emily🙈🙉🙊",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/03 21:42",
         "name": "Emily🙈🙉🙊",
