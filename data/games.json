@@ -15527,7 +15527,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796300547828,
+    "lastActiveTime": 1796305339813,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15554,7 +15554,8 @@
       "陳沛君": "Uf3a2215c0fc68cd05d651ac0dddf1f27",
       "Kevin 何榮煌": "Ude1132beecd5ae53606bf1a04f22167b",
       "江こう 洋々": "U46f13b9a4833cb5c866e5b8d76bc6a3f",
-      "黃政豪": "U04307fbd1087e54ce656086b653a60fd"
+      "黃政豪": "U04307fbd1087e54ce656086b653a60fd",
+      "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -15578,7 +15579,8 @@
           "JOJO",
           "j o j o",
           "江こう 洋々",
-          "黃政豪"
+          "黃政豪",
+          "Andrew Kuo"
         ]
       },
       {
@@ -15606,6 +15608,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/03 21:42",
+        "name": "Andrew Kuo",
+        "operator": "Andrew Kuo",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/03 20:22",
         "name": "黃政豪",
