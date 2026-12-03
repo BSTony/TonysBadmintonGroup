@@ -15200,7 +15200,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795097675243,
-    "lastActiveTime": 1796298544118,
+    "lastActiveTime": 1796300876919,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15216,7 +15216,9 @@
       "Ashely": true,
       "周則鼎": true,
       "Robert": true,
-      "win": true
+      "win": true,
+      "Bravo(小白）": true,
+      "蘑菇": true
     },
     "uidMap": {
       "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
