@@ -15527,7 +15527,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796305339813,
+    "lastActiveTime": 1796310214909,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15590,7 +15590,8 @@
         "fee": "150",
         "label": "",
         "list": [
-          "Kevin 何榮煌"
+          "Kevin 何榮煌",
+          "兔兔"
         ]
       },
       {
@@ -15608,6 +15609,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/03 23:03",
+        "name": "兔兔",
+        "operator": "兔兔(玉儒)",
+        "action": "+1",
+        "section": "8-10"
+      },
       {
         "time": "12/03 21:42",
         "name": "Andrew Kuo",
