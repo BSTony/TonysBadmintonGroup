@@ -16148,7 +16148,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796305237110,
+    "lastActiveTime": 1796305243211,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16207,12 +16207,20 @@
           "蘑菇",
           "Bravo(小白）",
           "陳文凱",
-          "Allen"
+          "Allen",
+          "鴻仁"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/03 21:40",
+        "name": "鴻仁",
+        "operator": "周則鼎",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/03 21:40",
         "name": "Allen",
