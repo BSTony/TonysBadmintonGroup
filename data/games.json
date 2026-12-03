@@ -16093,7 +16093,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796128826419,
-    "lastActiveTime": 1796134267414,
+    "lastActiveTime": 1796316081311,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16105,7 +16105,6 @@
     "paidMap": {
       "謝東霖 Tony": true,
       "Kay": true,
-      "Ong": true,
       "憲": true,
       "Robert": true,
       "偉舫": true,
@@ -16135,7 +16134,6 @@
         "list": [
           "謝東霖 Tony",
           "Kay",
-          "Ong",
           "憲",
           "Robert",
           "偉舫",
@@ -16148,6 +16146,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/04 00:41",
+        "name": "Ong",
+        "operator": "Ong",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/01 22:11",
         "name": "Sharon",
