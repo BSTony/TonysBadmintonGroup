@@ -16148,7 +16148,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796305223218,
+    "lastActiveTime": 1796305237110,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16206,12 +16206,20 @@
           "小黑",
           "蘑菇",
           "Bravo(小白）",
-          "陳文凱"
+          "陳文凱",
+          "Allen"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/03 21:40",
+        "name": "Allen",
+        "operator": "何艾倫",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/03 21:40",
         "name": "陳文凱",
