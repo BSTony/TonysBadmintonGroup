@@ -16148,7 +16148,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796305217014,
+    "lastActiveTime": 1796305219010,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16199,12 +16199,20 @@
           "杜威霖 Andy",
           "周則鼎",
           "喻心平",
-          "momota"
+          "momota",
+          "小黑"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/03 21:40",
+        "name": "小黑",
+        "operator": "喻心平",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/03 21:40",
         "name": "momota",
