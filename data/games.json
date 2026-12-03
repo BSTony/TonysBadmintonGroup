@@ -15525,7 +15525,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796297850012,
+    "lastActiveTime": 1796300547828,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15551,7 +15551,8 @@
       "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e",
       "陳沛君": "Uf3a2215c0fc68cd05d651ac0dddf1f27",
       "Kevin 何榮煌": "Ude1132beecd5ae53606bf1a04f22167b",
-      "江こう 洋々": "U46f13b9a4833cb5c866e5b8d76bc6a3f"
+      "江こう 洋々": "U46f13b9a4833cb5c866e5b8d76bc6a3f",
+      "黃政豪": "U04307fbd1087e54ce656086b653a60fd"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -15574,7 +15575,8 @@
           "Chen H.R.",
           "JOJO",
           "j o j o",
-          "江こう 洋々"
+          "江こう 洋々",
+          "黃政豪"
         ]
       },
       {
@@ -15602,6 +15604,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/03 20:22",
+        "name": "黃政豪",
+        "operator": "黃政豪",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/03 19:37",
         "name": "江こう 洋々",
