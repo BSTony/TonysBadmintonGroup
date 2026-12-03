@@ -16157,7 +16157,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796305329811,
+    "lastActiveTime": 1796305376120,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16190,7 +16190,8 @@
       "蘑菇": "Uc43566842467f11722b3ce7a8b6d5746",
       "Bravo(小白）": "Ucfe77916ae6fa86c19895f6f8cac5aca",
       "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
-      "King": "U1302ddcec82bfd0d9b9eba641676ea0a"
+      "King": "U1302ddcec82bfd0d9b9eba641676ea0a",
+      "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16219,12 +16220,28 @@
           "陳文凱",
           "Allen",
           "鴻仁",
-          "King"
+          "King",
+          "柚子",
+          "Emily🙈🙉🙊"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/03 21:42",
+        "name": "Emily🙈🙉🙊",
+        "operator": "Emily🙈🙉🙊",
+        "action": "+1",
+        "section": "報名名單"
+      },
+      {
+        "time": "12/03 21:42",
+        "name": "柚子",
+        "operator": "King",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/03 21:42",
         "name": "King",
