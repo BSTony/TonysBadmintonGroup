@@ -15527,7 +15527,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796394119515,
+    "lastActiveTime": 1796395395317,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15536,8 +15536,7 @@
     "levelMap": {},
     "paidMap": {
       "謝東霖 Tony": true,
-      "Kay": true,
-      "林淑惠Sophia": true
+      "Kay": true
     },
     "uidMap": {
       "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
@@ -15571,7 +15570,6 @@
         "list": [
           "謝東霖 Tony",
           "Kay",
-          "林淑惠Sophia",
           "林淑惠Sophia2",
           "Chris Chen",
           "Sammy Su",
@@ -15613,6 +15611,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/04 22:43",
+        "name": "林淑惠Sophia",
+        "operator": "林淑惠Sophia",
+        "action": "-1",
+        "section": "8-12"
+      },
       {
         "time": "12/04 22:21",
         "name": "陳沛君",
