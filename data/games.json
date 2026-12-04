@@ -15527,7 +15527,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796383018946,
+    "lastActiveTime": 1796394119515,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15607,11 +15607,19 @@
           "King",
           "alice",
           "Jean",
-          "John"
+          "John",
+          "陳沛君"
         ]
       }
     ],
     "history": [
+      {
+        "time": "12/04 22:21",
+        "name": "陳沛君",
+        "operator": "陳沛君",
+        "action": "+1",
+        "section": "10-12"
+      },
       {
         "time": "12/04 19:16",
         "name": "楊程鈞",
