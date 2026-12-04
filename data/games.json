@@ -15527,7 +15527,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796315039317,
+    "lastActiveTime": 1796344045733,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15606,12 +15606,18 @@
           "King",
           "alice",
           "Jean",
-          "陳沛君",
           "John"
         ]
       }
     ],
     "history": [
+      {
+        "time": "12/04 08:27",
+        "name": "陳沛君",
+        "operator": "陳沛君",
+        "action": "-1",
+        "section": "10-12"
+      },
       {
         "time": "12/04 00:23",
         "name": "John",
