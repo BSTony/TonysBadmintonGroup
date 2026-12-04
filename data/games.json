@@ -16188,7 +16188,7 @@
     "date": "12/10 (四)",
     "time": "19:15~21:30",
     "location": "南港高中",
-    "fee": "230",
+    "fee": "200",
     "note": "",
     "tag": "",
     "active": true,
@@ -16234,7 +16234,7 @@
     "sections": [
       {
         "title": "報名名單",
-        "limit": 20,
+        "limit": 22,
         "backupLimit": 5,
         "label": "",
         "list": [
@@ -16264,7 +16264,7 @@
           "win",
           "倫"
         ],
-        "fee": "230"
+        "fee": "200"
       }
     ],
     "history": [
@@ -16373,6 +16373,7 @@
         "action": "+1",
         "section": "報名名單"
       }
-    ]
+    ],
+    "isManualEnded": false
   }
 }
