@@ -15527,7 +15527,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796395395317,
+    "lastActiveTime": 1796423983417,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15606,11 +15606,19 @@
           "alice",
           "Jean",
           "John",
-          "陳沛君"
+          "陳沛君",
+          "老田"
         ]
       }
     ],
     "history": [
+      {
+        "time": "12/05 06:39",
+        "name": "老田",
+        "operator": "田震寰",
+        "action": "+1",
+        "section": "10-12"
+      },
       {
         "time": "12/04 22:43",
         "name": "林淑惠Sophia",
