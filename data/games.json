@@ -16454,5 +16454,67 @@
       }
     ],
     "isManualEnded": false
+  },
+  "1796450398412142": {
+    "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
+    "targetGids": [
+      "Cf6e94fdd7c4183eda46be86fccb4bfe0",
+      "C073dd061239f9bc2df13af0a1ecb4bdb",
+      "C7dbe1bfbc6a87f5842bdd39b63f7ef9e",
+      "C73ead06e46f4c3a00a3f87d946c7d18a"
+    ],
+    "gameId": "1796450398412142",
+    "title": "週六港中 早上8-12",
+    "date": "12/12 (六)",
+    "time": "08:00~12:00",
+    "location": "南港高中",
+    "fee": "",
+    "note": "",
+    "tag": "",
+    "active": true,
+    "startTime": 1796450398417,
+    "lastActiveTime": 1796450398417,
+    "scheduleTime": null,
+    "reminderTime": null,
+    "scheduleInput": null,
+    "anonymous": [],
+    "anonymousCount": 0,
+    "levelMap": {},
+    "paidMap": {
+      "©️張CC～©️": true
+    },
+    "uidMap": {
+      "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5"
+    },
+    "noteMap": {},
+    "allowUserNoteEdit": true,
+    "sections": [
+      {
+        "title": "8-12",
+        "limit": 16,
+        "backupLimit": 5,
+        "fee": "300",
+        "label": "",
+        "list": [
+          "©️張CC～©️"
+        ]
+      },
+      {
+        "title": "8-10",
+        "limit": 6,
+        "backupLimit": 5,
+        "fee": "150",
+        "label": "",
+        "list": []
+      },
+      {
+        "title": "10-12",
+        "limit": 6,
+        "backupLimit": 5,
+        "fee": "190",
+        "label": "",
+        "list": []
+      }
+    ]
   }
 }
