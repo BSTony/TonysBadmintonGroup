@@ -16248,7 +16248,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796363735715,
+    "lastActiveTime": 1796436601109,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16313,13 +16313,19 @@
           "winnie",
           "sasa",
           "win",
-          "倫",
           "詩芸"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/05 10:10",
+        "name": "倫",
+        "operator": "Wei",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/04 13:55",
         "name": "詩芸",
