@@ -16467,5 +16467,46 @@
         "list": []
       }
     ]
+  },
+  "1796479894411209": {
+    "gid": "C7dbe1bfbc6a87f5842bdd39b63f7ef9e",
+    "targetGids": [
+      "C7dbe1bfbc6a87f5842bdd39b63f7ef9e"
+    ],
+    "gameId": "1796479894411209",
+    "title": "週一 中山星耀樓 630-830",
+    "date": "12/7 (一)",
+    "time": "18:30~20:30",
+    "location": "中山國中星耀樓（C場）",
+    "fee": "260",
+    "note": "",
+    "tag": "",
+    "active": true,
+    "startTime": 1796479894419,
+    "lastActiveTime": 1796479894419,
+    "scheduleTime": null,
+    "reminderTime": null,
+    "scheduleInput": null,
+    "anonymous": [],
+    "anonymousCount": 0,
+    "levelMap": {},
+    "paidMap": {},
+    "uidMap": {},
+    "noteMap": {},
+    "allowUserNoteEdit": true,
+    "sections": [
+      {
+        "title": "報名名單",
+        "limit": 8,
+        "backupLimit": 2,
+        "label": "",
+        "list": [
+          "King",
+          "曾Jim凱",
+          "Ashley"
+        ],
+        "fee": "260"
+      }
+    ]
   }
 }
