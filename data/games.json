@@ -15527,7 +15527,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795239812987,
-    "lastActiveTime": 1796423983417,
+    "lastActiveTime": 1796428918717,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15536,7 +15536,8 @@
     "levelMap": {},
     "paidMap": {
       "謝東霖 Tony": true,
-      "Kay": true
+      "Kay": true,
+      "Chris Chen": true
     },
     "uidMap": {
       "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
