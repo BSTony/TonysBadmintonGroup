@@ -16223,7 +16223,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796436601109,
+    "lastActiveTime": 1796561039914,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16275,7 +16275,6 @@
           "杜威霖 Andy",
           "周則鼎",
           "喻心平",
-          "momota",
           "小黑",
           "蘑菇",
           "Bravo(小白）",
@@ -16294,6 +16293,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/06 20:43",
+        "name": "momota",
+        "operator": "劉櫂弘",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/05 10:10",
         "name": "倫",
