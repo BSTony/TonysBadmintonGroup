@@ -16569,7 +16569,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796479894419,
-    "lastActiveTime": 1796569434021,
+    "lastActiveTime": 1796569449211,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16590,13 +16590,19 @@
           "King",
           "曾Jim凱",
           "Ashley",
-          "瑄瑄",
-          "瑄瑄1"
+          "瑄瑄"
         ],
         "fee": "260"
       }
     ],
     "history": [
+      {
+        "time": "12/06 23:04",
+        "name": "瑄瑄1",
+        "operator": "語謙 ᴋᴀʀᴛɪɴᴀ¨̮",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/06 23:03",
         "name": "瑄瑄2",
