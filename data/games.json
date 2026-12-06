@@ -16113,7 +16113,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796128826419,
-    "lastActiveTime": 1796316081311,
+    "lastActiveTime": 1796530438814,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16160,12 +16160,20 @@
           "Jet",
           "陳呈",
           "afrahuang",
-          "Sharon"
+          "Sharon",
+          "FB yui lee"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/06 12:13",
+        "name": "FB yui lee",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/04 00:41",
         "name": "Ong",
