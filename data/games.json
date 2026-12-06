@@ -15860,7 +15860,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795442166127,
-    "lastActiveTime": 1796362854414,
+    "lastActiveTime": 1796524158417,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15907,12 +15907,20 @@
           "丁丁",
           "Wei",
           "羅西",
-          "Yt"
+          "Yt",
+          "FB Wan-Chen Ling"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/06 10:29",
+        "name": "FB Wan-Chen Ling",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/04 13:40",
         "name": "Yt",
