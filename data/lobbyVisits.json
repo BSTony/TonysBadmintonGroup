@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7213,
+    "viewCount": 7214,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -617,8 +617,8 @@
       "Ua7b3a92ec9d3c578d6a6711ca3353d71": {
         "displayName": "Gary",
         "firstVisit": 1783819442855,
-        "count": 170,
-        "lastVisit": 1796364348721,
+        "count": 171,
+        "lastVisit": 1796519758519,
         "pictureUrl": "https://profile.line-scdn.net/0hre1VhxdsLUocLwAkQrpTNWx_LiA_XnRYZ0oxe319J3gpTGMUNx5iKSspIH52Hj4aNRlrKi57ICgQPFosAnnRfhsfcHshHm8UNkFnqQ"
       },
       "Ua4c9b87ae0f49f0e264f14642944a52e": {
@@ -1601,6 +1601,12 @@
       }
     },
     "logs": [
+      {
+        "time": 1796519758519,
+        "userId": "Ua7b3a92ec9d3c578d6a6711ca3353d71",
+        "displayName": "Gary",
+        "pictureUrl": "https://profile.line-scdn.net/0hre1VhxdsLUocLwAkQrpTNWx_LiA_XnRYZ0oxe319J3gpTGMUNx5iKSspIH52Hj4aNRlrKi57ICgQPFosAnnRfhsfcHshHm8UNkFnqQ"
+      },
       {
         "time": 1796515887419,
         "userId": "Ua158cf62dfd0ee9c8171a29263d9da11",
@@ -13594,12 +13600,6 @@
         "userId": "U1cb334975d37ef2d2ef6b7598dc2ea06",
         "displayName": "Emily🙈🙉🙊",
         "pictureUrl": "https://profile.line-scdn.net/0hz-HDxm_sJQJlPTqeMoNbPBVtJmhGTHwQT19oYFg9fTBQWmZTHVhiM1Y-fDcKBWRRHgk9M1k8fGdHWRcWSVsfIwY8Z3UMRGEKCgQaNxB4fHFfCjkXCkcjHFNfJFMhBSJUOxooD1RtCVU6VWdUSAUQIgdrekFcdTsEIGpJVGAPS4EKP1JXSFtrYVg7czfd"
-      },
-      {
-        "time": 1791896595629,
-        "userId": "Uca944630ecebef21b4d5fdefdf69277c",
-        "displayName": "李少榮",
-        "pictureUrl": "https://profile.line-scdn.net/0hapLHfGq-Pl9hMRRL6yFAIBFhPTVCQGdNGV92PVM2ZzwMUS0LSlEiP1Y1ZToIUS0MSlUibgE2aDxtIkk5f2fCa2YBY25cAHwBS190vA"
       }
     ]
   },
