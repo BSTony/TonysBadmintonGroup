@@ -16440,7 +16440,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796526125616,
+    "lastActiveTime": 1796531441211,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16452,7 +16452,8 @@
     },
     "uidMap": {
       "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
-      "楊程鈞": "U4f877c526e048afcda3730edce9ba746"
+      "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
+      "AddieWang": "Ua25db9888517a9033e5dad6f843ff9bc"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16474,7 +16475,9 @@
         "backupLimit": 5,
         "fee": "150",
         "label": "",
-        "list": []
+        "list": [
+          "AddieWang"
+        ]
       },
       {
         "title": "10-12",
@@ -16486,6 +16489,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/06 12:30",
+        "name": "AddieWang",
+        "operator": "AddieWang",
+        "action": "+1",
+        "section": "8-10"
+      },
       {
         "time": "12/06 11:02",
         "name": "楊程鈞",
