@@ -15860,7 +15860,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795442166127,
-    "lastActiveTime": 1796524158417,
+    "lastActiveTime": 1796543402416,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15908,12 +15908,20 @@
           "Wei",
           "羅西",
           "Yt",
-          "FB Wan-Chen Ling"
+          "FB Wan-Chen Ling",
+          "FB Li kelly"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/06 15:50",
+        "name": "FB Li kelly",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/06 10:29",
         "name": "FB Wan-Chen Ling",
