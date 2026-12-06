@@ -16440,7 +16440,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796538347317,
+    "lastActiveTime": 1796538389518,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16468,7 +16468,8 @@
         "list": [
           "©️張CC～©️",
           "楊程鈞",
-          "林淑惠Sophia"
+          "林淑惠Sophia",
+          "林淑惠"
         ]
       },
       {
@@ -16491,6 +16492,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/06 14:26",
+        "name": "林淑惠",
+        "operator": "林淑惠Sophia",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/06 14:25",
         "name": "林淑惠Sophia",
