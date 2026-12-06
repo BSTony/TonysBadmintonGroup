@@ -16440,7 +16440,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796531441211,
+    "lastActiveTime": 1796538347317,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16453,7 +16453,8 @@
     "uidMap": {
       "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
-      "AddieWang": "Ua25db9888517a9033e5dad6f843ff9bc"
+      "AddieWang": "Ua25db9888517a9033e5dad6f843ff9bc",
+      "林淑惠Sophia": "U6372f83bb2d5405d07e25ef2aa038abc"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16466,7 +16467,8 @@
         "label": "",
         "list": [
           "©️張CC～©️",
-          "楊程鈞"
+          "楊程鈞",
+          "林淑惠Sophia"
         ]
       },
       {
@@ -16489,6 +16491,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/06 14:25",
+        "name": "林淑惠Sophia",
+        "operator": "林淑惠Sophia",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/06 12:30",
         "name": "AddieWang",
