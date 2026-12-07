@@ -15860,7 +15860,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795442166127,
-    "lastActiveTime": 1796627103420,
+    "lastActiveTime": 1796629538809,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15910,12 +15910,20 @@
           "Yt",
           "FB Wan-Chen Ling",
           "FB Li kelly",
-          "FB Yang Shih Chi"
+          "FB Yang Shih Chi",
+          "FB Breue Lin"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/07 15:45",
+        "name": "FB Breue Lin",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/07 15:05",
         "name": "FB Yang Shih Chi",
