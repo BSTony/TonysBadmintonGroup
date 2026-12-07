@@ -15860,7 +15860,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795442166127,
-    "lastActiveTime": 1796629538809,
+    "lastActiveTime": 1796633375720,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15911,12 +15911,20 @@
           "FB Wan-Chen Ling",
           "FB Li kelly",
           "FB Yang Shih Chi",
-          "FB Breue Lin"
+          "FB Breue Lin",
+          "FB 徐聖哲"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/07 16:49",
+        "name": "FB 徐聖哲",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/07 15:45",
         "name": "FB Breue Lin",
