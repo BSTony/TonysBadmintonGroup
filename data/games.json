@@ -16288,7 +16288,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796561039914,
+    "lastActiveTime": 1796653240725,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16320,7 +16320,8 @@
       "Bravo(小白）": "Ucfe77916ae6fa86c19895f6f8cac5aca",
       "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
       "King": "U1302ddcec82bfd0d9b9eba641676ea0a",
-      "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06"
+      "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06",
+      "泯綺": "U756c433ab5e3c23a75e4e443e957c478"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16352,12 +16353,20 @@
           "winnie",
           "sasa",
           "win",
-          "詩芸"
+          "詩芸",
+          "泯綺"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/07 22:20",
+        "name": "泯綺",
+        "operator": "泯綺",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/06 20:43",
         "name": "momota",
