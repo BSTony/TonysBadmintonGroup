@@ -15860,7 +15860,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795442166127,
-    "lastActiveTime": 1796633375720,
+    "lastActiveTime": 1796639536514,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15912,12 +15912,20 @@
           "FB Li kelly",
           "FB Yang Shih Chi",
           "FB Breue Lin",
-          "FB 徐聖哲"
+          "FB 徐聖哲",
+          "FB lulu"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/07 18:32",
+        "name": "FB lulu",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/07 16:49",
         "name": "FB 徐聖哲",
