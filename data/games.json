@@ -16178,7 +16178,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796128826419,
-    "lastActiveTime": 1796530438814,
+    "lastActiveTime": 1796652222016,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16226,12 +16226,20 @@
           "陳呈",
           "afrahuang",
           "Sharon",
-          "FB yui lee"
+          "FB yui lee",
+          "FB Ocsar"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/07 22:03",
+        "name": "FB Ocsar",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/06 12:13",
         "name": "FB yui lee",
