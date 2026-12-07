@@ -15860,7 +15860,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795442166127,
-    "lastActiveTime": 1796619250019,
+    "lastActiveTime": 1796627103420,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15909,12 +15909,20 @@
           "羅西",
           "Yt",
           "FB Wan-Chen Ling",
-          "FB Li kelly"
+          "FB Li kelly",
+          "FB Yang Shih Chi"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/07 15:05",
+        "name": "FB Yang Shih Chi",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/07 12:54",
         "name": "dylan",
