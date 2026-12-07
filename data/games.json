@@ -15860,7 +15860,7 @@
     "tag": "",
     "active": true,
     "startTime": 1795442166127,
-    "lastActiveTime": 1796543402416,
+    "lastActiveTime": 1796611454514,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -15909,12 +15909,20 @@
           "羅西",
           "Yt",
           "FB Wan-Chen Ling",
-          "FB Li kelly"
+          "FB Li kelly",
+          "dylan"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/07 10:44",
+        "name": "dylan",
+        "operator": "Dylan",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/06 15:50",
         "name": "FB Li kelly",
