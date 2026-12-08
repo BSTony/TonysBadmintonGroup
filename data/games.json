@@ -16311,7 +16311,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796653240725,
+    "lastActiveTime": 1796742108216,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16344,7 +16344,8 @@
       "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
       "King": "U1302ddcec82bfd0d9b9eba641676ea0a",
       "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06",
-      "泯綺": "U756c433ab5e3c23a75e4e443e957c478"
+      "泯綺": "U756c433ab5e3c23a75e4e443e957c478",
+      "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16377,12 +16378,20 @@
           "sasa",
           "win",
           "詩芸",
-          "泯綺"
+          "泯綺",
+          "©️張CC～©️"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/08 23:01",
+        "name": "©️張CC～©️",
+        "operator": "©️張CC～©️",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/07 22:20",
         "name": "泯綺",
