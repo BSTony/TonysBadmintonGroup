@@ -16541,7 +16541,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796704670512,
+    "lastActiveTime": 1796731268314,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16588,7 +16588,8 @@
         "fee": "150",
         "label": "",
         "list": [
-          "AddieWang"
+          "AddieWang",
+          "兔兔"
         ]
       },
       {
@@ -16603,6 +16604,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/08 20:01",
+        "name": "兔兔",
+        "operator": "兔兔(玉儒)",
+        "action": "+1",
+        "section": "8-10"
+      },
       {
         "time": "12/08 12:37",
         "name": "Wang",
