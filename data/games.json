@@ -16536,7 +16536,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796543563314,
+    "lastActiveTime": 1796691976115,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16552,7 +16552,8 @@
       "AddieWang": "Ua25db9888517a9033e5dad6f843ff9bc",
       "林淑惠Sophia": "U6372f83bb2d5405d07e25ef2aa038abc",
       "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
-      "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1"
+      "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1",
+      "腳皮": "U88ae9c79ca7f2ef9d91e7678fecf4416"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16569,7 +16570,8 @@
           "林淑惠Sophia",
           "林淑惠",
           "Yt",
-          "Chris Chen"
+          "Chris Chen",
+          "腳皮"
         ]
       },
       {
@@ -16592,6 +16594,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/08 09:06",
+        "name": "腳皮",
+        "operator": "腳皮",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/06 15:52",
         "name": "Chris Chen",
