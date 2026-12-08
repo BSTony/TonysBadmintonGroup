@@ -16882,7 +16882,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796733913818,
-    "lastActiveTime": 1796733913818,
+    "lastActiveTime": 1796742129212,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16905,7 +16905,8 @@
       "Robert": "Uf35f2dc9288c3434a5a19186f900402a",
       "偉舫": "U9904ed725b1f420b8718791594e3756b",
       "Jet": "U94d0fd3752c6d2521d871658f63822b7",
-      "陳呈": "U24c3b63e1d18834db9830f243aedaeae"
+      "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
+      "Sharon": "U2f34481ad7c75487414b97ec63623fba"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16921,9 +16922,19 @@
           "Robert",
           "偉舫",
           "Jet",
-          "陳呈"
+          "陳呈",
+          "Sharon"
         ],
         "fee": "280"
+      }
+    ],
+    "history": [
+      {
+        "time": "12/08 23:02",
+        "name": "Sharon",
+        "operator": "Sharon",
+        "action": "+1",
+        "section": "報名名單"
       }
     ]
   }
