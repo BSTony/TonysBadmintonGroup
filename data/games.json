@@ -16584,7 +16584,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796875481811,
+    "lastActiveTime": 1796881461212,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16603,7 +16603,8 @@
       "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1",
       "腳皮": "U88ae9c79ca7f2ef9d91e7678fecf4416",
       "Wang": "Ua803eeb7a6e406e3fab93ee1e322a7c6",
-      "東東": "U8d28d03013fc8d69b56d79e9d0fcc33a"
+      "東東": "U8d28d03013fc8d69b56d79e9d0fcc33a",
+      "Jimmy": "U9a1ff0a8477529c49db5bca1e7313bd0"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16635,7 +16636,8 @@
         "label": "",
         "list": [
           "AddieWang",
-          "兔兔"
+          "兔兔",
+          "Jimmy"
         ]
       },
       {
@@ -16650,6 +16652,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/10 13:44",
+        "name": "Jimmy",
+        "operator": "Jimmy",
+        "action": "+1",
+        "section": "8-10"
+      },
       {
         "time": "12/10 12:04",
         "name": "東東",
