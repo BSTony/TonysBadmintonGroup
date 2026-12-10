@@ -16311,7 +16311,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796792777115,
+    "lastActiveTime": 1796870406416,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16370,7 +16370,6 @@
           "Bravo(小白）",
           "陳文凱",
           "Allen",
-          "鴻仁",
           "柚子",
           "Emily🙈🙉🙊",
           "winnie",
@@ -16384,6 +16383,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/10 10:40",
+        "name": "鴻仁",
+        "operator": "周則鼎",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/09 13:06",
         "name": "King",
