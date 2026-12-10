@@ -16311,7 +16311,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796870411218,
+    "lastActiveTime": 1796871861216,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16373,7 +16373,6 @@
           "柚子",
           "Emily🙈🙉🙊",
           "winnie",
-          "sasa",
           "win",
           "泯綺",
           "©️張CC～©️"
@@ -16382,6 +16381,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/10 11:04",
+        "name": "sasa",
+        "operator": "Emily🙈🙉🙊",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/10 10:40",
         "name": "詩芸",
