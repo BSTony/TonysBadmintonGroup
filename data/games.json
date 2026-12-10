@@ -16593,7 +16593,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796887967511,
+    "lastActiveTime": 1796890171213,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16613,7 +16613,8 @@
       "腳皮": "U88ae9c79ca7f2ef9d91e7678fecf4416",
       "Wang": "Ua803eeb7a6e406e3fab93ee1e322a7c6",
       "東東": "U8d28d03013fc8d69b56d79e9d0fcc33a",
-      "Jimmy": "U9a1ff0a8477529c49db5bca1e7313bd0"
+      "Jimmy": "U9a1ff0a8477529c49db5bca1e7313bd0",
+      "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16634,7 +16635,8 @@
           "宇軒",
           "Wang",
           "Chris Chen",
-          "東東"
+          "東東",
+          "Chen H.R."
         ]
       },
       {
@@ -16662,6 +16664,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/10 16:09",
+        "name": "Chen H.R.",
+        "operator": "Chen H.R.",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/10 15:32",
         "name": "wayne",
