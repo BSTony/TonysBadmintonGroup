@@ -16584,7 +16584,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796776358010,
+    "lastActiveTime": 1796875481811,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16602,7 +16602,8 @@
       "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
       "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1",
       "腳皮": "U88ae9c79ca7f2ef9d91e7678fecf4416",
-      "Wang": "Ua803eeb7a6e406e3fab93ee1e322a7c6"
+      "Wang": "Ua803eeb7a6e406e3fab93ee1e322a7c6",
+      "東東": "U8d28d03013fc8d69b56d79e9d0fcc33a"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16622,7 +16623,8 @@
           "腳皮",
           "宇軒",
           "Wang",
-          "Chris Chen"
+          "Chris Chen",
+          "東東"
         ]
       },
       {
@@ -16648,6 +16650,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/10 12:04",
+        "name": "東東",
+        "operator": "東東",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/09 08:32",
         "name": "Chris Chen",
