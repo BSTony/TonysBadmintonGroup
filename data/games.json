@@ -16601,7 +16601,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796890171213,
+    "lastActiveTime": 1796946480812,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16644,7 +16644,8 @@
           "Wang",
           "Chris Chen",
           "東東",
-          "Chen H.R."
+          "Chen H.R.",
+          "JOJO"
         ]
       },
       {
@@ -16672,6 +16673,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/11 07:48",
+        "name": "JOJO",
+        "operator": "JOJO👆✌️🖖🤘👐💪",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/10 16:09",
         "name": "Chen H.R.",
