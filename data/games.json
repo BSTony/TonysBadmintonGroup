@@ -16914,7 +16914,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796733913818,
-    "lastActiveTime": 1796744169426,
+    "lastActiveTime": 1796873631112,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16924,7 +16924,6 @@
       "憲": "派瑞-Perry"
     },
     "paidMap": {
-      "Ong": true,
       "憲": true,
       "Robert": true,
       "偉舫": true,
@@ -16950,7 +16949,6 @@
         "backupLimit": 5,
         "label": "",
         "list": [
-          "Ong",
           "憲",
           "Robert",
           "偉舫",
@@ -16963,6 +16961,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/10 11:33",
+        "name": "Ong",
+        "operator": "Ong",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/08 23:36",
         "name": "afrahuang",
