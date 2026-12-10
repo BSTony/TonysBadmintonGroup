@@ -16311,7 +16311,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796305205918,
-    "lastActiveTime": 1796871861216,
+    "lastActiveTime": 1796881920515,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16345,7 +16345,8 @@
       "King": "U1302ddcec82bfd0d9b9eba641676ea0a",
       "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06",
       "泯綺": "U756c433ab5e3c23a75e4e443e957c478",
-      "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5"
+      "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
+      "江こう 洋々": "U46f13b9a4833cb5c866e5b8d76bc6a3f"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16375,12 +16376,20 @@
           "winnie",
           "win",
           "泯綺",
-          "©️張CC～©️"
+          "©️張CC～©️",
+          "江こう 洋々"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/10 13:52",
+        "name": "江こう 洋々",
+        "operator": "江こう 洋々",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/10 11:04",
         "name": "sasa",
