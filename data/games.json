@@ -17070,7 +17070,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796949166816,
+    "lastActiveTime": 1796949317012,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17131,12 +17131,20 @@
           "Sharon",
           "蘑菇",
           "jack",
-          "Gary"
+          "Gary",
+          "花花"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/11 08:35",
+        "name": "花花",
+        "operator": "賴柚子",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:32",
         "name": "Gary",
