@@ -17070,7 +17070,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796949325219,
+    "lastActiveTime": 1796949531116,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17133,12 +17133,20 @@
           "jack",
           "Gary",
           "花花",
-          "柚子"
+          "柚子",
+          "倫"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/11 08:38",
+        "name": "倫",
+        "operator": "Wei",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:35",
         "name": "柚子",
