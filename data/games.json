@@ -17070,7 +17070,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796948637713,
+    "lastActiveTime": 1796948648522,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17122,12 +17122,20 @@
           "winnie",
           "win",
           "陳文凱",
-          "sasa"
+          "sasa",
+          "小白"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/11 08:24",
+        "name": "小白",
+        "operator": "陳文凱",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:23",
         "name": "sasa",
