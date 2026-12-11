@@ -17070,7 +17070,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796948655415,
+    "lastActiveTime": 1796948659013,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17127,12 +17127,20 @@
           "小白",
           "小黑",
           "allen",
-          "Sharon"
+          "Sharon",
+          "蘑菇"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/11 08:24",
+        "name": "蘑菇",
+        "operator": "陳文凱",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:24",
         "name": "Sharon",
