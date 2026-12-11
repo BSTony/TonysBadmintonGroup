@@ -17070,7 +17070,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796948652616,
+    "lastActiveTime": 1796948655415,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17097,7 +17097,8 @@
       "周則鼎": "Uf2f63c157d1e4f7e5d289d377c568582",
       "喻心平": "U0220a13b4aec2dec044ce073925f0df9",
       "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06",
-      "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7"
+      "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
+      "Sharon": "U2f34481ad7c75487414b97ec63623fba"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17124,12 +17125,28 @@
           "陳文凱",
           "sasa",
           "小白",
-          "小黑"
+          "小黑",
+          "allen",
+          "Sharon"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/11 08:24",
+        "name": "Sharon",
+        "operator": "Sharon",
+        "action": "+1",
+        "section": "報名名單"
+      },
+      {
+        "time": "12/11 08:24",
+        "name": "allen",
+        "operator": "何艾倫",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:24",
         "name": "小黑",
