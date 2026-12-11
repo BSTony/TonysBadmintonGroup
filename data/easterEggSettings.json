@@ -53,6 +53,14 @@
       "prize": null,
       "prizeAt": null,
       "updatedAt": 1795173836588
+    },
+    {
+      "uid": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
+      "name": "陳文凱",
+      "kills": 1,
+      "prize": null,
+      "prizeAt": null,
+      "updatedAt": 1796948652517
     }
   ],
   "christmasStock": {
