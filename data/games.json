@@ -17024,7 +17024,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796733913818,
-    "lastActiveTime": 1796873631112,
+    "lastActiveTime": 1796988219016,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17048,7 +17048,8 @@
       "Jet": "U94d0fd3752c6d2521d871658f63822b7",
       "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
       "Sharon": "U2f34481ad7c75487414b97ec63623fba",
-      "afrahuang": "U0134503a2d79a5bb7f92d876393b2fd8"
+      "afrahuang": "U0134503a2d79a5bb7f92d876393b2fd8",
+      "Max嵇膺龍": "Ua5fa18774b70a213af61b3b0225188c9"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17065,12 +17066,20 @@
           "Jet",
           "陳呈",
           "Sharon",
-          "afrahuang"
+          "afrahuang",
+          "Max嵇膺龍"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/11 19:23",
+        "name": "Max嵇膺龍",
+        "operator": "Max嵇膺龍",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/10 11:33",
         "name": "Ong",
