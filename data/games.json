@@ -17051,5 +17051,71 @@
         "section": "報名名單"
       }
     ]
+  },
+  "1796948566610855": {
+    "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
+    "targetGids": [
+      "Cf6e94fdd7c4183eda46be86fccb4bfe0",
+      "C073dd061239f9bc2df13af0a1ecb4bdb",
+      "C7dbe1bfbc6a87f5842bdd39b63f7ef9e",
+      "C73ead06e46f4c3a00a3f87d946c7d18a"
+    ],
+    "gameId": "1796948566610855",
+    "title": "南港高中",
+    "date": "12/17 (四)",
+    "time": "19:15~21:30",
+    "location": "南港高中",
+    "fee": "200",
+    "note": "",
+    "tag": "",
+    "active": true,
+    "startTime": 1796948566610,
+    "lastActiveTime": 1796948566610,
+    "scheduleTime": null,
+    "reminderTime": null,
+    "scheduleInput": null,
+    "anonymous": [],
+    "anonymousCount": 0,
+    "levelMap": {},
+    "paidMap": {
+      "Iven": true,
+      "Mina": true,
+      "Wayne": true,
+      "曾Jim凱": true,
+      "Ashely": true,
+      "陳呈": true,
+      "杜威霖 Andy": true,
+      "周則鼎": true
+    },
+    "uidMap": {
+      "Iven": "U7e762af3061a46f6a7e212cfc0afcb8f",
+      "Mina": "U46d67d783291b6b5a5e3a0207d0ff14a",
+      "Wayne": "U1a05e97623cee1f79b0876626e88f0ab",
+      "曾Jim凱": "Ua158cf62dfd0ee9c8171a29263d9da11",
+      "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
+      "杜威霖 Andy": "U8b4e160fd2505afd265b09e8f651ebab",
+      "周則鼎": "Uf2f63c157d1e4f7e5d289d377c568582"
+    },
+    "noteMap": {},
+    "allowUserNoteEdit": true,
+    "sections": [
+      {
+        "title": "報名名單",
+        "limit": 22,
+        "backupLimit": 5,
+        "label": "",
+        "list": [
+          "Iven",
+          "Mina",
+          "Wayne",
+          "曾Jim凱",
+          "Ashely",
+          "陳呈",
+          "杜威霖 Andy",
+          "周則鼎"
+        ],
+        "fee": "200"
+      }
+    ]
   }
 }
