@@ -16601,7 +16601,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796946491219,
+    "lastActiveTime": 1796980340709,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16646,7 +16646,8 @@
           "東東",
           "Chen H.R.",
           "JOJO",
-          "j o j o"
+          "j o j o",
+          "東友"
         ]
       },
       {
@@ -16674,6 +16675,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/11 17:12",
+        "name": "東友",
+        "operator": "東東",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/11 07:48",
         "name": "j o j o",
