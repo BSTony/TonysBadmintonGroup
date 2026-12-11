@@ -16601,7 +16601,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1797000089819,
+    "lastActiveTime": 1797000355230,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16669,8 +16669,7 @@
         "list": [
           "AddieWang",
           "兔兔",
-          "Jimmy",
-          "wayne"
+          "Jimmy"
         ]
       },
       {
@@ -16690,6 +16689,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/11 22:45",
+        "name": "wayne",
+        "operator": "Wayne",
+        "action": "-1",
+        "section": "8-10"
+      },
       {
         "time": "12/11 22:41",
         "name": "黃政豪",
