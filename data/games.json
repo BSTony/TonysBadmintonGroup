@@ -16601,7 +16601,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796992798111,
+    "lastActiveTime": 1796997923809,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16625,7 +16625,8 @@
       "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e",
       "Yuanlung,Chang": "U2d2aa419358145a60f64fb4c13e68b55",
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
-      "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1"
+      "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1",
+      "陳呈": "U24c3b63e1d18834db9830f243aedaeae"
     },
     "noteMap": {
       "jim": "好帥"
@@ -16654,7 +16655,8 @@
           "j o j o",
           "東友",
           "John",
-          "Andrew Kuo"
+          "Andrew Kuo",
+          "陳呈"
         ]
       },
       {
@@ -16686,6 +16688,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/11 22:05",
+        "name": "陳呈",
+        "operator": "陳呈",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/11 20:39",
         "name": "Andrew Kuo",
