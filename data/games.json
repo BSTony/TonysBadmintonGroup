@@ -16601,7 +16601,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796988085612,
+    "lastActiveTime": 1796988100712,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16671,11 +16671,19 @@
         "label": "",
         "list": [
           "Jenny",
-          "tank"
+          "tank",
+          "jim"
         ]
       }
     ],
     "history": [
+      {
+        "time": "12/11 19:21",
+        "name": "jim",
+        "operator": "曾Jim凱",
+        "action": "+1",
+        "section": "10-12"
+      },
       {
         "time": "12/11 19:21",
         "name": "tank",
