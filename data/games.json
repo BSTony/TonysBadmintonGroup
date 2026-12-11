@@ -16913,7 +16913,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1796731848209,
+    "lastActiveTime": 1796954244616,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16933,7 +16933,8 @@
       "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1",
       "黃政豪": "U04307fbd1087e54ce656086b653a60fd",
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
-      "Sharon": "U2f34481ad7c75487414b97ec63623fba"
+      "Sharon": "U2f34481ad7c75487414b97ec63623fba",
+      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16949,12 +16950,20 @@
           "Andrew Kuo",
           "黃政豪",
           "John",
-          "Sharon"
+          "Sharon",
+          "Yt"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/11 09:57",
+        "name": "Yt",
+        "operator": "Yt",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/08 20:10",
         "name": "Sharon",
