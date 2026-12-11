@@ -17070,7 +17070,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796948626314,
+    "lastActiveTime": 1796948632911,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17118,12 +17118,20 @@
           "喻心平",
           "Tank",
           "Emily🙈🙉🙊",
-          "winnie"
+          "winnie",
+          "win"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/11 08:23",
+        "name": "win",
+        "operator": "Emily🙈🙉🙊",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:23",
         "name": "winnie",
