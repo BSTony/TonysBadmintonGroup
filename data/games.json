@@ -16601,7 +16601,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796991500212,
+    "lastActiveTime": 1796991504614,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16648,8 +16648,7 @@
           "Chen H.R.",
           "JOJO",
           "j o j o",
-          "東友",
-          "Yuanlung,Chang"
+          "東友"
         ]
       },
       {
@@ -16679,6 +16678,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/11 20:18",
+        "name": "Yuanlung,Chang",
+        "operator": "Yuanlung,Chang",
+        "action": "-1",
+        "section": "8-12"
+      },
       {
         "time": "12/11 20:18",
         "name": "Yuanlung,Chang",
