@@ -16601,7 +16601,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796450398417,
-    "lastActiveTime": 1796991584617,
+    "lastActiveTime": 1796992583216,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16623,7 +16623,8 @@
       "東東": "U8d28d03013fc8d69b56d79e9d0fcc33a",
       "Jimmy": "U9a1ff0a8477529c49db5bca1e7313bd0",
       "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e",
-      "Yuanlung,Chang": "U2d2aa419358145a60f64fb4c13e68b55"
+      "Yuanlung,Chang": "U2d2aa419358145a60f64fb4c13e68b55",
+      "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84"
     },
     "noteMap": {
       "jim": "好帥"
@@ -16650,7 +16651,8 @@
           "Chen H.R.",
           "JOJO",
           "j o j o",
-          "東友"
+          "東友",
+          "John"
         ]
       },
       {
@@ -16682,6 +16684,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/11 20:36",
+        "name": "John",
+        "operator": "John",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/11 20:19",
         "name": "宇哲",
