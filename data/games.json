@@ -16913,7 +16913,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1796954244616,
+    "lastActiveTime": 1796975462911,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -16934,7 +16934,8 @@
       "黃政豪": "U04307fbd1087e54ce656086b653a60fd",
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
       "Sharon": "U2f34481ad7c75487414b97ec63623fba",
-      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58"
+      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
+      "楊程鈞": "U4f877c526e048afcda3730edce9ba746"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -16951,12 +16952,20 @@
           "黃政豪",
           "John",
           "Sharon",
-          "Yt"
+          "Yt",
+          "楊程鈞"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/11 15:51",
+        "name": "楊程鈞",
+        "operator": "楊程鈞",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 09:57",
         "name": "Yt",
