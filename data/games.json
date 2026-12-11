@@ -17070,7 +17070,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796948665724,
+    "lastActiveTime": 1796948685919,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17129,13 +17129,19 @@
           "allen",
           "Sharon",
           "蘑菇",
-          "jack",
-          "momota"
+          "jack"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/11 08:24",
+        "name": "momota",
+        "operator": "陳文凱",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:24",
         "name": "momota",
