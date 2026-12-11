@@ -17070,7 +17070,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796948632911,
+    "lastActiveTime": 1796948633710,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17096,7 +17096,8 @@
       "杜威霖 Andy": "U8b4e160fd2505afd265b09e8f651ebab",
       "周則鼎": "Uf2f63c157d1e4f7e5d289d377c568582",
       "喻心平": "U0220a13b4aec2dec044ce073925f0df9",
-      "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06"
+      "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06",
+      "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17119,12 +17120,20 @@
           "Tank",
           "Emily🙈🙉🙊",
           "winnie",
-          "win"
+          "win",
+          "陳文凱"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/11 08:23",
+        "name": "陳文凱",
+        "operator": "陳文凱",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:23",
         "name": "win",
