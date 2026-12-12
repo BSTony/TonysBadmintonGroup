@@ -16935,7 +16935,8 @@
         "action": "+1",
         "section": "8-12"
       }
-    ]
+    ],
+    "isManualEnded": true
   },
   "1796479894411209": {
     "gid": "C7dbe1bfbc6a87f5842bdd39b63f7ef9e",
