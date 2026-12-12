@@ -17231,7 +17231,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1797043124813,
+    "lastActiveTime": 1797047765409,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17263,7 +17263,9 @@
       "Gary": "Ua7b3a92ec9d3c578d6a6711ca3353d71",
       "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5"
     },
-    "noteMap": {},
+    "noteMap": {
+      "曾Jim凱": "嗨"
+    },
     "allowUserNoteEdit": true,
     "sections": [
       {
