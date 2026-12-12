@@ -17225,7 +17225,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1796949531116,
+    "lastActiveTime": 1797043124813,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17254,7 +17254,8 @@
       "Emily🙈🙉🙊": "U1cb334975d37ef2d2ef6b7598dc2ea06",
       "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
       "Sharon": "U2f34481ad7c75487414b97ec63623fba",
-      "Gary": "Ua7b3a92ec9d3c578d6a6711ca3353d71"
+      "Gary": "Ua7b3a92ec9d3c578d6a6711ca3353d71",
+      "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17289,12 +17290,20 @@
           "Gary",
           "花花",
           "柚子",
-          "倫"
+          "倫",
+          "©️張CC～©️"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/12 10:38",
+        "name": "©️張CC～©️",
+        "operator": "©️張CC～©️",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 08:38",
         "name": "倫",
