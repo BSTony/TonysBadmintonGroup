@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797161219111,
+    "lastActiveTime": 1797161975615,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17082,7 +17082,6 @@
           "John",
           "Sharon",
           "Yt",
-          "楊程鈞",
           "wayne",
           "FB 陳柏仁"
         ],
@@ -17090,6 +17089,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/13 19:39",
+        "name": "楊程鈞",
+        "operator": "楊程鈞",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/13 19:26",
         "name": "FB 陳柏仁",
