@@ -17470,7 +17470,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797070340716,
+    "lastActiveTime": 1797123954612,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17483,7 +17483,8 @@
     },
     "uidMap": {
       "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
-      "林淑惠Sophia": "U6372f83bb2d5405d07e25ef2aa038abc"
+      "林淑惠Sophia": "U6372f83bb2d5405d07e25ef2aa038abc",
+      "楊程鈞": "U4f877c526e048afcda3730edce9ba746"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17497,7 +17498,8 @@
         "list": [
           "©️張CC～©️",
           "林淑惠Sophia",
-          "林淑惠Sophia1"
+          "林淑惠Sophia1",
+          "楊程鈞"
         ]
       },
       {
@@ -17515,6 +17517,15 @@
         "fee": "150",
         "label": "",
         "list": []
+      }
+    ],
+    "history": [
+      {
+        "time": "12/13 09:05",
+        "name": "楊程鈞",
+        "operator": "楊程鈞",
+        "action": "+1",
+        "section": "8-12"
       }
     ]
   }
