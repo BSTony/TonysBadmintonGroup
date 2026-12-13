@@ -17470,7 +17470,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797125124117,
+    "lastActiveTime": 1797131257917,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17485,7 +17485,8 @@
       "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
       "林淑惠Sophia": "U6372f83bb2d5405d07e25ef2aa038abc",
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
-      "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1"
+      "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1",
+      "鄭宇哲": "U27cb9a9679ebe8e536a8e0cbce353c9b"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17501,7 +17502,8 @@
           "林淑惠Sophia",
           "林淑惠Sophia1",
           "楊程鈞",
-          "Chris Chen"
+          "Chris Chen",
+          "鄭宇哲"
         ]
       },
       {
@@ -17522,6 +17524,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/13 11:07",
+        "name": "鄭宇哲",
+        "operator": "鄭宇哲",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/13 09:25",
         "name": "Chris Chen",
