@@ -17129,7 +17129,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796733913818,
-    "lastActiveTime": 1796989948322,
+    "lastActiveTime": 1797138957121,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17173,13 +17173,19 @@
           "陳呈",
           "Sharon",
           "afrahuang",
-          "Max嵇膺龍",
           "海棠"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/13 13:15",
+        "name": "Max嵇膺龍",
+        "operator": "Max嵇膺龍",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/11 19:52",
         "name": "海棠",
