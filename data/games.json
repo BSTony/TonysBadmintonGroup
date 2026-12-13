@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797146984611,
+    "lastActiveTime": 1797161219111,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17083,12 +17083,20 @@
           "Sharon",
           "Yt",
           "楊程鈞",
-          "wayne"
+          "wayne",
+          "FB 陳柏仁"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/13 19:26",
+        "name": "FB 陳柏仁",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/13 15:29",
         "name": "wayne",
