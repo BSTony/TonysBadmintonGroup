@@ -17470,7 +17470,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797131323315,
+    "lastActiveTime": 1797131334622,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17505,7 +17505,8 @@
           "林淑惠Sophia1",
           "楊程鈞",
           "Chris Chen",
-          "宇哲"
+          "宇哲",
+          "鄭宇哲"
         ]
       },
       {
@@ -17526,6 +17527,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/13 11:08",
+        "name": "鄭宇哲",
+        "operator": "鄭宇哲",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/13 11:08",
         "name": "宇哲",
