@@ -17470,13 +17470,15 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797131290609,
+    "lastActiveTime": 1797131323315,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
     "anonymous": [],
     "anonymousCount": 0,
-    "levelMap": {},
+    "levelMap": {
+      "宇哲": "2人"
+    },
     "paidMap": {
       "©️張CC～©️": true,
       "林淑惠Sophia": true
@@ -17502,7 +17504,8 @@
           "林淑惠Sophia",
           "林淑惠Sophia1",
           "楊程鈞",
-          "Chris Chen"
+          "Chris Chen",
+          "宇哲"
         ]
       },
       {
@@ -17523,6 +17526,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/13 11:08",
+        "name": "宇哲",
+        "operator": "鄭宇哲",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/13 11:08",
         "name": "鄭宇哲",
