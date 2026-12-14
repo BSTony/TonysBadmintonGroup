@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797162854715,
+    "lastActiveTime": 1797227208017,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17065,7 +17065,8 @@
       "Sharon": "U2f34481ad7c75487414b97ec63623fba",
       "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
-      "江こう 洋々": "U46f13b9a4833cb5c866e5b8d76bc6a3f"
+      "江こう 洋々": "U46f13b9a4833cb5c866e5b8d76bc6a3f",
+      "卡比": "Ufb12bb922c93c69d206c9a6fc3b07510"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17085,12 +17086,20 @@
           "Yt",
           "wayne",
           "FB 陳柏仁",
-          "江こう 洋々"
+          "江こう 洋々",
+          "卡比"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/14 13:46",
+        "name": "卡比",
+        "operator": "卡比",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/13 19:54",
         "name": "江こう 洋々",
