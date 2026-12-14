@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797238668915,
+    "lastActiveTime": 1797238997419,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17085,7 +17085,6 @@
           "John",
           "Sharon",
           "Yt",
-          "wayne",
           "FB 陳柏仁",
           "江こう 洋々",
           "卡比",
@@ -17100,6 +17099,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/14 17:03",
+        "name": "wayne",
+        "operator": "Wayne",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/14 16:57",
         "name": "FB 吳國熏",
