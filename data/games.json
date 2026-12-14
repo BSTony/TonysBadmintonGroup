@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797235979312,
+    "lastActiveTime": 1797236621511,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17091,12 +17091,20 @@
           "卡比",
           "林信廷",
           "FB 張鈞傑",
-          "FB lulu"
+          "FB lulu",
+          "FB 小豬"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/14 16:23",
+        "name": "FB 小豬",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/14 16:12",
         "name": "FB lulu",
