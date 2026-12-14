@@ -17605,7 +17605,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797227621816,
+    "lastActiveTime": 1797291458868,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17643,7 +17643,6 @@
           "楊程鈞",
           "Chris Chen",
           "宇哲",
-          "鄭宇哲",
           "Vincent",
           "吳霆竣 Chad Wu",
           "Yt"
@@ -17667,6 +17666,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/15 07:37",
+        "name": "鄭宇哲",
+        "operator": "鄭宇哲",
+        "action": "-1",
+        "section": "8-12"
+      },
       {
         "time": "12/14 13:53",
         "name": "Yt",
