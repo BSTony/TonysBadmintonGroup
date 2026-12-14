@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797227208017,
+    "lastActiveTime": 1797229304011,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17066,7 +17066,8 @@
       "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
       "江こう 洋々": "U46f13b9a4833cb5c866e5b8d76bc6a3f",
-      "卡比": "Ufb12bb922c93c69d206c9a6fc3b07510"
+      "卡比": "Ufb12bb922c93c69d206c9a6fc3b07510",
+      "林信廷": "U48e8f8b571a117bd2475e0920b4d514e"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17087,12 +17088,20 @@
           "wayne",
           "FB 陳柏仁",
           "江こう 洋々",
-          "卡比"
+          "卡比",
+          "林信廷"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/14 14:21",
+        "name": "林信廷",
+        "operator": "林信廷",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/14 13:46",
         "name": "卡比",
