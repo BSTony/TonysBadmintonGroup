@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797229304011,
+    "lastActiveTime": 1797230905210,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17089,12 +17089,20 @@
           "FB 陳柏仁",
           "江こう 洋々",
           "卡比",
-          "林信廷"
+          "林信廷",
+          "FB 張鈞傑"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/14 14:48",
+        "name": "FB 張鈞傑",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/14 14:21",
         "name": "林信廷",
