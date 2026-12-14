@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797236621511,
+    "lastActiveTime": 1797237412111,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17092,12 +17092,20 @@
           "林信廷",
           "FB 張鈞傑",
           "FB lulu",
-          "FB 小豬"
+          "FB 小豬",
+          "FB Chen FeiYu"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/14 16:36",
+        "name": "FB Chen FeiYu",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/14 16:23",
         "name": "FB 小豬",
