@@ -17364,7 +17364,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1797227613418,
+    "lastActiveTime": 1797291820942,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17430,13 +17430,19 @@
           "jack",
           "花花",
           "柚子",
-          "倫",
           "©️張CC～©️"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/15 07:43",
+        "name": "倫",
+        "operator": "Wei",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/14 13:53",
         "name": "Gary",
