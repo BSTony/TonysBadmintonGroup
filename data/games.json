@@ -17605,7 +17605,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797291478491,
+    "lastActiveTime": 1797291484240,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17644,7 +17644,8 @@
           "Vincent",
           "吳霆竣 Chad Wu",
           "Yt",
-          "宇哲"
+          "宇哲",
+          "Megan"
         ]
       },
       {
@@ -17665,6 +17666,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/15 07:38",
+        "name": "Megan",
+        "operator": "鄭宇哲",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/15 07:37",
         "name": "宇哲",
