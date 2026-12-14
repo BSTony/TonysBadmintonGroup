@@ -17042,7 +17042,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796652026218,
-    "lastActiveTime": 1797238997419,
+    "lastActiveTime": 1797241130814,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17093,12 +17093,20 @@
           "FB lulu",
           "FB 小豬",
           "FB Chen FeiYu",
-          "FB 吳國熏"
+          "FB 吳國熏",
+          "FB 郭觀泰"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/14 17:38",
+        "name": "FB 郭觀泰",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/14 17:03",
         "name": "wayne",
