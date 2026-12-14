@@ -17605,7 +17605,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797291467525,
+    "lastActiveTime": 1797291478491,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17643,7 +17643,8 @@
           "Chris Chen",
           "Vincent",
           "吳霆竣 Chad Wu",
-          "Yt"
+          "Yt",
+          "宇哲"
         ]
       },
       {
@@ -17664,6 +17665,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/15 07:37",
+        "name": "宇哲",
+        "operator": "鄭宇哲",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/15 07:37",
         "name": "林淑惠Sophia1",
