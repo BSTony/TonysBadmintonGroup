@@ -17530,7 +17530,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797135691817,
+    "lastActiveTime": 1797227621816,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17549,7 +17549,8 @@
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
       "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1",
       "鄭宇哲": "U27cb9a9679ebe8e536a8e0cbce353c9b",
-      "吳霆竣 Chad Wu": "Ue1594129b605feab81c213ba981fc0fd"
+      "吳霆竣 Chad Wu": "Ue1594129b605feab81c213ba981fc0fd",
+      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17569,7 +17570,8 @@
           "宇哲",
           "鄭宇哲",
           "Vincent",
-          "吳霆竣 Chad Wu"
+          "吳霆竣 Chad Wu",
+          "Yt"
         ]
       },
       {
@@ -17590,6 +17592,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/14 13:53",
+        "name": "Yt",
+        "operator": "Yt",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/13 12:21",
         "name": "吳霆竣 Chad Wu",
