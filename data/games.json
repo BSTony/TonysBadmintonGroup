@@ -17289,7 +17289,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1797047765409,
+    "lastActiveTime": 1797227613418,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17353,7 +17353,6 @@
           "Sharon",
           "蘑菇",
           "jack",
-          "Gary",
           "花花",
           "柚子",
           "倫",
@@ -17363,6 +17362,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/14 13:53",
+        "name": "Gary",
+        "operator": "Gary",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/12 10:38",
         "name": "©️張CC～©️",
