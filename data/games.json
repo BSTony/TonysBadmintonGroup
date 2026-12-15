@@ -17364,7 +17364,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1797291820942,
+    "lastActiveTime": 1797294176677,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17429,13 +17429,19 @@
           "蘑菇",
           "jack",
           "花花",
-          "柚子",
           "©️張CC～©️"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/15 08:22",
+        "name": "柚子",
+        "operator": "賴柚子",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/15 07:43",
         "name": "倫",
