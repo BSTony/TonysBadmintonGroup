@@ -17364,7 +17364,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1797294176677,
+    "lastActiveTime": 1797301710837,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17378,7 +17378,6 @@
       "曾Jim凱": true,
       "Ashely": true,
       "陳呈": true,
-      "杜威霖 Andy": true,
       "周則鼎": true
     },
     "uidMap": {
@@ -17413,7 +17412,6 @@
           "曾Jim凱",
           "Ashely",
           "陳呈",
-          "杜威霖 Andy",
           "周則鼎",
           "喻心平",
           "Tank",
@@ -17435,6 +17433,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/15 10:28",
+        "name": "杜威霖 Andy",
+        "operator": "杜威霖 Andy",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/15 08:22",
         "name": "柚子",
