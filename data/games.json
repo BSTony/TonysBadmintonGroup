@@ -17639,7 +17639,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797342771707,
+    "lastActiveTime": 1797343565964,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17663,7 +17663,8 @@
       "(AK) Seth Hu": "U82cf8acdc2735b2ff6e5a97104a154b7",
       "鈞": "U6bfcb714aca447e0c3d2a103c0290f38",
       "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e",
-      "Una-小瑞": "U27174a2aa5062dade5784d5fd348afbe"
+      "Una-小瑞": "U27174a2aa5062dade5784d5fd348afbe",
+      "腳皮": "U88ae9c79ca7f2ef9d91e7678fecf4416"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17687,7 +17688,8 @@
           "鈞",
           "小可愛",
           "Chen H.R.",
-          "Una"
+          "Una",
+          "腳皮"
         ]
       },
       {
@@ -17710,6 +17712,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/15 22:06",
+        "name": "腳皮",
+        "operator": "腳皮",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/15 21:52",
         "name": "Una-小瑞",
