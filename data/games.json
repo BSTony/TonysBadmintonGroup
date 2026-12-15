@@ -17825,7 +17825,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797290303962,
+    "lastActiveTime": 1797302412281,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17859,9 +17859,19 @@
           "林煥杰",
           "Andrew Kuo",
           "黃政豪",
-          "John"
+          "John",
+          "Mike"
         ],
         "fee": "230"
+      }
+    ],
+    "history": [
+      {
+        "time": "12/15 10:40",
+        "name": "Mike",
+        "operator": "Mike (輸入框)",
+        "action": "+1",
+        "section": "報名名單"
       }
     ]
   }
