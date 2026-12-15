@@ -17244,7 +17244,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796733913818,
-    "lastActiveTime": 1797159437111,
+    "lastActiveTime": 1797308210635,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17289,12 +17289,20 @@
           "Sharon",
           "afrahuang",
           "海棠",
-          "FB 林昱君"
+          "FB 林昱君",
+          "FB kevin"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/15 12:16",
+        "name": "FB kevin",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/13 18:57",
         "name": "FB 林昱君",
