@@ -17638,7 +17638,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797301949957,
+    "lastActiveTime": 1797316570837,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17659,7 +17659,8 @@
       "鄭宇哲": "U27cb9a9679ebe8e536a8e0cbce353c9b",
       "吳霆竣 Chad Wu": "Ue1594129b605feab81c213ba981fc0fd",
       "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
-      "(AK) Seth Hu": "U82cf8acdc2735b2ff6e5a97104a154b7"
+      "(AK) Seth Hu": "U82cf8acdc2735b2ff6e5a97104a154b7",
+      "鈞": "U6bfcb714aca447e0c3d2a103c0290f38"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17679,7 +17680,8 @@
           "吳霆竣 Chad Wu",
           "Yt",
           "Megan",
-          "宇哲"
+          "宇哲",
+          "鈞"
         ]
       },
       {
@@ -17702,6 +17704,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/15 14:36",
+        "name": "鈞",
+        "operator": "鈞",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/15 10:32",
         "name": "(AK) Seth Hu",
