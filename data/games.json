@@ -17360,7 +17360,8 @@
         "action": "+1",
         "section": "報名名單"
       }
-    ]
+    ],
+    "isManualEnded": true
   },
   "1796948566610855": {
     "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
