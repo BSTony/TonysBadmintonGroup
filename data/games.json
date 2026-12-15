@@ -17634,7 +17634,7 @@
     "date": "12/19 (六)",
     "time": "08:00~12:00",
     "location": "南港高中",
-    "fee": "",
+    "fee": "290",
     "note": "",
     "tag": "",
     "active": true,
@@ -17671,7 +17671,7 @@
         "title": "8-12",
         "limit": 16,
         "backupLimit": 5,
-        "fee": "290",
+        "fee": "300",
         "label": "",
         "list": [
           "©️張CC～©️",
@@ -17848,7 +17848,8 @@
         "action": "+1",
         "section": "8-12"
       }
-    ]
+    ],
+    "isManualEnded": false
   },
   "1797290303958669": {
     "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
