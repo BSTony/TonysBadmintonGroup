@@ -17639,7 +17639,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797342687202,
+    "lastActiveTime": 1797342699069,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17686,7 +17686,8 @@
           "宇哲",
           "鈞",
           "小可愛",
-          "Chen H.R."
+          "Chen H.R.",
+          "Una"
         ]
       },
       {
@@ -17711,6 +17712,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/15 21:51",
+        "name": "Una",
+        "operator": "Una-小瑞",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/15 21:51",
         "name": "Una-小瑞",
