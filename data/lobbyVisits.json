@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7266,
+    "viewCount": 7268,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -472,8 +472,8 @@
       "U9904ed725b1f420b8718791594e3756b": {
         "displayName": "偉舫",
         "firstVisit": 1783565275973,
-        "count": 19,
-        "lastVisit": 1795561685935,
+        "count": 20,
+        "lastVisit": 1797316595189,
         "pictureUrl": "https://profile.line-scdn.net/0m0531aa1d72510e3eb9b2b306f42a234fb72ef10fed3a"
       },
       "Uef488c50ca6ba6bd1d36dc30086b92b1": {
@@ -750,8 +750,8 @@
       "U6bfcb714aca447e0c3d2a103c0290f38": {
         "displayName": "鈞",
         "firstVisit": 1784309771779,
-        "count": 40,
-        "lastVisit": 1797294062545,
+        "count": 41,
+        "lastVisit": 1797316542344,
         "pictureUrl": "https://profile.line-scdn.net/0hUY4iLpzpCnYZEBb9JhV0SGlACRw6YVNkPCFBQilDVEMiJU8gPXIVRSlFU0clckwmMXAWFioRUkY7STBHS3QDeE5SNgZ6dwp2bDU1Sy5mNEAnXhR_Sw4xE08UUkVyXBdSNBQaV1ZAJydSdwZ0SxYSGXVyKURndx14MkdmIBwiZPV2En0jNHZEFSQWXEOh"
       },
       "U94d0fd3752c6d2521d871658f63822b7": {
@@ -1615,6 +1615,18 @@
       }
     },
     "logs": [
+      {
+        "time": 1797316595189,
+        "userId": "U9904ed725b1f420b8718791594e3756b",
+        "displayName": "偉舫",
+        "pictureUrl": "https://profile.line-scdn.net/0m0531aa1d72510e3eb9b2b306f42a234fb72ef10fed3a"
+      },
+      {
+        "time": 1797316542344,
+        "userId": "U6bfcb714aca447e0c3d2a103c0290f38",
+        "displayName": "鈞",
+        "pictureUrl": "https://profile.line-scdn.net/0hUY4iLpzpCnYZEBb9JhV0SGlACRw6YVNkPCFBQilDVEMiJU8gPXIVRSlFU0clckwmMXAWFioRUkY7STBHS3QDeE5SNgZ6dwp2bDU1Sy5mNEAnXhR_Sw4xE08UUkVyXBdSNBQaV1ZAJydSdwZ0SxYSGXVyKURndx14MkdmIBwiZPV2En0jNHZEFSQWXEOh"
+      },
       {
         "time": 1797314028729,
         "userId": "U9dc6c7ab7d49487c4dcb70caf20195b0",
@@ -13602,18 +13614,6 @@
         "userId": "U646a57fec28a946a131cfc7b872ca8c8",
         "displayName": "Edwardエドワード 에드워드 Ëd",
         "pictureUrl": "https://profile.line-scdn.net/0hf0SnZfaUOR9-FyVFEZtHIQ5HOnVdZmANAXMjKkgSZnpEISocViZ3fBsfbnhDInoeWiElKU4fMHxcXB4CCCYeBxdWD0YQdT1IGy4BJT9hB3Y5WQBPFS8BHj9rPX0DWyUxJzQDPEsSDm0aZR9BDjQrDlcQbywERT43OUBVSXslV5wRFU5KU3F3fEMRbyrG"
-      },
-      {
-        "time": 1792144409431,
-        "userId": "Ufb12bb922c93c69d206c9a6fc3b07510",
-        "displayName": "卡比",
-        "pictureUrl": "https://profile.line-scdn.net/0h7BU593AnaG14THjarNUWEggcawdbPTF_BCgvAxlJNF8SdXhsAC4gWU1NNFhHfyk6Vi0iWB4bP1V0Xx8LZhqUWX98NVxFfSozUiIijg"
-      },
-      {
-        "time": 1792140120974,
-        "userId": "U9dc6c7ab7d49487c4dcb70caf20195b0",
-        "displayName": "謝東霖 Tony",
-        "pictureUrl": "https://profile.line-scdn.net/0hkD2koqA2NGsfEiZx26pKFG9CNwE8Y215NnN8WCoUOg8gJ3Q5YXB5XnlAblggcHE8YXB5WCMQb1gTAUMNAUTIXxgiaVoiI3Y1NXx-iA"
       }
     ]
   },
