@@ -18044,7 +18044,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797338474505,
-    "lastActiveTime": 1797429280464,
+    "lastActiveTime": 1797431949390,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18084,12 +18084,20 @@
           "Jet",
           "陳呈",
           "周則鼎",
-          "海棠"
+          "海棠",
+          "FB kevin"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/16 22:39",
+        "name": "FB kevin",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/16 21:54",
         "name": "Ong",
