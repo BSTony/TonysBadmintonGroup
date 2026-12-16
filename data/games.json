@@ -17639,7 +17639,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797384070403,
+    "lastActiveTime": 1797405193179,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17691,7 +17691,8 @@
           "Chen H.R.",
           "Una",
           "腳皮",
-          "宇軒"
+          "宇軒",
+          "wayne"
         ]
       },
       {
@@ -17715,6 +17716,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/16 15:13",
+        "name": "wayne",
+        "operator": "Wayne",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/16 09:21",
         "name": "Kevin 何榮煌",
