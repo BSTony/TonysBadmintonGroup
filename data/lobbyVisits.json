@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7307,
+    "viewCount": 7308,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -1612,9 +1612,22 @@
         "count": 3,
         "lastVisit": 1797377622913,
         "pictureUrl": "https://profile.line-scdn.net/0hqzwfElsfLlVaHzLLjbFQaypPLT95bndHdn5nMG9KcDA1KDsBdHFoM29KIzBuez4HcnxoMGcZdjV4awcfGAwbL3NBCAwsKBt5EXsHMGsZBGQAJjRWcSo1TGd2Igc0djULd348ThpvCy01SBtRc3kTRxR5FD0kWixcHkhCA18tQNY1HVkAd3lgNmcZeGDi"
+      },
+      "Uf25c0a39aeb2203037cad0ffc4f3832d": {
+        "displayName": "｜TOYOTA｜光復所-國熏🚗",
+        "firstVisit": 1797411920305,
+        "count": 1,
+        "lastVisit": 1797411920305,
+        "pictureUrl": "https://profile.line-scdn.net/0h6I_CQN0PaWZyOnVhRhgXWAJqagxRSzB0XQsiBUY7Nl9MWCk3DgwnAUE5YlMYXysxXF0jA0U5NQVQUi1YDj5aBhR-cxYTXi4yAxdfCQxMbhAhC3IwIzV1fDgzUg8KdHBmVztgYTg8KxEMeVtYLiV9RFtqTFUJSydYAm0FMHcIB-UdOB4zX1wnBU88P1PK"
       }
     },
     "logs": [
+      {
+        "time": 1797411920305,
+        "userId": "Uf25c0a39aeb2203037cad0ffc4f3832d",
+        "displayName": "｜TOYOTA｜光復所-國熏🚗",
+        "pictureUrl": "https://profile.line-scdn.net/0h6I_CQN0PaWZyOnVhRhgXWAJqagxRSzB0XQsiBUY7Nl9MWCk3DgwnAUE5YlMYXysxXF0jA0U5NQVQUi1YDj5aBhR-cxYTXi4yAxdfCQxMbhAhC3IwIzV1fDgzUg8KdHBmVztgYTg8KxEMeVtYLiV9RFtqTFUJSydYAm0FMHcIB-UdOB4zX1wnBU88P1PK"
+      },
       {
         "time": 1797406840997,
         "userId": "Ua5ba1a0ad7f4687b4075563e722331c5",
@@ -13608,12 +13621,6 @@
         "userId": "U2ea89b78f1546c61adda03c7dd8704d5",
         "displayName": "賴柚子",
         "pictureUrl": "https://profile.line-scdn.net/0hQ3AjdbHzDhxsExLTY01wIhxDDXZPYlcOSXQSLlwaAyhUdk0YRiZAel0aBCtYJ0sZEnQWLl0TA3xOJjUfQDUJeQR7KCVYfDkeFQs3ChxxLXMRUVUIPgEKGzBNUEwXZzsSQDEBIVBXOVoafkwaNio-MylRO1BNVRYPHERiSmkhYJ8DEXlJQXVAf1EVWCnU"
-      },
-      {
-        "time": 1792315384298,
-        "userId": "U9dc6c7ab7d49487c4dcb70caf20195b0",
-        "displayName": "謝東霖 Tony",
-        "pictureUrl": "https://profile.line-scdn.net/0hkD2koqA2NGsfEiZx26pKFG9CNwE8Y215NnN8WCoUOg8gJ3Q5YXB5XnlAblggcHE8YXB5WCMQb1gTAUMNAUTIXxgiaVoiI3Y1NXx-iA"
       }
     ]
   },
