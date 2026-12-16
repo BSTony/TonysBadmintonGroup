@@ -17381,7 +17381,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1797460022005,
+    "lastActiveTime": 1797460313953,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17410,7 +17410,8 @@
       "Sharon": "U2f34481ad7c75487414b97ec63623fba",
       "Gary": "Ua7b3a92ec9d3c578d6a6711ca3353d71",
       "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
-      "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1"
+      "Chris Chen": "Uec617dedcd37cd4c4e1d6afb526819d1",
+      "小金(Chen Pei Hung)": "Ue1d19fdc4f72d6fc04484fdc8c32b189"
     },
     "noteMap": {
       "曾Jim凱": "嗨"
@@ -17444,12 +17445,20 @@
           "jack",
           "花花",
           "©️張CC～©️",
-          "Chris Chen"
+          "Chris Chen",
+          "小金(Chen Pei Hung)"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/17 06:31",
+        "name": "小金(Chen Pei Hung)",
+        "operator": "小金(Chen Pei Hung)",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/17 06:27",
         "name": "Chris Chen",
