@@ -17926,7 +17926,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797430455907,
+    "lastActiveTime": 1797430461960,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17968,12 +17968,20 @@
           "楊程鈞",
           "Yt",
           "丁丁",
-          "Rose"
+          "Rose",
+          "彤彤"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/16 22:14",
+        "name": "彤彤",
+        "operator": "丁偉翔（丁丁）",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/16 22:14",
         "name": "Rose",
