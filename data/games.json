@@ -18020,7 +18020,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797338474505,
-    "lastActiveTime": 1797429213052,
+    "lastActiveTime": 1797429280464,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18030,7 +18030,6 @@
       "憲": "派瑞-Perry"
     },
     "paidMap": {
-      "Ong": true,
       "憲": true,
       "Robert": true,
       "偉舫": true,
@@ -18055,7 +18054,6 @@
         "backupLimit": 5,
         "label": "",
         "list": [
-          "Ong",
           "憲",
           "Robert",
           "偉舫",
@@ -18068,6 +18066,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/16 21:54",
+        "name": "Ong",
+        "operator": "Ong",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/16 21:53",
         "name": "海棠",
