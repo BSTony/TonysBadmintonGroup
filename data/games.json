@@ -17918,7 +17918,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797302422103,
+    "lastActiveTime": 1797399621753,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17937,7 +17937,8 @@
       "林煥杰": "Ub2e84850d9446141bcb1ae89ec450821",
       "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1",
       "黃政豪": "U04307fbd1087e54ce656086b653a60fd",
-      "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84"
+      "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
+      "楊程鈞": "U4f877c526e048afcda3730edce9ba746"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17954,12 +17955,20 @@
           "黃政豪",
           "John",
           "Mike",
-          "Mike 朋友"
+          "Mike 朋友",
+          "楊程鈞"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/16 13:40",
+        "name": "楊程鈞",
+        "operator": "楊程鈞",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/15 10:40",
         "name": "Mike 朋友",
