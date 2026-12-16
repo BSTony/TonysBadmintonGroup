@@ -17926,7 +17926,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797405066828,
+    "lastActiveTime": 1797430449832,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17966,12 +17966,20 @@
           "Mike",
           "Mike 朋友",
           "楊程鈞",
-          "Yt"
+          "Yt",
+          "丁丁"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/16 22:14",
+        "name": "丁丁",
+        "operator": "丁偉翔（丁丁）",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/16 15:11",
         "name": "Yt",
