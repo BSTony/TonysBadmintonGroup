@@ -17682,7 +17682,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797467926698,
+    "lastActiveTime": 1797468916922,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17708,7 +17708,8 @@
       "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e",
       "Una-小瑞": "U27174a2aa5062dade5784d5fd348afbe",
       "腳皮": "U88ae9c79ca7f2ef9d91e7678fecf4416",
-      "Kevin 何榮煌": "Ude1132beecd5ae53606bf1a04f22167b"
+      "Kevin 何榮煌": "Ude1132beecd5ae53606bf1a04f22167b",
+      "周哲儁": "Ud9c980235866b4402d34cdfa250b9aed"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17735,7 +17736,8 @@
           "Una",
           "腳皮",
           "宇軒",
-          "wayne"
+          "wayne",
+          "周哲儁"
         ]
       },
       {
@@ -17760,6 +17762,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/17 08:55",
+        "name": "周哲儁",
+        "operator": "周哲儁",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/17 08:38",
         "name": "兔兔",
