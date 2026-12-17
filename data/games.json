@@ -18138,7 +18138,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797338474505,
-    "lastActiveTime": 1797431949390,
+    "lastActiveTime": 1797490626740,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18151,8 +18151,7 @@
       "憲": true,
       "Robert": true,
       "偉舫": true,
-      "Jet": true,
-      "陳呈": true
+      "Jet": true
     },
     "uidMap": {
       "Ong": "Uab37cdfbcee7c3c2fe61df8a7b09d3cb",
@@ -18176,7 +18175,6 @@
           "Robert",
           "偉舫",
           "Jet",
-          "陳呈",
           "周則鼎",
           "海棠",
           "FB kevin"
@@ -18185,6 +18183,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/17 14:57",
+        "name": "陳呈",
+        "operator": "陳呈",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/16 22:39",
         "name": "FB kevin",
