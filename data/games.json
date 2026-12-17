@@ -17688,7 +17688,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797469426403,
+    "lastActiveTime": 1797472097330,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17716,7 +17716,8 @@
       "腳皮": "U88ae9c79ca7f2ef9d91e7678fecf4416",
       "Kevin 何榮煌": "Ude1132beecd5ae53606bf1a04f22167b",
       "周哲儁": "Ud9c980235866b4402d34cdfa250b9aed",
-      "黃政豪": "U04307fbd1087e54ce656086b653a60fd"
+      "黃政豪": "U04307fbd1087e54ce656086b653a60fd",
+      "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17754,7 +17755,9 @@
         "backupLimit": 5,
         "fee": "190",
         "label": "",
-        "list": []
+        "list": [
+          "John"
+        ]
       },
       {
         "title": "8-10",
@@ -17770,6 +17773,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/17 09:48",
+        "name": "John",
+        "operator": "John",
+        "action": "+1",
+        "section": "10-12"
+      },
       {
         "time": "12/17 09:03",
         "name": "黃政豪",
