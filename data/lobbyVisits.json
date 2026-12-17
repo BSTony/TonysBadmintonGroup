@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7366,
+    "viewCount": 7368,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -617,8 +617,8 @@
       "Ua7b3a92ec9d3c578d6a6711ca3353d71": {
         "displayName": "Gary",
         "firstVisit": 1783819442855,
-        "count": 172,
-        "lastVisit": 1797346488056,
+        "count": 173,
+        "lastVisit": 1797518081285,
         "pictureUrl": "https://profile.line-scdn.net/0hre1VhxdsLUocLwAkQrpTNWx_LiA_XnRYZ0oxe319J3gpTGMUNx5iKSspIH52Hj4aNRlrKi57ICgQPFosAnnRfhsfcHshHm8UNkFnqQ"
       },
       "Ua4c9b87ae0f49f0e264f14642944a52e": {
@@ -1623,12 +1623,24 @@
       "U2426640115555c54e79de82f41fe48ee": {
         "displayName": "忠諺",
         "firstVisit": 1797514124729,
-        "count": 1,
-        "lastVisit": 1797514124729,
+        "count": 2,
+        "lastVisit": 1797516271097,
         "pictureUrl": "https://profile.line-scdn.net/0hhY1hpIPQN3YcESfOtwlJCWxBNBw_YG5kN3R-EisUbhIhKHMnMH97RC5GPEckdiN1Y3ErEC1CYRYQAkAQAkfLQhshakchIHUoNn99lQ"
       }
     },
     "logs": [
+      {
+        "time": 1797518081285,
+        "userId": "Ua7b3a92ec9d3c578d6a6711ca3353d71",
+        "displayName": "Gary",
+        "pictureUrl": "https://profile.line-scdn.net/0hre1VhxdsLUocLwAkQrpTNWx_LiA_XnRYZ0oxe319J3gpTGMUNx5iKSspIH52Hj4aNRlrKi57ICgQPFosAnnRfhsfcHshHm8UNkFnqQ"
+      },
+      {
+        "time": 1797516271097,
+        "userId": "U2426640115555c54e79de82f41fe48ee",
+        "displayName": "忠諺",
+        "pictureUrl": "https://profile.line-scdn.net/0hhY1hpIPQN3YcESfOtwlJCWxBNBw_YG5kN3R-EisUbhIhKHMnMH97RC5GPEckdiN1Y3ErEC1CYRYQAkAQAkfLQhshakchIHUoNn99lQ"
+      },
       {
         "time": 1797515290481,
         "userId": "Ue1d19fdc4f72d6fc04484fdc8c32b189",
@@ -13616,18 +13628,6 @@
         "userId": "U3c633bac1ead8ca7a7def805e6f58248",
         "displayName": "小蔡",
         "pictureUrl": ""
-      },
-      {
-        "time": 1792421664895,
-        "userId": "U1cb334975d37ef2d2ef6b7598dc2ea06",
-        "displayName": "Emily🙈🙉🙊",
-        "pictureUrl": "https://profile.line-scdn.net/0hz-HDxm_sJQJlPTqeMoNbPBVtJmhGTHwQT19oYFg9fTBQWmZTHVhiM1Y-fDcKBWRRHgk9M1k8fGdHWRcWSVsfIwY8Z3UMRGEKCgQaNxB4fHFfCjkXCkcjHFNfJFMhBSJUOxooD1RtCVU6VWdUSAUQIgdrekFcdTsEIGpJVGAPS4EKP1JXSFtrYVg7czfd"
-      },
-      {
-        "time": 1792421621586,
-        "userId": "Ua4c9b87ae0f49f0e264f14642944a52e",
-        "displayName": "Chen H.R.",
-        "pictureUrl": "https://profile.line-scdn.net/0ht-ExTO7jKwJoATcw3mhVPBhRKGhLcHIQQW8wM1wJcDdWZW9UQzcwY15WIDJQOGpXTTQ0Ng0IfTVKdQtUP2IZHztvci41NSkjOA4hMDR2PTMjMT4HGiwFMxsHPGgocCtdOAU-LBp1Ejc0MToTBj46bQJ_LWBQNAoTM1ZHVG0zRYEHA1xXRWdlYVUHfTfQ"
       }
     ]
   },
