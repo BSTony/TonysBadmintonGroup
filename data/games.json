@@ -17381,7 +17381,7 @@
     "tag": "",
     "active": true,
     "startTime": 1796948566610,
-    "lastActiveTime": 1797466319591,
+    "lastActiveTime": 1797467224719,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17444,12 +17444,20 @@
           "蘑菇",
           "jack",
           "花花",
-          "©️張CC～©️"
+          "©️張CC～©️",
+          "小金(Chen Pei Hung)"
         ],
         "fee": "200"
       }
     ],
     "history": [
+      {
+        "time": "12/17 08:27",
+        "name": "小金(Chen Pei Hung)",
+        "operator": "小金(Chen Pei Hung)",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/17 08:11",
         "name": "Chris Chen",
