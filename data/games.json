@@ -17703,7 +17703,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797499227825,
+    "lastActiveTime": 1797514645795,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17755,7 +17755,6 @@
           "Yt",
           "Megan",
           "宇哲",
-          "鈞",
           "小可愛",
           "Chen H.R.",
           "Una",
@@ -17792,6 +17791,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/17 21:37",
+        "name": "鈞",
+        "operator": "鈞 (輸入框)",
+        "action": "-1",
+        "section": "8-12"
+      },
       {
         "time": "12/17 17:20",
         "name": "顏鎧霖",
