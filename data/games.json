@@ -17682,7 +17682,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797405193179,
+    "lastActiveTime": 1797467926698,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17754,11 +17754,19 @@
         "label": "",
         "list": [
           "(AK) Seth Hu",
-          "Kevin 何榮煌"
+          "Kevin 何榮煌",
+          "兔兔"
         ]
       }
     ],
     "history": [
+      {
+        "time": "12/17 08:38",
+        "name": "兔兔",
+        "operator": "兔兔(玉儒)",
+        "action": "+1",
+        "section": "8-10"
+      },
       {
         "time": "12/16 15:13",
         "name": "wayne",
