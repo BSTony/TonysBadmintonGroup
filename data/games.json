@@ -17694,7 +17694,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797472593446,
+    "lastActiveTime": 1797499227825,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17724,7 +17724,8 @@
       "周哲儁": "Ud9c980235866b4402d34cdfa250b9aed",
       "黃政豪": "U04307fbd1087e54ce656086b653a60fd",
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
-      "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1"
+      "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1",
+      "顏鎧霖": "U5a101f4a1e77575eb002302374838d5b"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17764,7 +17765,8 @@
         "label": "",
         "list": [
           "John",
-          "Andrew Kuo"
+          "Andrew Kuo",
+          "顏鎧霖"
         ]
       },
       {
@@ -17781,6 +17783,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/17 17:20",
+        "name": "顏鎧霖",
+        "operator": "顏鎧霖",
+        "action": "+1",
+        "section": "10-12"
+      },
       {
         "time": "12/17 09:56",
         "name": "Andrew Kuo",
