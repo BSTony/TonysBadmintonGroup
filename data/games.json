@@ -17703,7 +17703,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797559193937,
+    "lastActiveTime": 1797559681747,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17735,7 +17735,8 @@
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
       "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1",
       "顏鎧霖": "U5a101f4a1e77575eb002302374838d5b",
-      "Hsin": "U6828d5fa68c1c92cf8a000b9b253a66d"
+      "Hsin": "U6828d5fa68c1c92cf8a000b9b253a66d",
+      "Sammy Su": "U092196c10fe7e15591482c6b7942a147"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17763,7 +17764,8 @@
           "宇軒",
           "wayne",
           "周哲儁",
-          "黃政豪"
+          "黃政豪",
+          "Sammy Su"
         ]
       },
       {
@@ -17794,6 +17796,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/18 10:08",
+        "name": "Sammy Su",
+        "operator": "Sammy Su",
+        "action": "+1",
+        "section": "8-12"
+      },
       {
         "time": "12/18 09:59",
         "name": "Hsin",
