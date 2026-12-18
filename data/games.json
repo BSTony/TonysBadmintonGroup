@@ -18277,7 +18277,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797555829004,
+    "lastActiveTime": 1797555831032,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18288,7 +18288,6 @@
       "Iven": true,
       "Mina": true,
       "Wayne": true,
-      "曾Jim凱": true,
       "陳呈": true,
       "杜威霖 Andy": true,
       "周則鼎": true
@@ -18320,7 +18319,6 @@
           "Iven",
           "Mina",
           "Wayne",
-          "曾Jim凱",
           "陳呈",
           "杜威霖 Andy",
           "周則鼎",
@@ -18336,6 +18334,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:03",
+        "name": "曾Jim凱",
+        "operator": "曾Jim凱",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:03",
         "name": "Ashely",
