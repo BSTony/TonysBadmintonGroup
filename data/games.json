@@ -18277,7 +18277,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797555667061,
+    "lastActiveTime": 1797555690143,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18304,7 +18304,9 @@
       "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
       "杜威霖 Andy": "U8b4e160fd2505afd265b09e8f651ebab",
       "周則鼎": "Uf2f63c157d1e4f7e5d289d377c568582",
-      "海棠": "Ufa8dba5febf9f719da07f7e507391a21"
+      "海棠": "Ufa8dba5febf9f719da07f7e507391a21",
+      "蘑菇": "Uc43566842467f11722b3ce7a8b6d5746",
+      "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18323,12 +18325,28 @@
           "陳呈",
           "杜威霖 Andy",
           "周則鼎",
-          "海棠"
+          "海棠",
+          "蘑菇",
+          "陳文凱"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:01",
+        "name": "陳文凱",
+        "operator": "陳文凱",
+        "action": "+1",
+        "section": "報名名單"
+      },
+      {
+        "time": "12/18 09:01",
+        "name": "蘑菇",
+        "operator": "蘑菇",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:01",
         "name": "Kay",
