@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7422,
+    "viewCount": 7427,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -253,8 +253,8 @@
       "Ua158cf62dfd0ee9c8171a29263d9da11": {
         "displayName": "曾Jim凱",
         "firstVisit": 1783331916444,
-        "count": 146,
-        "lastVisit": 1797572007749,
+        "count": 147,
+        "lastVisit": 1797583683670,
         "pictureUrl": "https://profile.line-scdn.net/0h5-fiC6LKagJLEHQVLBYUPDtAaWhoYTMQbnJxM3oYZDd_cCldMnZ1Yi0RZzR3IypcNSQhMXpCYWJpWCkfOTZRASNKVWBqU0RcBX9XZSJIdFogQi0GDAl6DyxtVTV1IF8WDyJ7eD9zNmgLXk4ubnN9LCZFbXUgYWU9OUcGVE4iBIEkEh1XZnYkYXYWPDfz"
       },
       "Ud33e6f76c7549fb90abe4440b1735805": {
@@ -295,8 +295,8 @@
       "U2ea89b78f1546c61adda03c7dd8704d5": {
         "displayName": "賴柚子",
         "firstVisit": 1783341633415,
-        "count": 193,
-        "lastVisit": 1797557141510,
+        "count": 194,
+        "lastVisit": 1797584169772,
         "pictureUrl": "https://profile.line-scdn.net/0hQ3AjyKLDDhxsExNYXZ5wIhxDDXZPYlcOSXQSLlwaAyhUdk0YRiZAel0aBCtYJ0sZEnQWLl0TA3xOJjUfQDUJeQR7KCVYfDkeFQs3ChxxLXMRUVUIPgEKGzBNUEwXZzsSQDEBIVBXOVoafkwaNio-MylRO1BNVRYPHERiSmkhYJ8DEXlJQXVAf1EVWCnU"
       },
       "Uc8b0e0ef7ca58b387136a28642742b7d": {
@@ -540,8 +540,8 @@
       "U7c381eceb3dee900bbd30b986a0f8357": {
         "displayName": "陳宜蓁",
         "firstVisit": 1783609656924,
-        "count": 177,
-        "lastVisit": 1797572312039,
+        "count": 179,
+        "lastVisit": 1797584216719,
         "pictureUrl": "https://profile.line-scdn.net/0hoOMxg2S1MGBgAS9rlsROXhBRMwpDcGlyS2Z8VFIEPgVdM3ZlRDArAVMJagQKNX82TW98AwVVZ1FCNARqRDgGDhx5Di9ZQx41BGYYZAF0NycJV3UxRWUERSJyLBUESgw1DQEreAZ9CjQpQQRQFCAUdg9hPgYuWQlYGFZcNmUzXuMPA0c1TWd-A10HZlXY"
       },
       "U522577348e19db90574e8dd6b95de386": {
@@ -901,8 +901,9 @@
       "Ue015f59a5318865dc7dd12237bb6e54e": {
         "displayName": "林穎新",
         "firstVisit": 1785203050112,
-        "count": 2,
-        "lastVisit": 1785203116967
+        "count": 3,
+        "lastVisit": 1797582847454,
+        "pictureUrl": "https://profile.line-scdn.net/0hujIIV6CMKkVkMDXTABRUexRgKS9HQXNXGwIwJFliJiINBm5HTFI2K1Q5d3BRCG8UHFVlJwM5cnBGViR1GyEYW1h7AxJRcyVQJjADeAtVfAUMHGgWDS0yf1VqfA0JS2hHNBM_TTRPcXIKXQNIMTECYBV7KyIZcDFRF2dGE2ECRMYLMl0QSVZkJlk2fHDc"
       },
       "Uabd137f614436b86b108a0de005bea22": {
         "displayName": "張佳富",
@@ -1629,6 +1630,36 @@
       }
     },
     "logs": [
+      {
+        "time": 1797584216719,
+        "userId": "U7c381eceb3dee900bbd30b986a0f8357",
+        "displayName": "陳宜蓁",
+        "pictureUrl": "https://profile.line-scdn.net/0hoOMxg2S1MGBgAS9rlsROXhBRMwpDcGlyS2Z8VFIEPgVdM3ZlRDArAVMJagQKNX82TW98AwVVZ1FCNARqRDgGDhx5Di9ZQx41BGYYZAF0NycJV3UxRWUERSJyLBUESgw1DQEreAZ9CjQpQQRQFCAUdg9hPgYuWQlYGFZcNmUzXuMPA0c1TWd-A10HZlXY"
+      },
+      {
+        "time": 1797584169772,
+        "userId": "U2ea89b78f1546c61adda03c7dd8704d5",
+        "displayName": "賴柚子",
+        "pictureUrl": "https://profile.line-scdn.net/0hQ3AjyKLDDhxsExNYXZ5wIhxDDXZPYlcOSXQSLlwaAyhUdk0YRiZAel0aBCtYJ0sZEnQWLl0TA3xOJjUfQDUJeQR7KCVYfDkeFQs3ChxxLXMRUVUIPgEKGzBNUEwXZzsSQDEBIVBXOVoafkwaNio-MylRO1BNVRYPHERiSmkhYJ8DEXlJQXVAf1EVWCnU"
+      },
+      {
+        "time": 1797583683670,
+        "userId": "Ua158cf62dfd0ee9c8171a29263d9da11",
+        "displayName": "曾Jim凱",
+        "pictureUrl": "https://profile.line-scdn.net/0h5-fiC6LKagJLEHQVLBYUPDtAaWhoYTMQbnJxM3oYZDd_cCldMnZ1Yi0RZzR3IypcNSQhMXpCYWJpWCkfOTZRASNKVWBqU0RcBX9XZSJIdFogQi0GDAl6DyxtVTV1IF8WDyJ7eD9zNmgLXk4ubnN9LCZFbXUgYWU9OUcGVE4iBIEkEh1XZnYkYXYWPDfz"
+      },
+      {
+        "time": 1797582847454,
+        "userId": "Ue015f59a5318865dc7dd12237bb6e54e",
+        "displayName": "林穎新",
+        "pictureUrl": "https://profile.line-scdn.net/0hujIIV6CMKkVkMDXTABRUexRgKS9HQXNXGwIwJFliJiINBm5HTFI2K1Q5d3BRCG8UHFVlJwM5cnBGViR1GyEYW1h7AxJRcyVQJjADeAtVfAUMHGgWDS0yf1VqfA0JS2hHNBM_TTRPcXIKXQNIMTECYBV7KyIZcDFRF2dGE2ECRMYLMl0QSVZkJlk2fHDc"
+      },
+      {
+        "time": 1797581208078,
+        "userId": "U7c381eceb3dee900bbd30b986a0f8357",
+        "displayName": "陳宜蓁",
+        "pictureUrl": "https://profile.line-scdn.net/0hoOMxg2S1MGBgAS9rlsROXhBRMwpDcGlyS2Z8VFIEPgVdM3ZlRDArAVMJagQKNX82TW98AwVVZ1FCNARqRDgGDhx5Di9ZQx41BGYYZAF0NycJV3UxRWUERSJyLBUESgw1DQEreAZ9CjQpQQRQFCAUdg9hPgYuWQlYGFZcNmUzXuMPA0c1TWd-A10HZlXY"
+      },
       {
         "time": 1797578065392,
         "userId": "U0220a13b4aec2dec044ce073925f0df9",
@@ -13598,36 +13629,6 @@
         "userId": "U9dc6c7ab7d49487c4dcb70caf20195b0",
         "displayName": "謝東霖 Tony",
         "pictureUrl": "https://profile.line-scdn.net/0hkD2koqA2NGsfEiZx26pKFG9CNwE8Y215NnN8WCoUOg8gJ3Q5YXB5XnlAblggcHE8YXB5WCMQb1gTAUMNAUTIXxgiaVoiI3Y1NXx-iA"
-      },
-      {
-        "time": 1792570862109,
-        "userId": "U25072e535431b2a5f5171da879630958",
-        "displayName": "莎莎",
-        "pictureUrl": "https://profile.line-scdn.net/0hpSNdxL8tL3xjHTvnQl1RAxNNLBZAbHZuGH9iTVAdeE1dJT8pHXswElVNcx9ZKW9-SChiGQZId0tvDlgafUvTSGQtck1eLG0iSXNlnw"
-      },
-      {
-        "time": 1792568788094,
-        "userId": "Ude1132beecd5ae53606bf1a04f22167b",
-        "displayName": "Kevin 何榮煌",
-        "pictureUrl": "https://profile.line-scdn.net/0m01b593797251f6cff9ad935da48e64019b571f88684d"
-      },
-      {
-        "time": 1792555225250,
-        "userId": "U686c1e267e22b64878d4b010f728f2d1",
-        "displayName": "Alfred",
-        "pictureUrl": "https://profile.line-scdn.net/0hBoKy_ExCHUBmAAIZ1O1jfhZQHipFcURST2cHIVYJSicLM1MVQ2YAdFRXFyBdY1MVTG9ULlMEEHJENAITLQ9bZyN6BDYiNRhJHw8RJgZYEDA6Uh9lS2IxQhpkMys7bSdjDgUgLjdyIiodQhFTLzUBJQgFPnkMU1hxIVdxFmMyc8MJAmoVS2ZTI1sGS3Xe"
-      },
-      {
-        "time": 1792553621910,
-        "userId": "Ua7b3a92ec9d3c578d6a6711ca3353d71",
-        "displayName": "Gary",
-        "pictureUrl": "https://profile.line-scdn.net/0hre1VhxdsLUocLwAkQrpTNWx_LiA_XnRYZ0oxe319J3gpTGMUNx5iKSspIH52Hj4aNRlrKi57ICgQPFosAnnRfhsfcHshHm8UNkFnqQ"
-      },
-      {
-        "time": 1792553489147,
-        "userId": "U092196c10fe7e15591482c6b7942a147",
-        "displayName": "Sammy Su",
-        "pictureUrl": "https://profile.line-scdn.net/0hLDaGz3uSE2tMPgxb931tFDxuEAFvT0p5aVhYD3A7H192WlI6YFtZCHFrSll2XF1qZFBdCX4_RAhALWQNUmjvX0sOTlpxD1E1ZlBZiA"
       }
     ]
   },
