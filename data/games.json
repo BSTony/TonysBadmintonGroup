@@ -18295,7 +18295,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797557932454,
+    "lastActiveTime": 1797566065921,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18354,12 +18354,20 @@
           "妙友",
           "©️張CC～©️",
           "林煥杰",
-          "小金(Chen Pei Hung)"
+          "小金(Chen Pei Hung)",
+          "小黑"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 11:54",
+        "name": "小黑",
+        "operator": "陳宜蓁",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:38",
         "name": "小金(Chen Pei Hung)",
