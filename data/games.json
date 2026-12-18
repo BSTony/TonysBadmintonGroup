@@ -18277,7 +18277,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797556968625,
+    "lastActiveTime": 1797557932454,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18307,7 +18307,8 @@
       "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
       "Bravo(小白）": "Ucfe77916ae6fa86c19895f6f8cac5aca",
       "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
-      "林煥杰": "Ub2e84850d9446141bcb1ae89ec450821"
+      "林煥杰": "Ub2e84850d9446141bcb1ae89ec450821",
+      "小金(Chen Pei Hung)": "Ue1d19fdc4f72d6fc04484fdc8c32b189"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18334,12 +18335,20 @@
           "妙",
           "妙友",
           "©️張CC～©️",
-          "林煥杰"
+          "林煥杰",
+          "小金(Chen Pei Hung)"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:38",
+        "name": "小金(Chen Pei Hung)",
+        "operator": "小金(Chen Pei Hung)",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:22",
         "name": "林煥杰",
