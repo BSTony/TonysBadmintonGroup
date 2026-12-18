@@ -18277,7 +18277,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797555700303,
+    "lastActiveTime": 1797555708987,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18330,12 +18330,20 @@
           "蘑菇",
           "陳文凱",
           "Bravo(小白）",
-          "Allen"
+          "Allen",
+          "忠諺"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:01",
+        "name": "忠諺",
+        "operator": "Bravo(小白）",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:01",
         "name": "Allen",
