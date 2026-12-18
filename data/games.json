@@ -18277,7 +18277,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797556071866,
+    "lastActiveTime": 1797556081454,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18329,12 +18329,20 @@
           "Allen",
           "忠諺",
           "Tank",
-          "妙"
+          "妙",
+          "妙友"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:08",
+        "name": "妙友",
+        "operator": "喻心平",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:07",
         "name": "妙",
