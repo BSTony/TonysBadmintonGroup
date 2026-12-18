@@ -18295,7 +18295,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797566083503,
+    "lastActiveTime": 1797566129621,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18355,13 +18355,19 @@
           "©️張CC～©️",
           "林煥杰",
           "小金(Chen Pei Hung)",
-          "小黑",
-          "喻心平"
+          "小黑"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 11:55",
+        "name": "喻心平",
+        "operator": "陳宜蓁",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 11:54",
         "name": "喻心平",
