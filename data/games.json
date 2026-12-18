@@ -18295,7 +18295,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797569171115,
+    "lastActiveTime": 1797571951613,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18354,12 +18354,20 @@
           "©️張CC～©️",
           "林煥杰",
           "小金(Chen Pei Hung)",
-          "小黑"
+          "小黑",
+          "勝智"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 13:32",
+        "name": "勝智",
+        "operator": "小金(Chen Pei Hung)",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 12:46",
         "name": "陳文凱",
