@@ -18277,7 +18277,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797556081454,
+    "lastActiveTime": 1797556285807,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18305,7 +18305,8 @@
       "海棠": "Ufa8dba5febf9f719da07f7e507391a21",
       "蘑菇": "Uc43566842467f11722b3ce7a8b6d5746",
       "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
-      "Bravo(小白）": "Ucfe77916ae6fa86c19895f6f8cac5aca"
+      "Bravo(小白）": "Ucfe77916ae6fa86c19895f6f8cac5aca",
+      "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18330,12 +18331,20 @@
           "忠諺",
           "Tank",
           "妙",
-          "妙友"
+          "妙友",
+          "©️張CC～©️"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:11",
+        "name": "©️張CC～©️",
+        "operator": "©️張CC～©️",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:08",
         "name": "妙友",
