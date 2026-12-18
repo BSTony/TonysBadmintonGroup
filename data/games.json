@@ -17703,7 +17703,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797070340716,
-    "lastActiveTime": 1797514653890,
+    "lastActiveTime": 1797559193937,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -17734,7 +17734,8 @@
       "黃政豪": "U04307fbd1087e54ce656086b653a60fd",
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
       "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1",
-      "顏鎧霖": "U5a101f4a1e77575eb002302374838d5b"
+      "顏鎧霖": "U5a101f4a1e77575eb002302374838d5b",
+      "Hsin": "U6828d5fa68c1c92cf8a000b9b253a66d"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -17774,7 +17775,8 @@
         "list": [
           "John",
           "Andrew Kuo",
-          "顏鎧霖"
+          "顏鎧霖",
+          "Hsin"
         ]
       },
       {
@@ -17792,6 +17794,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:59",
+        "name": "Hsin",
+        "operator": "Hsin",
+        "action": "+1",
+        "section": "10-12"
+      },
       {
         "time": "12/17 21:37",
         "name": "鈞",
