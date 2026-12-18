@@ -18277,7 +18277,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797555831032,
+    "lastActiveTime": 1797556071866,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18328,12 +18328,20 @@
           "Bravo(小白）",
           "Allen",
           "忠諺",
-          "Tank"
+          "Tank",
+          "妙"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:07",
+        "name": "妙",
+        "operator": "喻心平",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:03",
         "name": "曾Jim凱",
