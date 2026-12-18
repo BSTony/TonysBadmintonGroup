@@ -18295,7 +18295,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797566129621,
+    "lastActiveTime": 1797569171115,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18345,7 +18345,6 @@
           "周則鼎",
           "海棠",
           "蘑菇",
-          "陳文凱",
           "Bravo(小白）",
           "Allen",
           "忠諺",
@@ -18361,6 +18360,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/18 12:46",
+        "name": "陳文凱",
+        "operator": "陳文凱 (輸入框)",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 11:55",
         "name": "喻心平",
