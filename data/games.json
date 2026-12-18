@@ -18277,7 +18277,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797556285807,
+    "lastActiveTime": 1797556968625,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18306,7 +18306,8 @@
       "蘑菇": "Uc43566842467f11722b3ce7a8b6d5746",
       "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
       "Bravo(小白）": "Ucfe77916ae6fa86c19895f6f8cac5aca",
-      "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5"
+      "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
+      "林煥杰": "Ub2e84850d9446141bcb1ae89ec450821"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18332,12 +18333,20 @@
           "Tank",
           "妙",
           "妙友",
-          "©️張CC～©️"
+          "©️張CC～©️",
+          "林煥杰"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/18 09:22",
+        "name": "林煥杰",
+        "operator": "林煥杰",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 09:11",
         "name": "©️張CC～©️",
