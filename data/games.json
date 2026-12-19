@@ -18591,6 +18591,7 @@
         ],
         "fee": "230"
       }
-    ]
+    ],
+    "isManualEnded": false
   }
 }
