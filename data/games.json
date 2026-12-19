@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797658746969,
+    "lastActiveTime": 1797658762902,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18135,12 +18135,20 @@
           "彤彤",
           "宇恆",
           "海歐",
-          "FB 毅凡1"
+          "FB 毅凡1",
+          "FB 毅凡2"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/19 13:39",
+        "name": "FB 毅凡2",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/19 13:39",
         "name": "FB 毅凡1",
