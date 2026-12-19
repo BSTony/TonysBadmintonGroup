@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797654933987,
+    "lastActiveTime": 1797658746969,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18134,12 +18134,20 @@
           "Rose",
           "彤彤",
           "宇恆",
-          "海歐"
+          "海歐",
+          "FB 毅凡1"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/19 13:39",
+        "name": "FB 毅凡1",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/19 12:35",
         "name": "海歐",
