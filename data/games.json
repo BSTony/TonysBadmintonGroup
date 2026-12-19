@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797654743616,
+    "lastActiveTime": 1797654933987,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18109,7 +18109,8 @@
       "黃政豪": "U04307fbd1087e54ce656086b653a60fd",
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
-      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58"
+      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
+      "海歐": "U71722ba5b6d293701e521f748d85c730"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18132,12 +18133,20 @@
           "丁丁",
           "Rose",
           "彤彤",
-          "宇恆"
+          "宇恆",
+          "海歐"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/19 12:35",
+        "name": "海歐",
+        "operator": "海歐",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/19 12:32",
         "name": "宇恆",
