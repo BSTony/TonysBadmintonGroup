@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797658762902,
+    "lastActiveTime": 1797682105640,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18110,7 +18110,8 @@
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
       "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
-      "海歐": "U71722ba5b6d293701e521f748d85c730"
+      "海歐": "U71722ba5b6d293701e521f748d85c730",
+      "JoeLin": "U8359dca0b543da49dab9a0215b90c137"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18136,12 +18137,20 @@
           "宇恆",
           "海歐",
           "FB 毅凡1",
-          "FB 毅凡2"
+          "FB 毅凡2",
+          "JoeLin"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/19 20:08",
+        "name": "JoeLin",
+        "operator": "JoeLin",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/19 13:39",
         "name": "FB 毅凡2",
