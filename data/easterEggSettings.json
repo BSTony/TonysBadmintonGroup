@@ -69,6 +69,14 @@
       "prize": null,
       "prizeAt": null,
       "updatedAt": 1797291457433
+    },
+    {
+      "uid": "U71722ba5b6d293701e521f748d85c730",
+      "name": "海歐",
+      "kills": 1,
+      "prize": null,
+      "prizeAt": null,
+      "updatedAt": 1797654949942
     }
   ],
   "christmasStock": {
