@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797430461960,
+    "lastActiveTime": 1797654743616,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18131,12 +18131,20 @@
           "Yt",
           "丁丁",
           "Rose",
-          "彤彤"
+          "彤彤",
+          "宇恆"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/19 12:32",
+        "name": "宇恆",
+        "operator": "丁偉翔（丁丁）",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/16 22:14",
         "name": "彤彤",
