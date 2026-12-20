@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797739980717,
+    "lastActiveTime": 1797741867728,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18112,7 +18112,8 @@
       "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
       "海歐": "U71722ba5b6d293701e521f748d85c730",
       "JoeLin": "U8359dca0b543da49dab9a0215b90c137",
-      "王彥博 Albert": "Ue659dd9df6fe00241198ecd79d0da433"
+      "王彥博 Albert": "Ue659dd9df6fe00241198ecd79d0da433",
+      "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18139,12 +18140,20 @@
           "海歐",
           "FB 毅凡1",
           "FB 毅凡2",
-          "JoeLin"
+          "JoeLin",
+          "FiFi"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/20 12:44",
+        "name": "FiFi",
+        "operator": "FiFi",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/20 12:13",
         "name": "王彥博 Albert",
