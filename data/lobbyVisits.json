@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7505,
+    "viewCount": 7508,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -1129,8 +1129,8 @@
       "U1920cbbd7be6a8816939be44d4d0e1f2": {
         "displayName": "FiFi",
         "firstVisit": 1787198716408,
-        "count": 29,
-        "lastVisit": 1797741866248,
+        "count": 30,
+        "lastVisit": 1797786829974,
         "pictureUrl": "https://profile.line-scdn.net/0hjyv_6BtwNVZbJivZR7BLKSt2Njx4V2xEdhd4YG0nbGMxEHdQI0h5NzkgP2JuEXcJIEQvNmkhOTNXNUIwRXDJYlwWaGdmF3cIcUh_tQ"
       },
       "U07da54f66d0a500df5b2db748bde73a9": {
@@ -1297,8 +1297,8 @@
       "Ucfe77916ae6fa86c19895f6f8cac5aca": {
         "displayName": "Bravo(小白）",
         "firstVisit": 1789125895812,
-        "count": 33,
-        "lastVisit": 1797570725486,
+        "count": 34,
+        "lastVisit": 1797789184233,
         "pictureUrl": "https://profile.line-scdn.net/0h42wPhxYyax1aKXifiREVYip5aHd5WDIPfxgkLjt-YnkzEXhMIkgifj8sNio3TXlPdkYkfG8vZSlWOhx7RH-XKV0ZNixnGClDcEch_g"
       },
       "U5188f7b1380f9b687655e4806fd43f2b": {
@@ -1631,12 +1631,30 @@
       "U71722ba5b6d293701e521f748d85c730": {
         "displayName": "海歐",
         "firstVisit": 1797645959773,
-        "count": 3,
-        "lastVisit": 1797654927834,
+        "count": 4,
+        "lastVisit": 1797788675193,
         "pictureUrl": "https://profile.line-scdn.net/0h5-vD9x2UagJbPXdxBNMUPCttaWh4TDMQdF8sY280YGJnWStQdgl3YT47Y2dhXylRcVl1Zzk_ZzZ5X20_ITlgBy5OT1IzClMjLyshZxZbZ2YGD0QBPzByBRdgYXIRdzEOMjAjGz01cDsPCFQSM10mLDU4M0sPfVIXcWoGVF4PBIE0Px1XdlskYWY7PDfj"
       }
     },
     "logs": [
+      {
+        "time": 1797789184233,
+        "userId": "Ucfe77916ae6fa86c19895f6f8cac5aca",
+        "displayName": "Bravo(小白）",
+        "pictureUrl": "https://profile.line-scdn.net/0h42wPhxYyax1aKXifiREVYip5aHd5WDIPfxgkLjt-YnkzEXhMIkgifj8sNio3TXlPdkYkfG8vZSlWOhx7RH-XKV0ZNixnGClDcEch_g"
+      },
+      {
+        "time": 1797788675193,
+        "userId": "U71722ba5b6d293701e521f748d85c730",
+        "displayName": "海歐",
+        "pictureUrl": "https://profile.line-scdn.net/0h5-vD9x2UagJbPXdxBNMUPCttaWh4TDMQdF8sY280YGJnWStQdgl3YT47Y2dhXylRcVl1Zzk_ZzZ5X20_ITlgBy5OT1IzClMjLyshZxZbZ2YGD0QBPzByBRdgYXIRdzEOMjAjGz01cDsPCFQSM10mLDU4M0sPfVIXcWoGVF4PBIE0Px1XdlskYWY7PDfj"
+      },
+      {
+        "time": 1797786829974,
+        "userId": "U1920cbbd7be6a8816939be44d4d0e1f2",
+        "displayName": "FiFi",
+        "pictureUrl": "https://profile.line-scdn.net/0hjyv_6BtwNVZbJivZR7BLKSt2Njx4V2xEdhd4YG0nbGMxEHdQI0h5NzkgP2JuEXcJIEQvNmkhOTNXNUIwRXDJYlwWaGdmF3cIcUh_tQ"
+      },
       {
         "time": 1797783948606,
         "userId": "U727a70f5e61d58e7b47554222d68ae5e",
@@ -13618,24 +13636,6 @@
         "userId": "U1a05e97623cee1f79b0876626e88f0ab",
         "displayName": "Wayne",
         "pictureUrl": "https://profile.line-scdn.net/0hOz6QC2p6EFUbKA6J6vZua2t4Ez84WUlHNU9XNX4sRmJyS1YLYBxZMy0tTmcjTwVXZE1fNisqTzU5eQUKQhkle0luDQZ8fQwDQSgjdkAqOh0ncCFHSBQ5dDJVGTNgTEt-VEc2YS1NSjBneyloYCs-SHpVBQBuBCwfd398Ax4aftZ0KmcANk5eNiYuRmCj"
-      },
-      {
-        "time": 1792690722920,
-        "userId": "U1cb334975d37ef2d2ef6b7598dc2ea06",
-        "displayName": "Emily🙈🙉🙊",
-        "pictureUrl": "https://profile.line-scdn.net/0hz-HDxm_sJQJlPTqeMoNbPBVtJmhGTHwQT19oYFg9fTBQWmZTHVhiM1Y-fDcKBWRRHgk9M1k8fGdHWRcWSVsfIwY8Z3UMRGEKCgQaNxB4fHFfCjkXCkcjHFNfJFMhBSJUOxooD1RtCVU6VWdUSAUQIgdrekFcdTsEIGpJVGAPS4EKP1JXSFtrYVg7czfd"
-      },
-      {
-        "time": 1792688427846,
-        "userId": "U9dc6c7ab7d49487c4dcb70caf20195b0",
-        "displayName": "謝東霖 Tony",
-        "pictureUrl": "https://profile.line-scdn.net/0hkD2koqA2NGsfEiZx26pKFG9CNwE8Y215NnN8WCoUOg8gJ3Q5YXB5XnlAblggcHE8YXB5WCMQb1gTAUMNAUTIXxgiaVoiI3Y1NXx-iA"
-      },
-      {
-        "time": 1792685009078,
-        "userId": "U09a1aa508e86556361cca6333ee4190e",
-        "displayName": "劉櫂弘",
-        "pictureUrl": "https://profile.line-scdn.net/0h3yJ_bhQVbFZnJnCnGScSaBd2bzxEVzVESRB3YAYuM2FcEy4ESUAhMFQnYmRSFHxUS0AlOFZ2ZTJFbUJnMh8kdxpaNzxYFlIINBw_eRsvbCM-V1dAQyVoSAsnaj89d2trIichZBB9dR8NSEpcLzknUSYiQRsjXUlWD3EAAGIUAtUIJBsDSkAiNVogOmPf"
       }
     ]
   },
