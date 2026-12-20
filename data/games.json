@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797774022248,
+    "lastActiveTime": 1797786832363,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18141,7 +18141,6 @@
           "FB 毅凡1",
           "FB 毅凡2",
           "JoeLin",
-          "FiFi",
           "花花",
           "柚子"
         ],
@@ -18149,6 +18148,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/21 01:13",
+        "name": "FiFi",
+        "operator": "FiFi",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/20 21:40",
         "name": "柚子",
