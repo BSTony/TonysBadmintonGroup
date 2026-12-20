@@ -18373,7 +18373,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797740882394,
+    "lastActiveTime": 1797749551511,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18406,7 +18406,8 @@
       "林煥杰": "Ub2e84850d9446141bcb1ae89ec450821",
       "小金(Chen Pei Hung)": "Ue1d19fdc4f72d6fc04484fdc8c32b189",
       "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2",
-      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58"
+      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
+      "Matt孟錡": "U33ec3d57827236fa5ed0f2da4c6e8205"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18437,12 +18438,20 @@
           "小黑",
           "勝智",
           "FiFi",
-          "Yt"
+          "Yt",
+          "Matt孟錡"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/20 14:52",
+        "name": "Matt孟錡",
+        "operator": "Matt孟錡",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/20 12:28",
         "name": "Yt",
