@@ -18364,7 +18364,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797594019676,
+    "lastActiveTime": 1797740882394,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18396,7 +18396,8 @@
       "©️張CC～©️": "Ua5ba1a0ad7f4687b4075563e722331c5",
       "林煥杰": "Ub2e84850d9446141bcb1ae89ec450821",
       "小金(Chen Pei Hung)": "Ue1d19fdc4f72d6fc04484fdc8c32b189",
-      "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2"
+      "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2",
+      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18426,12 +18427,20 @@
           "小金(Chen Pei Hung)",
           "小黑",
           "勝智",
-          "FiFi"
+          "FiFi",
+          "Yt"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/20 12:28",
+        "name": "Yt",
+        "operator": "Yt",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/18 19:40",
         "name": "FiFi",
