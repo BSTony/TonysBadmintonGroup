@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797739959304,
+    "lastActiveTime": 1797739980717,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18139,13 +18139,19 @@
           "海歐",
           "FB 毅凡1",
           "FB 毅凡2",
-          "JoeLin",
-          "王彥博 Albert"
+          "JoeLin"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/20 12:13",
+        "name": "王彥博 Albert",
+        "operator": "王彥博 Albert",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/20 12:12",
         "name": "王彥博 Albert",
