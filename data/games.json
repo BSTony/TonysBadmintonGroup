@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797827680739,
+    "lastActiveTime": 1797839190942,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18141,7 +18141,6 @@
           "海歐",
           "FB 毅凡1",
           "FB 毅凡2",
-          "JoeLin",
           "花花",
           "柚子",
           "｜TOYOTA｜光復所-國熏🚗"
@@ -18150,6 +18149,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/21 15:46",
+        "name": "JoeLin",
+        "operator": "JoeLin",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/21 12:34",
         "name": "｜TOYOTA｜光復所-國熏🚗",
