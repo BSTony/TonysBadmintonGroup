@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797853365729,
+    "lastActiveTime": 1797859422037,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18106,7 +18106,9 @@
       "Mike 朋友": true,
       "楊程鈞": true,
       "Yt": true,
-      "海歐": true
+      "海歐": true,
+      "FB 毅凡1": true,
+      "FB 毅凡2": true
     },
     "uidMap": {
       "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
