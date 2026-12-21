@@ -18315,7 +18315,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797338474505,
-    "lastActiveTime": 1797852721675,
+    "lastActiveTime": 1797859412797,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18357,7 +18357,6 @@
           "FB kevin",
           "FB 曾耀賢1",
           "FB 曾耀賢2",
-          "FB 蘇福",
           "FB Frank1",
           "FB Frank2"
         ],
@@ -18365,6 +18364,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/21 21:23",
+        "name": "FB 蘇福",
+        "operator": "謝東霖 Tony",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/21 19:32",
         "name": "FB Frank2",
