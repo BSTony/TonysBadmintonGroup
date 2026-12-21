@@ -18088,7 +18088,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797290303962,
-    "lastActiveTime": 1797786832363,
+    "lastActiveTime": 1797827680739,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18113,7 +18113,8 @@
       "海歐": "U71722ba5b6d293701e521f748d85c730",
       "JoeLin": "U8359dca0b543da49dab9a0215b90c137",
       "王彥博 Albert": "Ue659dd9df6fe00241198ecd79d0da433",
-      "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2"
+      "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2",
+      "｜TOYOTA｜光復所-國熏🚗": "Uf25c0a39aeb2203037cad0ffc4f3832d"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18142,12 +18143,20 @@
           "FB 毅凡2",
           "JoeLin",
           "花花",
-          "柚子"
+          "柚子",
+          "｜TOYOTA｜光復所-國熏🚗"
         ],
         "fee": "230"
       }
     ],
     "history": [
+      {
+        "time": "12/21 12:34",
+        "name": "｜TOYOTA｜光復所-國熏🚗",
+        "operator": "｜TOYOTA｜光復所-國熏🚗",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/21 01:13",
         "name": "FiFi",
