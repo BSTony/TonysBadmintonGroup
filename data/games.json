@@ -18309,7 +18309,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797338474505,
-    "lastActiveTime": 1797835036914,
+    "lastActiveTime": 1797850136016,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18350,12 +18350,20 @@
           "海棠",
           "FB kevin",
           "FB 曾耀賢1",
-          "FB 曾耀賢2"
+          "FB 曾耀賢2",
+          "FB 蘇福"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/21 18:48",
+        "name": "FB 蘇福",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/21 14:37",
         "name": "FB 曾耀賢2",
