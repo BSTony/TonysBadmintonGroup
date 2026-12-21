@@ -18303,7 +18303,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797338474505,
-    "lastActiveTime": 1797490626740,
+    "lastActiveTime": 1797835023676,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18342,12 +18342,20 @@
           "Jet",
           "周則鼎",
           "海棠",
-          "FB kevin"
+          "FB kevin",
+          "FB 曾耀賢1"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/21 14:37",
+        "name": "FB 曾耀賢1",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/17 14:57",
         "name": "陳呈",
