@@ -18471,7 +18471,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797860611356,
+    "lastActiveTime": 1797898198137,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18505,7 +18505,8 @@
       "小金(Chen Pei Hung)": "Ue1d19fdc4f72d6fc04484fdc8c32b189",
       "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2",
       "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
-      "Matt孟錡": "U33ec3d57827236fa5ed0f2da4c6e8205"
+      "Matt孟錡": "U33ec3d57827236fa5ed0f2da4c6e8205",
+      "JoeLin": "U8359dca0b543da49dab9a0215b90c137"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18538,12 +18539,20 @@
           "FiFi",
           "Yt",
           "Matt孟錡",
-          "小胖"
+          "小胖",
+          "JoeLin"
         ],
         "fee": "230/20人以上200"
       }
     ],
     "history": [
+      {
+        "time": "12/22 08:09",
+        "name": "JoeLin",
+        "operator": "JoeLin",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/21 21:43",
         "name": "小胖",
