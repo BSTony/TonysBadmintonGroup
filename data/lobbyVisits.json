@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7569,
+    "viewCount": 7574,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -295,8 +295,8 @@
       "U2ea89b78f1546c61adda03c7dd8704d5": {
         "displayName": "賴柚子",
         "firstVisit": 1783341633415,
-        "count": 205,
-        "lastVisit": 1797852868086,
+        "count": 207,
+        "lastVisit": 1797913212147,
         "pictureUrl": "https://profile.line-scdn.net/0hQ3AjyKLDDhxsExNYXZ5wIhxDDXZPYlcOSXQSLlwaAyhUdk0YRiZAel0aBCtYJ0sZEnQWLl0TA3xOJjUfQDUJeQR7KCVYfDkeFQs3ChxxLXMRUVUIPgEKGzBNUEwXZzsSQDEBIVBXOVoafkwaNio-MylRO1BNVRYPHERiSmkhYJ8DEXlJQXVAf1EVWCnU"
       },
       "Uc8b0e0ef7ca58b387136a28642742b7d": {
@@ -444,8 +444,8 @@
       "Uf077846a21900f6e03afdf8e678bc1ab": {
         "displayName": "Tank Lin",
         "firstVisit": 1783519681876,
-        "count": 70,
-        "lastVisit": 1797771664360,
+        "count": 71,
+        "lastVisit": 1797913092063,
         "pictureUrl": "https://profile.line-scdn.net/0hsLMHfiD_LGNgMTAEASNSXRBhLwlDQHVxGwVhB1UwcVZeBG5gHARmUlM1elAPBjk2RANrV1E1dgNCRiMxLA0RbAhlGyEjSHdHLi0XYylEIj0ndDdICB8cbCNFBw0JXDg9DFNjfxBVOzo1Aip2SCkNRxZpJTgceAVASGZANWUDQuAPM1s2TVdiAF03elbY"
       },
       "U3b87de2ad6e01470255c644bb960ed91": {
@@ -1492,8 +1492,8 @@
       "Uc43566842467f11722b3ce7a8b6d5746": {
         "displayName": "蘑菇",
         "firstVisit": 1793284306294,
-        "count": 19,
-        "lastVisit": 1797559542074,
+        "count": 20,
+        "lastVisit": 1797914890131,
         "pictureUrl": "https://profile.line-scdn.net/0hJQQ2pF7oFX58Sz6ayVFrAQwbFhRfOkxsAy4KSkhCSRxIewd_UCUKEBtNHhlJKQF7ByxSEU4cH0xwWGIYYh3pSnt7SE9BelcgViVfnQ"
       },
       "Udcd911cf1eca1dd7ae1f9cedce18fbb0": {
@@ -1603,8 +1603,8 @@
       "U27174a2aa5062dade5784d5fd348afbe": {
         "displayName": "Una-小瑞",
         "firstVisit": 1797261507629,
-        "count": 9,
-        "lastVisit": 1797859761877,
+        "count": 10,
+        "lastVisit": 1797913806641,
         "pictureUrl": "https://profile.line-scdn.net/0hIKKy5nvRFmRmAAsS51VoWhZQFQ5FcU92HWJeAloFHQZZN1FhQzRbV1UATwNTNVM3Sm4KV1cHS1JENi9cPhw6XDRHOBAGTCxwL2YuXC8JDwI1VDpTNWUNaQZ0EQQ5NhIyPi5YbA4IAAkaUTk6MwAjQjscICxTQ1ZGFld6MmMyeOcJAmExS2ZYB1sGQFHe"
       },
       "U27cb9a9679ebe8e536a8e0cbce353c9b": {
@@ -1637,6 +1637,36 @@
       }
     },
     "logs": [
+      {
+        "time": 1797914890131,
+        "userId": "Uc43566842467f11722b3ce7a8b6d5746",
+        "displayName": "蘑菇",
+        "pictureUrl": "https://profile.line-scdn.net/0hJQQ2pF7oFX58Sz6ayVFrAQwbFhRfOkxsAy4KSkhCSRxIewd_UCUKEBtNHhlJKQF7ByxSEU4cH0xwWGIYYh3pSnt7SE9BelcgViVfnQ"
+      },
+      {
+        "time": 1797913806641,
+        "userId": "U27174a2aa5062dade5784d5fd348afbe",
+        "displayName": "Una-小瑞",
+        "pictureUrl": "https://profile.line-scdn.net/0hIKKy5nvRFmRmAAsS51VoWhZQFQ5FcU92HWJeAloFHQZZN1FhQzRbV1UATwNTNVM3Sm4KV1cHS1JENi9cPhw6XDRHOBAGTCxwL2YuXC8JDwI1VDpTNWUNaQZ0EQQ5NhIyPi5YbA4IAAkaUTk6MwAjQjscICxTQ1ZGFld6MmMyeOcJAmExS2ZYB1sGQFHe"
+      },
+      {
+        "time": 1797913212147,
+        "userId": "U2ea89b78f1546c61adda03c7dd8704d5",
+        "displayName": "賴柚子",
+        "pictureUrl": "https://profile.line-scdn.net/0hQ3AjyKLDDhxsExNYXZ5wIhxDDXZPYlcOSXQSLlwaAyhUdk0YRiZAel0aBCtYJ0sZEnQWLl0TA3xOJjUfQDUJeQR7KCVYfDkeFQs3ChxxLXMRUVUIPgEKGzBNUEwXZzsSQDEBIVBXOVoafkwaNio-MylRO1BNVRYPHERiSmkhYJ8DEXlJQXVAf1EVWCnU"
+      },
+      {
+        "time": 1797913092063,
+        "userId": "Uf077846a21900f6e03afdf8e678bc1ab",
+        "displayName": "Tank Lin",
+        "pictureUrl": "https://profile.line-scdn.net/0hsLMHfiD_LGNgMTAEASNSXRBhLwlDQHVxGwVhB1UwcVZeBG5gHARmUlM1elAPBjk2RANrV1E1dgNCRiMxLA0RbAhlGyEjSHdHLi0XYylEIj0ndDdICB8cbCNFBw0JXDg9DFNjfxBVOzo1Aip2SCkNRxZpJTgceAVASGZANWUDQuAPM1s2TVdiAF03elbY"
+      },
+      {
+        "time": 1797912203085,
+        "userId": "U2ea89b78f1546c61adda03c7dd8704d5",
+        "displayName": "賴柚子",
+        "pictureUrl": "https://profile.line-scdn.net/0hQ3AjyKLDDhxsExNYXZ5wIhxDDXZPYlcOSXQSLlwaAyhUdk0YRiZAel0aBCtYJ0sZEnQWLl0TA3xOJjUfQDUJeQR7KCVYfDkeFQs3ChxxLXMRUVUIPgEKGzBNUEwXZzsSQDEBIVBXOVoafkwaNio-MylRO1BNVRYPHERiSmkhYJ8DEXlJQXVAf1EVWCnU"
+      },
       {
         "time": 1797911328178,
         "userId": "U452790ef01f4d39d07c4eac0f5c90f85",
@@ -13606,36 +13636,6 @@
         "userId": "Ua7b3a92ec9d3c578d6a6711ca3353d71",
         "displayName": "Gary",
         "pictureUrl": "https://profile.line-scdn.net/0hre1VhxdsLUocLwAkQrpTNWx_LiA_XnRYZ0oxe319J3gpTGMUNx5iKSspIH52Hj4aNRlrKi57ICgQPFosAnnRfhsfcHshHm8UNkFnqQ"
-      },
-      {
-        "time": 1792943602905,
-        "userId": "Uf077846a21900f6e03afdf8e678bc1ab",
-        "displayName": "Tank Lin",
-        "pictureUrl": "https://profile.line-scdn.net/0hsLMHfiD_LGNgMTAEASNSXRBhLwlDQHVxGwVhB1UwcVZeBG5gHARmUlM1elAPBjk2RANrV1E1dgNCRiMxLA0RbAhlGyEjSHdHLi0XYylEIj0ndDdICB8cbCNFBw0JXDg9DFNjfxBVOzo1Aip2SCkNRxZpJTgceAVASGZANWUDQuAPM1s2TVdiAF03elbY"
-      },
-      {
-        "time": 1792943461245,
-        "userId": "U9dc6c7ab7d49487c4dcb70caf20195b0",
-        "displayName": "謝東霖 Tony",
-        "pictureUrl": "https://profile.line-scdn.net/0hkD2koqA2NGsfEiZx26pKFG9CNwE8Y215NnN8WCoUOg8gJ3Q5YXB5XnlAblggcHE8YXB5WCMQb1gTAUMNAUTIXxgiaVoiI3Y1NXx-iA"
-      },
-      {
-        "time": 1792943254438,
-        "userId": "U88ae9c79ca7f2ef9d91e7678fecf4416",
-        "displayName": "腳皮",
-        "pictureUrl": "https://profile.line-scdn.net/0hUfh8CEE4CklFQSdEqAp0NjURCSNmMFNbPC4WKnJHA3p6Ih8ZaHdMKCcVVy5_JRlNbiVGf3QVUC1JUn0vWxf2fUJxV3h4cEgXby9Aqg"
-      },
-      {
-        "time": 1792942541473,
-        "userId": "U487e8a8976a1c65af4311f4b3f842a9c",
-        "displayName": "紀凡",
-        "pictureUrl": "https://profile.line-scdn.net/0haLjLFUwFPmNHNStqZU5AHDdlPQlkRGdxPlclASE3ZFUtV3A8P1p5Vyc1Y1IqBi5hO1V2BnI1MFBLJkkFWWPCV0AFY1J6BHw9bVt0gA"
-      },
-      {
-        "time": 1792942374306,
-        "userId": "U487e8a8976a1c65af4311f4b3f842a9c",
-        "displayName": "紀凡",
-        "pictureUrl": "https://profile.line-scdn.net/0haLjLFUwFPmNHNStqZU5AHDdlPQlkRGdxPlclASE3ZFUtV3A8P1p5Vyc1Y1IqBi5hO1V2BnI1MFBLJkkFWWPCV0AFY1J6BHw9bVt0gA"
       }
     ]
   },
