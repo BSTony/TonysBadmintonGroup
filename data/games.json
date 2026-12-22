@@ -18742,7 +18742,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1797898328696,
+    "lastActiveTime": 1797898337763,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18784,13 +18784,21 @@
           "黃政豪",
           "John",
           "丁丁",
-          "宇恆"
+          "宇恆",
+          "曉君女神"
         ],
         "fee": "230/20人以上200"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/22 08:12",
+        "name": "曉君女神",
+        "operator": "丁偉翔（丁丁）",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/22 08:12",
         "name": "宇恆",
