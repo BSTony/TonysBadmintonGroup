@@ -18471,7 +18471,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797911282311,
+    "lastActiveTime": 1797913119783,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18528,7 +18528,6 @@
           "Bravo(小白）",
           "Allen",
           "忠諺",
-          "Tank",
           "妙",
           "妙友",
           "©️張CC～©️",
@@ -18545,6 +18544,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/22 12:18",
+        "name": "Tank",
+        "operator": "Tank Lin",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/22 11:48",
         "name": "林煥杰",
