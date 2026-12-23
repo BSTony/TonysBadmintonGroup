@@ -18471,7 +18471,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1798004503427,
+    "lastActiveTime": 1798020820334,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18483,7 +18483,6 @@
       "Mina": true,
       "Wayne": true,
       "陳呈": true,
-      "杜威霖 Andy": true,
       "周則鼎": true
     },
     "uidMap": {
@@ -18521,7 +18520,6 @@
           "Mina",
           "Wayne",
           "陳呈",
-          "杜威霖 Andy",
           "周則鼎",
           "海棠",
           "蘑菇",
@@ -18542,6 +18540,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/23 18:13",
+        "name": "杜威霖 Andy",
+        "operator": "杜威霖 Andy",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/23 13:41",
         "name": "©️張CC～©️",
