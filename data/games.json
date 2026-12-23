@@ -18471,7 +18471,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1798004004925,
+    "lastActiveTime": 1798004503427,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18530,7 +18530,6 @@
           "忠諺",
           "妙",
           "妙友",
-          "©️張CC～©️",
           "小金(Chen Pei Hung)",
           "小黑",
           "FiFi",
@@ -18543,6 +18542,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/23 13:41",
+        "name": "©️張CC～©️",
+        "operator": "©️張CC～©️",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/23 13:33",
         "name": "勝智",
