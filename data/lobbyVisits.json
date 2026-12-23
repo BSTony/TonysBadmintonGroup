@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7604,
+    "viewCount": 7605,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -1478,8 +1478,8 @@
       "U5a101f4a1e77575eb002302374838d5b": {
         "displayName": "顏鎧霖",
         "firstVisit": 1792727812375,
-        "count": 6,
-        "lastVisit": 1797576361976,
+        "count": 7,
+        "lastVisit": 1798064680670,
         "pictureUrl": "https://profile.line-scdn.net/0hGFMPb0mCGGlgKQv2RP9mFhB5GwNDWEF7HxheWgZ8RwldH1s8TBheDFItTlBfTApoTktXCFEoRVBsOm8Pfn_kXWcZRVhdGFo3SkdSig"
       },
       "U5a28cd3f38cea267b2b79ef7cd6e2422": {
@@ -1637,6 +1637,12 @@
       }
     },
     "logs": [
+      {
+        "time": 1798064680670,
+        "userId": "U5a101f4a1e77575eb002302374838d5b",
+        "displayName": "顏鎧霖",
+        "pictureUrl": "https://profile.line-scdn.net/0hGFMPb0mCGGlgKQv2RP9mFhB5GwNDWEF7HxheWgZ8RwldH1s8TBheDFItTlBfTApoTktXCFEoRVBsOm8Pfn_kXWcZRVhdGFo3SkdSig"
+      },
       {
         "time": 1798047357757,
         "userId": "U2ea89b78f1546c61adda03c7dd8704d5",
@@ -13630,12 +13636,6 @@
         "userId": "U9dc6c7ab7d49487c4dcb70caf20195b0",
         "displayName": "謝東霖 Tony",
         "pictureUrl": "https://profile.line-scdn.net/0hkD2koqA2NGsfEiZx26pKFG9CNwE8Y215NnN8WCoUOg8gJ3Q5YXB5XnlAblggcHE8YXB5WCMQb1gTAUMNAUTIXxgiaVoiI3Y1NXx-iA"
-      },
-      {
-        "time": 1793024662612,
-        "userId": "Ua158cf62dfd0ee9c8171a29263d9da11",
-        "displayName": "曾Jim凱",
-        "pictureUrl": "https://profile.line-scdn.net/0h5-fiC6LKagJLEHQVLBYUPDtAaWhoYTMQbnJxM3oYZDd_cCldMnZ1Yi0RZzR3IypcNSQhMXpCYWJpWCkfOTZRASNKVWBqU0RcBX9XZSJIdFogQi0GDAl6DyxtVTV1IF8WDyJ7eD9zNmgLXk4ubnN9LCZFbXUgYWU9OUcGVE4iBIEkEh1XZnYkYXYWPDfz"
       }
     ]
   },
