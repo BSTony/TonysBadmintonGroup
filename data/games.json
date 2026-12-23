@@ -18884,7 +18884,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797985796610,
-    "lastActiveTime": 1798011558281,
+    "lastActiveTime": 1798013710489,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18899,7 +18899,6 @@
       "Ong": true,
       "憲": true,
       "Robert": true,
-      "偉舫": true,
       "Jet": true,
       "陳呈": true
     },
@@ -18928,7 +18927,6 @@
           "Ong",
           "憲",
           "Robert",
-          "偉舫",
           "Jet",
           "陳呈",
           "Sharon"
@@ -18937,6 +18935,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/23 16:15",
+        "name": "偉舫",
+        "operator": "偉舫",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/23 15:39",
         "name": "Sharon",
