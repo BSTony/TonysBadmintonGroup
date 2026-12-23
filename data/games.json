@@ -18471,7 +18471,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1797913119783,
+    "lastActiveTime": 1798004004925,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18533,7 +18533,6 @@
           "©️張CC～©️",
           "小金(Chen Pei Hung)",
           "小黑",
-          "勝智",
           "FiFi",
           "Yt",
           "Matt孟錡",
@@ -18544,6 +18543,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/23 13:33",
+        "name": "勝智",
+        "operator": "小金(Chen Pei Hung)",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/22 12:18",
         "name": "Tank",
