@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7620,
+    "viewCount": 7622,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -1130,8 +1130,8 @@
       "U1920cbbd7be6a8816939be44d4d0e1f2": {
         "displayName": "FiFi",
         "firstVisit": 1787198716408,
-        "count": 30,
-        "lastVisit": 1797786829974,
+        "count": 31,
+        "lastVisit": 1798108911882,
         "pictureUrl": "https://profile.line-scdn.net/0hjyv_6BtwNVZbJivZR7BLKSt2Njx4V2xEdhd4YG0nbGMxEHdQI0h5NzkgP2JuEXcJIEQvNmkhOTNXNUIwRXDJYlwWaGdmF3cIcUh_tQ"
       },
       "U07da54f66d0a500df5b2db748bde73a9": {
@@ -1597,8 +1597,8 @@
       "U63501e5ef10ff9d0cca6450f85ba3b58": {
         "displayName": "Yt",
         "firstVisit": 1796362501614,
-        "count": 15,
-        "lastVisit": 1798080398196,
+        "count": 16,
+        "lastVisit": 1798108534902,
         "pictureUrl": "https://profile.line-scdn.net/0hLod1DSQ_E0BJSAw2-PRtfjkYECpqOUpSZi8OJnVIHiN2LQcTYSlaJnQdSnJ9fwYWYHpfIn4cSyRrBFxELnEAbQ87LSM3IFBIC3syUAAKPXETeT8eJUxfQTgjEQgTKgh1Oms3VikgNgIuLAwRIExfRBRBCTE0CjZUGh9_Fkx6fcMmSmQVZC5dI3RORXXx"
       },
       "U27174a2aa5062dade5784d5fd348afbe": {
@@ -1638,6 +1638,18 @@
       }
     },
     "logs": [
+      {
+        "time": 1798108911882,
+        "userId": "U1920cbbd7be6a8816939be44d4d0e1f2",
+        "displayName": "FiFi",
+        "pictureUrl": "https://profile.line-scdn.net/0hjyv_6BtwNVZbJivZR7BLKSt2Njx4V2xEdhd4YG0nbGMxEHdQI0h5NzkgP2JuEXcJIEQvNmkhOTNXNUIwRXDJYlwWaGdmF3cIcUh_tQ"
+      },
+      {
+        "time": 1798108534902,
+        "userId": "U63501e5ef10ff9d0cca6450f85ba3b58",
+        "displayName": "Yt",
+        "pictureUrl": "https://profile.line-scdn.net/0hLod1DSQ_E0BJSAw2-PRtfjkYECpqOUpSZi8OJnVIHiN2LQcTYSlaJnQdSnJ9fwYWYHpfIn4cSyRrBFxELnEAbQ87LSM3IFBIC3syUAAKPXETeT8eJUxfQTgjEQgTKgh1Oms3VikgNgIuLAwRIExfRBRBCTE0CjZUGh9_Fkx6fcMmSmQVZC5dI3RORXXx"
+      },
       {
         "time": 1798089941331,
         "userId": "U8ecbb1daa2fcb8fb206b82c29052da1e",
@@ -13625,18 +13637,6 @@
         "userId": "U1a05e97623cee1f79b0876626e88f0ab",
         "displayName": "Wayne",
         "pictureUrl": "https://profile.line-scdn.net/0hOz6QC2p6EFUbKA6J6vZua2t4Ez84WUlHNU9XNX4sRmJyS1YLYBxZMy0tTmcjTwVXZE1fNisqTzU5eQUKQhkle0luDQZ8fQwDQSgjdkAqOh0ncCFHSBQ5dDJVGTNgTEt-VEc2YS1NSjBneyloYCs-SHpVBQBuBCwfd398Ax4aftZ0KmcANk5eNiYuRmCj"
-      },
-      {
-        "time": 1793062915746,
-        "userId": "Ua158cf62dfd0ee9c8171a29263d9da11",
-        "displayName": "曾Jim凱",
-        "pictureUrl": "https://profile.line-scdn.net/0h5-fiC6LKagJLEHQVLBYUPDtAaWhoYTMQbnJxM3oYZDd_cCldMnZ1Yi0RZzR3IypcNSQhMXpCYWJpWCkfOTZRASNKVWBqU0RcBX9XZSJIdFogQi0GDAl6DyxtVTV1IF8WDyJ7eD9zNmgLXk4ubnN9LCZFbXUgYWU9OUcGVE4iBIEkEh1XZnYkYXYWPDfz"
-      },
-      {
-        "time": 1793061883147,
-        "userId": "U2ea89b78f1546c61adda03c7dd8704d5",
-        "displayName": "賴柚子",
-        "pictureUrl": "https://profile.line-scdn.net/0hQ3AjdbHzDhxsExLTY01wIhxDDXZPYlcOSXQSLlwaAyhUdk0YRiZAel0aBCtYJ0sZEnQWLl0TA3xOJjUfQDUJeQR7KCVYfDkeFQs3ChxxLXMRUVUIPgEKGzBNUEwXZzsSQDEBIVBXOVoafkwaNio-MylRO1BNVRYPHERiSmkhYJ8DEXlJQXVAf1EVWCnU"
       }
     ]
   },
