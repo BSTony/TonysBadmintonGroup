@@ -18471,7 +18471,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1798077805814,
+    "lastActiveTime": 1798085409610,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18479,7 +18479,6 @@
     "anonymousCount": 0,
     "levelMap": {},
     "paidMap": {
-      "Iven": true,
       "Mina": true,
       "Wayne": true,
       "陳呈": true,
@@ -18516,7 +18515,6 @@
         "backupLimit": 5,
         "label": "",
         "list": [
-          "Iven",
           "Mina",
           "Wayne",
           "陳呈",
@@ -18541,6 +18539,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/24 12:10",
+        "name": "Iven",
+        "operator": "謝東霖 Tony",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/24 10:03",
         "name": "勇伯",
