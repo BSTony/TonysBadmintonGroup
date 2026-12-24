@@ -18471,7 +18471,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1798114379973,
+    "lastActiveTime": 1798119054240,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18495,7 +18495,9 @@
       "小胖": true,
       "小黑": true,
       "Yt": true,
-      "JoeLin": true
+      "JoeLin": true,
+      "蘑菇": true,
+      "Bravo(小白）": true
     },
     "uidMap": {
       "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
