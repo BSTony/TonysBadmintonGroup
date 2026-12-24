@@ -18799,7 +18799,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1797919023125,
+    "lastActiveTime": 1798153859845,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18848,13 +18848,21 @@
           "曉君女神",
           "楊程鈞",
           "Jet",
-          "Yt"
+          "Yt",
+          "小劉"
         ],
         "fee": "230/20人以上200"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/25 07:10",
+        "name": "小劉",
+        "operator": "Littleliu",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/22 13:57",
         "name": "Yt",
