@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7606,
+    "viewCount": 7607,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -17,8 +17,8 @@
       "U8ecbb1daa2fcb8fb206b82c29052da1e": {
         "displayName": "謝弘傑",
         "firstVisit": 1783201431928,
-        "count": 7,
-        "lastVisit": 1790045517293,
+        "count": 8,
+        "lastVisit": 1798073227144,
         "pictureUrl": "https://profile.line-scdn.net/0m0179ee067251b6475d2c10f0f364fe840890ddcd3df0"
       },
       "U9dc6c7ab7d49487c4dcb70caf20195b0": {
@@ -1637,6 +1637,12 @@
       }
     },
     "logs": [
+      {
+        "time": 1798073227144,
+        "userId": "U8ecbb1daa2fcb8fb206b82c29052da1e",
+        "displayName": "謝弘傑",
+        "pictureUrl": "https://profile.line-scdn.net/0m0179ee067251b6475d2c10f0f364fe840890ddcd3df0"
+      },
       {
         "time": 1798068202760,
         "userId": "U9dc6c7ab7d49487c4dcb70caf20195b0",
@@ -13630,12 +13636,6 @@
         "userId": "Uf077846a21900f6e03afdf8e678bc1ab",
         "displayName": "Tank Lin",
         "pictureUrl": "https://profile.line-scdn.net/0hsLMHfiD_LGNgMTAEASNSXRBhLwlDQHVxGwVhB1UwcVZeBG5gHARmUlM1elAPBjk2RANrV1E1dgNCRiMxLA0RbAhlGyEjSHdHLi0XYylEIj0ndDdICB8cbCNFBw0JXDg9DFNjfxBVOzo1Aip2SCkNRxZpJTgceAVASGZANWUDQuAPM1s2TVdiAF03elbY"
-      },
-      {
-        "time": 1793025120673,
-        "userId": "U1b8e0afa7df50e5e3b3a8196f54ad641",
-        "displayName": "千賀",
-        "pictureUrl": "https://profile.line-scdn.net/0hTK7QA_kBC2QaKCTcmnF1G2p4CA45WVJ2P0ZBAHp_BwclGk9gMx1DAil8AFZyEUkyM0ZEUS5_V10WO3wCBH73UB0YVlUnGUk6MEZBhw"
       }
     ]
   },
