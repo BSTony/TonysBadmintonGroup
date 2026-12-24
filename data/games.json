@@ -18471,7 +18471,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797555629993,
-    "lastActiveTime": 1798020820334,
+    "lastActiveTime": 1798077805814,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18534,12 +18534,20 @@
           "Yt",
           "Matt孟錡",
           "小胖",
-          "JoeLin"
+          "JoeLin",
+          "勇伯"
         ],
         "fee": "230/20人以上200"
       }
     ],
     "history": [
+      {
+        "time": "12/24 10:03",
+        "name": "勇伯",
+        "operator": "謝弘傑",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/23 18:13",
         "name": "杜威霖 Andy",
