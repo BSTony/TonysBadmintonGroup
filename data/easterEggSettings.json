@@ -77,6 +77,14 @@
       "prize": null,
       "prizeAt": null,
       "updatedAt": 1797654949942
+    },
+    {
+      "uid": "U_GUEST_mtvm839epfefxz",
+      "name": "訪客",
+      "kills": 1,
+      "prize": null,
+      "prizeAt": null,
+      "updatedAt": 1798293251134
     }
   ],
   "christmasStock": {
