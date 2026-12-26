@@ -2174,6 +2174,14 @@ function isGameExpired(game) {
   return !!game.isManualEnded;
 }
 
+function formatShuttleUsage(game) {
+  if (!game || game.shuttleCount === undefined || game.shuttleCount === null || game.shuttleCount === '') return '';
+  const cnt = Number(game.shuttleCount);
+  if (!Number.isFinite(cnt) || cnt < 0) return '';
+  const type = String(game.shuttleType || '').trim();
+  return type ? `${type} × ${cnt} 顆` : `${cnt} 顆`;
+}
+
 function scheduleRemainMs(game) {
   const sched = Number(game && game.scheduleTime);
   if (!Number.isFinite(sched) || sched <= 0) return 0;
@@ -2565,6 +2573,10 @@ function renderLobby(forceCards = true) {
          const tagArr = game.tag.split(/[,、，]/).map(t => t.trim()).filter(Boolean);
          customTagsHtml = tagArr.map(t => `<div class="badge default">${escapeHTML(t)}</div>`).join('');
       }
+      const shuttleUsageText = (effIsAdmin || effIsSuperAdmin) ? formatShuttleUsage(game) : '';
+      const shuttleBadgeHtml = shuttleUsageText
+        ? `<div class="badge default" style="background-color: #eef2ff; color: #3730a3;">🏸 ${escapeHTML(shuttleUsageText)}</div>`
+        : '';
       
       const card = document.createElement('div');
       const progressPercent = limit > 0 ? Math.min(100, (count / limit) * 100) : 0;
@@ -2583,6 +2595,7 @@ function renderLobby(forceCards = true) {
           <div class="badge ${isFull || isExpired ? 'full' : 'open'}" style="${badgeStyle}">
             ${badgeText}
           </div>
+          ${shuttleBadgeHtml}
           ${customTagsHtml}
           ${isMeRegistered ? '<div class="badge open" style="background-color: var(--primary-color); color: white;">已報名</div>' : ''}
         </div>
@@ -3079,7 +3092,8 @@ function renderDetail(gameId, preserveScroll = false) {
     if (pushListBtn) pushListBtn.style.display = 'none';
   }
   
-  const hasTags = game.date || game.time || game.location || game.fee;
+  const detailShuttleText = (effIsAdmin || effIsSuperAdmin) ? formatShuttleUsage(game) : '';
+  const hasTags = game.date || game.time || game.location || game.fee || detailShuttleText;
   if (hasTags) {
      let tagsHtml = '<div class="info-tags" style="margin-top: 0;">';
      tagsHtml += '<div class="info-row">';
@@ -3090,6 +3104,9 @@ function renderDetail(gameId, preserveScroll = false) {
      if (game.location) tagsHtml += `<span class="info-tag">📍 ${escapeHTML(game.location)}</span>`;
      if (game.fee) tagsHtml += `<span class="info-tag">💰 ${escapeHTML(formatFee(game.fee))}</span>`;
      tagsHtml += '</div>';
+     if (detailShuttleText) {
+       tagsHtml += `<div class="info-row" style="margin-top: 4px;"><span class="info-tag" style="background-color:#eef2ff;color:#3730a3;">🏸 耗球：${escapeHTML(detailShuttleText)}</span></div>`;
+     }
      tagsHtml += '</div>';
      detailList.innerHTML += tagsHtml;
   }
@@ -3313,35 +3330,105 @@ btnBack.addEventListener('click', () => {
 });
 
 const btnCloseGame = document.getElementById('btn-close-game');
+const endGameModal = document.getElementById('end-game-modal');
+const endGameSummary = document.getElementById('end-game-summary');
+const endGameShuttleType = document.getElementById('end-game-shuttle-type');
+const endGameShuttleCount = document.getElementById('end-game-shuttle-count');
+const btnConfirmEndGame = document.getElementById('btn-confirm-end-game');
+const btnCancelEndGame = document.getElementById('btn-cancel-end-game');
+const btnCloseEndGameModal = document.getElementById('btn-close-end-game-modal');
+
+function closeEndGameModal() {
+  if (endGameModal) endGameModal.classList.add('hidden');
+}
+
+async function submitEndGame() {
+  if (!currentGameDetailId) return;
+  const shuttleType = endGameShuttleType ? endGameShuttleType.value.trim() : '';
+  const rawCount = endGameShuttleCount ? endGameShuttleCount.value.trim() : '';
+  let shuttleCount = null;
+  if (rawCount !== '') {
+    const parsed = Number(rawCount);
+    if (!Number.isFinite(parsed) || parsed < 0 || !Number.isInteger(parsed)) {
+      alert('請輸入正確的耗球數（0 或正整數），或留空！');
+      if (endGameShuttleCount) endGameShuttleCount.focus();
+      return;
+    }
+    shuttleCount = parsed;
+  }
+
+  closeEndGameModal();
+  try {
+    appDiv.className = 'loading';
+    const uid = (typeof getAdminRequestUid === 'function' && getAdminRequestUid()) || (currentUser && currentUser.userId) || '';
+    const res = await fetch('/api/action', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        gid: currentGroupId,
+        gameId: currentGameDetailId,
+        uid: uid,
+        name: (currentUser && currentUser.displayName) || '',
+        action: 'endGame',
+        shuttleType: shuttleType,
+        shuttleCount: shuttleCount
+      })
+    });
+    const result = await readJsonResponse(res);
+    if (!res.ok) {
+      alert(result.error || '操作失敗');
+    } else {
+      const label = shuttleCount !== null
+        ? `\n🏸 已紀錄耗球：${shuttleType || 'G2'} × ${shuttleCount} 顆`
+        : '';
+      alert(`場次已結束！${label}`);
+      currentGameDetailId = null;
+      await loadGamesLobby();
+    }
+  } catch (e) {
+    alert('網路錯誤');
+  } finally {
+    appDiv.className = '';
+  }
+}
+
 if (btnCloseGame) {
-  btnCloseGame.addEventListener('click', async () => {
+  btnCloseGame.addEventListener('click', () => {
     if (!currentGameDetailId) return;
-    if (!confirm('確定要結束此場次嗎？\n結束後大廳會顯示為灰色並置底。')) return;
-    
-    try {
-      appDiv.className = 'loading';
-      const res = await fetch('/api/action', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          gid: currentGroupId,
-          gameId: currentGameDetailId,
-          uid: currentUser.userId,
-          name: currentUser.displayName,
-          action: 'endGame'
-        })
-      });
-      const result = await res.json();
-      if (!res.ok) alert(result.error || '操作失敗');
-      else {
-        alert('場次已結束！');
-        currentGameDetailId = null;
-        await loadGamesLobby();
+    const game = gamesList.find(g => g.gameId === currentGameDetailId);
+    if (endGameModal) {
+      if (endGameSummary) {
+        endGameSummary.innerText = game
+          ? `${game.date || ''} ${game.title || '羽球接龍'}`.trim()
+          : '結束此場次';
       }
-    } catch (e) {
-      alert('網路錯誤');
-    } finally {
-      appDiv.className = '';
+      if (endGameShuttleType) endGameShuttleType.value = (game && game.shuttleType) || 'G2';
+      if (endGameShuttleCount) {
+        endGameShuttleCount.value = (game && game.shuttleCount != null) ? String(game.shuttleCount) : '';
+      }
+      endGameModal.classList.remove('hidden');
+      setTimeout(() => { if (endGameShuttleCount) endGameShuttleCount.focus(); }, 60);
+    } else {
+      if (confirm('確定要結束此場次嗎？\n結束後大廳會顯示為灰色並置底。')) {
+        submitEndGame();
+      }
+    }
+  });
+}
+
+if (btnConfirmEndGame) btnConfirmEndGame.addEventListener('click', submitEndGame);
+if (btnCancelEndGame) btnCancelEndGame.addEventListener('click', closeEndGameModal);
+if (btnCloseEndGameModal) btnCloseEndGameModal.addEventListener('click', closeEndGameModal);
+if (endGameModal) {
+  endGameModal.addEventListener('click', (e) => {
+    if (e.target === endGameModal) closeEndGameModal();
+  });
+}
+if (endGameShuttleCount) {
+  endGameShuttleCount.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      submitEndGame();
     }
   });
 }
@@ -5296,6 +5383,10 @@ function showEditGameForm(gameId) {
     }
   }
   document.getElementById('eg-note').value = game.note || '';
+  const egShuttleTypeEl = document.getElementById('eg-shuttle-type');
+  const egShuttleCountEl = document.getElementById('eg-shuttle-count');
+  if (egShuttleTypeEl) egShuttleTypeEl.value = game.shuttleType || '';
+  if (egShuttleCountEl) egShuttleCountEl.value = game.shuttleCount != null ? String(game.shuttleCount) : '';
   
   // 初始化多時段設定
   egSections = JSON.parse(JSON.stringify(game.sections || []));
@@ -5448,6 +5539,11 @@ document.getElementById('btn-submit-edit').onclick = async () => {
         publish: document.getElementById('eg-publish').value,
         reminder: document.getElementById('eg-reminder').value,
         isManualEnded: !!(gamesList.find(g => g.gameId === gameId) || {}).isManualEnded,
+        shuttleType: (document.getElementById('eg-shuttle-type')?.value || '').trim(),
+        shuttleCount: (() => {
+          const v = (document.getElementById('eg-shuttle-count')?.value || '').trim();
+          return v === '' ? null : Number(v);
+        })(),
         note: document.getElementById('eg-note').value.trim(),
         sections: document.getElementById('eg-multi-section-toggle').checked ? (saveEgSectionsData(), egSections) : null
       })

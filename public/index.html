@@ -792,6 +792,16 @@
           </div>
         </div>
         <p id="eg-publish-hint" class="schedule-form-hint hidden"></p>
+        <div class="form-row">
+          <div class="form-group" style="flex: 1;">
+            <label>🏸 球種 (選填)</label>
+            <input type="text" id="eg-shuttle-type" list="shuttle-type-options" placeholder="例如：G2">
+          </div>
+          <div class="form-group" style="flex: 1;">
+            <label>🏸 耗球數 / 顆 (選填)</label>
+            <input type="number" id="eg-shuttle-count" min="0" step="1" inputmode="numeric" placeholder="例如：16">
+          </div>
+        </div>
         <div class="form-group">
           <label>備註 (選填)</label>
           <textarea id="eg-note" rows="3" placeholder="其他注意事項..."></textarea>
@@ -1377,6 +1387,41 @@
     </div>
   </div>
 
+  <!-- 結束場次並紀錄耗球數 Modal -->
+  <div id="end-game-modal" class="modal-overlay hidden" style="position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);z-index:10002;display:flex;align-items:center;justify-content:center;padding:16px;">
+    <div style="background:white;border-radius:16px;width:100%;max-width:420px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,0.2);">
+      <div style="background:linear-gradient(135deg,#334155,#1e293b);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;font-size:16px;color:white;">🏸 結束場次 &amp; 紀錄耗球</h3>
+        <button id="btn-close-end-game-modal" type="button" style="background:rgba(255,255,255,0.2);border:none;color:white;font-size:18px;width:32px;height:32px;border-radius:50%;cursor:pointer;line-height:1;">&times;</button>
+      </div>
+      <div style="padding:18px;">
+        <div id="end-game-summary" style="background:#f8fafc;padding:10px 12px;border-radius:8px;border:1px solid #e2e8f0;font-size:13px;font-weight:bold;color:#334155;margin-bottom:14px;"></div>
+        <div style="display:flex;gap:10px;margin-bottom:12px;">
+          <div style="flex:1;">
+            <label for="end-game-shuttle-type" style="display:block;font-weight:bold;font-size:13px;color:#334155;margin-bottom:6px;">球種</label>
+            <input type="text" id="end-game-shuttle-type" list="shuttle-type-options" value="G2" placeholder="例如：G2" style="width:100%;padding:10px 12px;border-radius:8px;border:1px solid #cbd5e1;font-size:15px;box-sizing:border-box;" />
+          </div>
+          <div style="flex:1;">
+            <label for="end-game-shuttle-count" style="display:block;font-weight:bold;font-size:13px;color:#334155;margin-bottom:6px;">耗球數（顆）</label>
+            <input type="number" id="end-game-shuttle-count" min="0" step="1" inputmode="numeric" placeholder="例如：16" style="width:100%;padding:10px 12px;border-radius:8px;border:1px solid #cbd5e1;font-size:15px;box-sizing:border-box;" />
+          </div>
+        </div>
+        <datalist id="shuttle-type-options">
+          <option value="G2">
+          <option value="G3">
+          <option value="金捷">
+          <option value="AS-50">
+          <option value="RSL">
+        </datalist>
+        <p style="margin:0 0 16px;font-size:12px;color:#64748b;line-height:1.5;">結束後大廳會顯示為灰色並置底。耗球數可留空，日後也可從「編輯」補填或修改。</p>
+        <div style="display:flex;gap:10px;">
+          <button id="btn-confirm-end-game" type="button" style="flex:2;background:linear-gradient(135deg,#0f766e,#0d9488);padding:11px;font-weight:bold;border-radius:8px;color:white;border:none;cursor:pointer;font-size:15px;">✅ 確認結束</button>
+          <button id="btn-cancel-end-game" type="button" style="flex:1;background:#64748b;padding:11px;font-weight:bold;border-radius:8px;color:white;border:none;cursor:pointer;font-size:15px;">取消</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
     </div>
   </div>
   <!-- ===== 團購專區 View (position:fixed 全螢幕覆蓋) ===== -->
@@ -1611,7 +1656,7 @@
   <script defer src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
   <script defer src="lottery.js?v=20260711_15"></script>
   <script defer src="pinball_v2.js?v=20260902_pure60fps"></script>
-  <script defer src="app.js?v=V20261226_dup2"></script>
+  <script defer src="app.js?v=V20261226_shuttle"></script>
 
   <datalist id="lobby-users"></datalist>
 </body>

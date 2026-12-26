@@ -5830,8 +5830,26 @@ app.post('/api/action', express.json(), async (req, res) => {
         return res.status(404).json({ error: '找不到該場次' });
       }
       games[gameId].isManualEnded = true;
+      games[gameId].manualEndTime = Date.now();
+      const rawShuttleCount = req.body.shuttleCount;
+      if (rawShuttleCount !== undefined && rawShuttleCount !== null && String(rawShuttleCount).trim() !== '') {
+        const parsedCount = Number(rawShuttleCount);
+        if (Number.isFinite(parsedCount) && parsedCount >= 0) {
+          games[gameId].shuttleCount = Math.round(parsedCount);
+        }
+      }
+      if (typeof req.body.shuttleType === 'string' && req.body.shuttleType.trim()) {
+        games[gameId].shuttleType = req.body.shuttleType.trim();
+      } else if (games[gameId].shuttleCount != null && !games[gameId].shuttleType) {
+        games[gameId].shuttleType = 'G2';
+      }
       await saveGame(gameId, true);
-      return res.json({ success: true, gid: targetGameGid });
+      return res.json({
+        success: true,
+        gid: targetGameGid,
+        shuttleType: games[gameId].shuttleType || '',
+        shuttleCount: games[gameId].shuttleCount != null ? games[gameId].shuttleCount : null
+      });
     }
     
     if (action === 'deleteGame') {
@@ -5856,7 +5874,7 @@ app.post('/api/action', express.json(), async (req, res) => {
         return res.status(404).json({ error: '找不到該場次' });
       }
       
-      const { title, date, dateIso, time, loc, fee, limit, backupLimit, note, tag, publish, reminder, isManualEnded } = req.body;
+      const { title, date, dateIso, time, loc, fee, limit, backupLimit, note, tag, publish, reminder, isManualEnded, shuttleType, shuttleCount } = req.body;
       let targetGids = req.body.targetGids;
       const game = games[gameId];
       
@@ -5890,6 +5908,25 @@ app.post('/api/action', express.json(), async (req, res) => {
       game.note = note || '';
       game.tag = tag || '';
       game.isManualEnded = !!isManualEnded;
+      if (shuttleCount !== undefined) {
+        if (shuttleCount === null || String(shuttleCount).trim() === '') {
+          delete game.shuttleCount;
+          if (typeof shuttleType === 'string' && shuttleType.trim()) {
+            game.shuttleType = shuttleType.trim();
+          } else {
+            delete game.shuttleType;
+          }
+        } else {
+          const parsedCount = Number(shuttleCount);
+          if (Number.isFinite(parsedCount) && parsedCount >= 0) {
+            game.shuttleCount = Math.round(parsedCount);
+            game.shuttleType = (typeof shuttleType === 'string' && shuttleType.trim()) ? shuttleType.trim() : (game.shuttleType || 'G2');
+          }
+        }
+      } else if (typeof shuttleType === 'string') {
+        if (shuttleType.trim()) game.shuttleType = shuttleType.trim();
+        else delete game.shuttleType;
+      }
       if (typeof req.body.allowUserNoteEdit !== 'undefined') {
         game.allowUserNoteEdit = !!req.body.allowUserNoteEdit;
       }
