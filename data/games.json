@@ -19015,5 +19015,60 @@
         "section": "報名名單"
       }
     ]
+  },
+  "1798293324953768": {
+    "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
+    "targetGids": [
+      "Cf6e94fdd7c4183eda46be86fccb4bfe0",
+      "C073dd061239f9bc2df13af0a1ecb4bdb",
+      "C7dbe1bfbc6a87f5842bdd39b63f7ef9e"
+    ],
+    "gameId": "1798293324953768",
+    "title": "週日 潭美國小 1015-1215",
+    "date": "2027/1/3 (日)",
+    "dateIso": "2027-01-03",
+    "time": "10:15~12:15",
+    "location": "潭美國小",
+    "fee": "230",
+    "note": "",
+    "tag": "",
+    "active": true,
+    "startTime": 1798293324959,
+    "lastActiveTime": 1798293324959,
+    "scheduleTime": null,
+    "reminderTime": null,
+    "scheduleInput": null,
+    "anonymous": [],
+    "anonymousCount": 0,
+    "levelMap": {},
+    "paidMap": {
+      "謝東霖 Tony": true,
+      "Kay": true,
+      "陳呈": true,
+      "Chen H.R.": true
+    },
+    "uidMap": {
+      "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
+      "Kay": "U49e2484c80056990b759e9039a74e1a6",
+      "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
+      "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e"
+    },
+    "noteMap": {},
+    "allowUserNoteEdit": true,
+    "sections": [
+      {
+        "title": "報名名單",
+        "limit": 21,
+        "backupLimit": 5,
+        "label": "",
+        "list": [
+          "謝東霖 Tony",
+          "Kay",
+          "陳呈",
+          "Chen H.R."
+        ],
+        "fee": "230"
+      }
+    ]
   }
 }
