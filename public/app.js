@@ -2187,6 +2187,7 @@ function formatScheduleWhen(ts) {
   try {
     const parts = new Intl.DateTimeFormat('en-US', {
       timeZone: 'Asia/Taipei',
+      year: 'numeric',
       month: 'numeric',
       day: 'numeric',
       hour: '2-digit',
@@ -2197,7 +2198,10 @@ function formatScheduleWhen(ts) {
       const part = parts.find(item => item.type === type);
       return part ? part.value : '';
     };
-    return `${pick('month')}/${pick('day')} ${pick('hour')}:${pick('minute')}`;
+    const year = Number(pick('year'));
+    const curYear = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Taipei', year: 'numeric' }).format(new Date()));
+    const prefix = (year && curYear && year !== curYear) ? `${year}/` : '';
+    return `${prefix}${pick('month')}/${pick('day')} ${pick('hour')}:${pick('minute')}`;
   } catch (e) {
     return '';
   }
@@ -2477,36 +2481,19 @@ function renderLobby(forceCards = true) {
 
     const getGameTime = (g) => {
       if (g.isManualEnded && g.manualEndTime) return g.manualEndTime;
-      if (!g.date) return g.startTime || 0;
-      
-      let year = new Date().getFullYear();
-      let month = 0, day = 1;
-      
-      const matchFull = g.date.match(/(\d{4})[-\/](\d{1,2})[-\/](\d{1,2})/);
-      if (matchFull) {
-        year = parseInt(matchFull[1]);
-        month = parseInt(matchFull[2]) - 1;
-        day = parseInt(matchFull[3]);
-      } else {
-        const matchShort = g.date.match(/(\d{1,2})[-\/](\d{1,2})/);
-        if (matchShort) {
-          month = parseInt(matchShort[1]) - 1;
-          day = parseInt(matchShort[2]);
-        } else {
-          return g.startTime || 0;
-        }
-      }
+      const parts = parseGameDateParts(g);
+      if (!parts) return g.startTime || 0;
 
       let hour = 23, minute = 59;
       if (g.time) {
          const tm = g.time.match(/([01]?[0-9]|2[0-3]):([0-5][0-9])/g);
          if (tm && tm.length > 0) {
-            const parts = tm[tm.length - 1].split(':');
-            hour = parseInt(parts[0]);
-            minute = parseInt(parts[1]);
+            const tp = tm[tm.length - 1].split(':');
+            hour = parseInt(tp[0], 10);
+            minute = parseInt(tp[1], 10);
          }
       }
-      return new Date(year, month, day, hour, minute).getTime();
+      return new Date(parts.year, parts.month - 1, parts.day, hour, minute).getTime();
     };
 
     activeGames.sort((a, b) => getGameTime(a) - getGameTime(b));
@@ -2952,6 +2939,7 @@ function renderDetail(gameId, preserveScroll = false) {
   const btnCloseGame = document.getElementById('btn-close-game');
   const btnDeleteGame = document.getElementById('btn-delete-game');
   const btnEditGame = document.getElementById('btn-edit-game');
+  const btnDuplicateGame = document.getElementById('btn-duplicate-game');
   const btnCopyList = document.getElementById('btn-copy-list');
   if (btnCopyList) {
     btnCopyList.classList.remove('hidden');
@@ -2964,6 +2952,16 @@ function renderDetail(gameId, preserveScroll = false) {
         prompt('請複製以下名單：', text);
       });
     };
+  }
+
+  if (btnDuplicateGame) {
+    if (effIsSuperAdmin) {
+      btnDuplicateGame.classList.remove('hidden');
+      btnDuplicateGame.onclick = () => showCreateGameForm(game);
+    } else {
+      btnDuplicateGame.classList.add('hidden');
+      btnDuplicateGame.onclick = null;
+    }
   }
 
   if (effIsAdmin) {
@@ -4781,49 +4779,186 @@ cgTemplateSelect.onchange = () => {
   }
 };
 
-function formatLocalGameDate(dateStr) {
-  if (!dateStr) return '';
-  const d = new Date(dateStr);
-  if (isNaN(d.getTime())) return dateStr;
-  const days = ['日', '一', '二', '三', '四', '五', '六'];
-  return `${d.getMonth() + 1}/${d.getDate()} (${days[d.getDay()]})`;
+function parseGameDateParts(game) {
+  if (!game) return null;
+  const isoMatch = game.dateIso && String(game.dateIso).trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+  if (isoMatch) {
+    return {
+      year: parseInt(isoMatch[1], 10),
+      month: parseInt(isoMatch[2], 10),
+      day: parseInt(isoMatch[3], 10)
+    };
+  }
+  const dateStr = game.date ? String(game.date).trim() : '';
+  if (!dateStr) return null;
+  const matchFull = dateStr.match(/(\d{4})[-\/](\d{1,2})[-\/](\d{1,2})/);
+  if (matchFull) {
+    return {
+      year: parseInt(matchFull[1], 10),
+      month: parseInt(matchFull[2], 10),
+      day: parseInt(matchFull[3], 10)
+    };
+  }
+  const matchShort = dateStr.match(/(\d{1,2})[-\/](\d{1,2})/);
+  if (matchShort) {
+    const month = parseInt(matchShort[1], 10);
+    const day = parseInt(matchShort[2], 10);
+    const refDate = game.startTime ? new Date(game.startTime) : new Date();
+    let year = refDate.getFullYear();
+    const refMonth = refDate.getMonth() + 1;
+    if (refMonth >= 10 && month <= 3) year += 1;
+    else if (refMonth <= 3 && month >= 10) year -= 1;
+    return { year, month, day };
+  }
+  return null;
 }
 
-function showCreateGameForm() {
+function formatLocalGameDate(dateStr) {
+  if (!dateStr) return '';
+  let d;
+  const isoMatch = String(dateStr).trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+  if (isoMatch) {
+    d = new Date(parseInt(isoMatch[1], 10), parseInt(isoMatch[2], 10) - 1, parseInt(isoMatch[3], 10));
+  } else {
+    d = new Date(dateStr);
+  }
+  if (isNaN(d.getTime())) return dateStr;
+  const days = ['日', '一', '二', '三', '四', '五', '六'];
+  const year = d.getFullYear();
+  const month = d.getMonth() + 1;
+  const day = d.getDate();
+  const currentYear = new Date().getFullYear();
+  if (year !== currentYear) {
+    return `${year}/${month}/${day} (${days[d.getDay()]})`;
+  }
+  return `${month}/${day} (${days[d.getDay()]})`;
+}
+
+let createGameReturnTo = 'lobby';
+
+function showCreateGameForm(sourceGame = null) {
+  const effSuperAdmin = getEffectiveRole().isSuperAdmin;
+  const src = (sourceGame && typeof sourceGame === 'object' && sourceGame.gameId && effSuperAdmin) ? sourceGame : null;
+  createGameReturnTo = src ? 'detail' : 'lobby';
+
   lobbyView.classList.add('hidden');
   detailView.classList.add('hidden');
   createGameView.classList.remove('hidden');
-  
+  window.scrollTo(0, 0);
+
+  const createTitleEl = document.getElementById('create-game-title');
+  if (createTitleEl) createTitleEl.innerText = src ? '複製開場' : '建立新場次';
+
   // 初始化為明天的日期
   const tomorrow = new Date();
   tomorrow.setDate(tomorrow.getDate() + 1);
   const tzOffset = tomorrow.getTimezoneOffset() * 60000;
   const localTomorrow = new Date(tomorrow - tzOffset).toISOString().split('T')[0];
-  document.getElementById('cg-date').value = localTomorrow;
-  document.getElementById('cg-time-start').value = '18:00';
-  document.getElementById('cg-time-end').value = '20:00';
-  
+
+  let dateVal = localTomorrow;
+  if (src) {
+    const parsedDate = parseGameDateParts(src);
+    if (parsedDate) {
+      const y = String(parsedDate.year).padStart(4, '0');
+      const m = String(parsedDate.month).padStart(2, '0');
+      const d = String(parsedDate.day).padStart(2, '0');
+      dateVal = `${y}-${m}-${d}`;
+    }
+  }
+
+  let tStart = '18:00', tEnd = '20:00';
+  if (src && src.time) {
+    const parts = String(src.time).split('~');
+    tStart = parts[0] ? parts[0].trim() : '';
+    tEnd = parts[1] ? parts[1].trim() : '';
+  }
+
+  const srcSections = (src && Array.isArray(src.sections)) ? src.sections : [];
+  const firstSec = srcSections[0] || {};
+
+  document.getElementById('cg-new-group-code').value = '';
+  document.getElementById('cg-title').value = src ? (src.title || '') : '';
+  document.getElementById('cg-date').value = dateVal;
+  document.getElementById('cg-time-start').value = tStart;
+  document.getElementById('cg-time-end').value = tEnd;
+  document.getElementById('cg-loc').value = src ? (src.location || '') : '';
+  document.getElementById('cg-tag').value = src ? (src.tag || '') : '';
+  document.getElementById('cg-limit').value = src ? (firstSec.limit || 20) : 20;
+  document.getElementById('cg-backup').value = src ? (firstSec.backupLimit != null ? firstSec.backupLimit : 5) : 5;
+  document.getElementById('cg-fee').value = src ? (src.fee || firstSec.fee || '') : '';
+  document.getElementById('cg-note').value = src ? (src.note || '') : '';
+
+  const fmtLocalDatetime = (ts) => {
+    if (!ts) return '';
+    const d = new Date(ts);
+    if (isNaN(d.getTime())) return '';
+    const offset = d.getTimezoneOffset() * 60000;
+    return (new Date(d - offset)).toISOString().slice(0, 16);
+  };
+  document.getElementById('cg-publish').value = src ? fmtLocalDatetime(src.scheduleTime) : '';
+  document.getElementById('cg-reminder').value = src ? fmtLocalDatetime(src.reminderTime) : '';
+  syncPublishHint('cg-publish', ['cg-publish-hint', 'cg-publish-hint-bottom']);
+
+  const advDetails = createGameView.querySelector('details.advanced-settings');
+  if (advDetails) {
+    advDetails.open = !!(src && (src.note || src.scheduleTime || src.reminderTime));
+  }
+
+  // 多時段/分區設定
+  const multiToggle = document.getElementById('cg-multi-section-toggle');
+  if (src && srcSections.length > 1) {
+    multiToggle.checked = true;
+    document.getElementById('cg-single-section-block').classList.add('hidden');
+    document.getElementById('cg-multi-section-block').classList.remove('hidden');
+    cgSections = srcSections.map(s => ({
+      title: s.title || '',
+      limit: s.limit || 20,
+      fee: s.fee || ''
+    }));
+    renderCgSections();
+  } else {
+    multiToggle.checked = false;
+    document.getElementById('cg-single-section-block').classList.remove('hidden');
+    document.getElementById('cg-multi-section-block').classList.add('hidden');
+    cgSections = [];
+    const cgSecList = document.getElementById('cg-sections-list');
+    if (cgSecList) cgSecList.innerHTML = '';
+  }
+
   // 填入目標群組選單
+  const selectedTargetGids = src
+    ? ((Array.isArray(src.targetGids) && src.targetGids.length > 0) ? src.targetGids : [src.gid].filter(Boolean))
+    : [currentGroupId];
+
   const cgTargetGidsContainer = document.getElementById('cg-target-gids-container');
   cgTargetGidsContainer.innerHTML = '';
   if (globalManagedGroups.length > 0) {
     globalManagedGroups.forEach(g => {
-      createTargetGroupCheckbox(cgTargetGidsContainer, g.gid, g.code, g.groupName, g.gid === currentGroupId);
+      createTargetGroupCheckbox(cgTargetGidsContainer, g.gid, g.code, g.groupName, selectedTargetGids.includes(g.gid));
     });
   } else {
     cgTargetGidsContainer.innerHTML = '<p>無法取得您的管理群組</p>';
   }
   
   // 群組管理員只能選超管指定給他的群組，不帶入過去用過的其他群組
-  const savedCg = getEffectiveRole().isSuperAdmin ? JSON.parse(localStorage.getItem('savedTargetGroups') || '[]') : [];
+  const savedCg = effSuperAdmin ? JSON.parse(localStorage.getItem('savedTargetGroups') || '[]') : [];
   if (savedCg.length > 0 && cgTargetGidsContainer.innerHTML.includes('<p>')) {
     cgTargetGidsContainer.innerHTML = '';
   }
   savedCg.forEach(g => {
     if (!globalManagedGroups.some(mg => mg.gid === g.gid)) {
-       createTargetGroupCheckbox(cgTargetGidsContainer, g.gid, g.code, g.groupName, false);
+       createTargetGroupCheckbox(cgTargetGidsContainer, g.gid, g.code, g.groupName, selectedTargetGids.includes(g.gid));
     }
   });
+
+  if (src) {
+    selectedTargetGids.forEach(tgid => {
+      if (tgid && !globalManagedGroups.some(g => g.gid === tgid) && !savedCg.some(g => g.gid === tgid)) {
+        if (cgTargetGidsContainer.innerHTML.includes('<p>')) cgTargetGidsContainer.innerHTML = '';
+        createTargetGroupCheckbox(cgTargetGidsContainer, tgid, '未知', '已選擇群組', true);
+      }
+    });
+  }
   
   loadTemplates();
   parseAndRenderCgList('');
@@ -4833,7 +4968,11 @@ function showCreateGameForm() {
 
 document.getElementById('btn-cancel-create').onclick = () => {
   createGameView.classList.add('hidden');
-  lobbyView.classList.remove('hidden');
+  if (createGameReturnTo === 'detail' && currentGameDetailId) {
+    detailView.classList.remove('hidden');
+  } else {
+    lobbyView.classList.remove('hidden');
+  }
 };
 
 let cgSections = [];
@@ -4940,6 +5079,7 @@ document.getElementById('btn-submit-create').onclick = async () => {
         action: 'createGame',
         title: document.getElementById('cg-title').value.trim(),
         date: dateStr,
+        dateIso: rawDateStr,
         time: timeStr,
         loc: locStr,
         fee: document.getElementById('cg-fee').value.trim(),
@@ -4983,7 +5123,9 @@ document.getElementById('btn-submit-create').onclick = async () => {
 function formatPublishInputLabel(value) {
   const matched = String(value || '').match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
   if (!matched) return '';
-  return `${Number(matched[2])}/${Number(matched[3])} ${matched[4]}:${matched[5]}`;
+  const year = Number(matched[1]);
+  const prefix = year !== new Date().getFullYear() ? `${year}/` : '';
+  return `${prefix}${Number(matched[2])}/${Number(matched[3])} ${matched[4]}:${matched[5]}`;
 }
 
 function syncPublishHint(inputId, hintId) {
@@ -5058,16 +5200,14 @@ function showEditGameForm(gameId) {
   });
   
   let egDateVal = '';
-  if (game.date) {
-    const match = game.date.match(/(\d{1,2})\/(\d{1,2})/);
-    if (match) {
-      const year = new Date().getFullYear();
-      const month = match[1].padStart(2, '0');
-      const day = match[2].padStart(2, '0');
-      egDateVal = `${year}-${month}-${day}`;
-    } else {
-      egDateVal = game.date;
-    }
+  const parsedDate = parseGameDateParts(game);
+  if (parsedDate) {
+    const year = String(parsedDate.year).padStart(4, '0');
+    const month = String(parsedDate.month).padStart(2, '0');
+    const day = String(parsedDate.day).padStart(2, '0');
+    egDateVal = `${year}-${month}-${day}`;
+  } else if (game.date) {
+    egDateVal = game.date;
   }
   document.getElementById('eg-date').value = egDateVal;
   
@@ -5245,6 +5385,7 @@ document.getElementById('btn-submit-edit').onclick = async () => {
         targetGids: targetGids,
         title: document.getElementById('eg-title').value.trim(),
         date: dateStr,
+        dateIso: rawDateStr,
         time: timeStr,
         loc: locStr,
         fee: document.getElementById('eg-fee').value.trim(),

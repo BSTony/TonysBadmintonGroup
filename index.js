@@ -2279,6 +2279,55 @@ async function flushFileSave() {
   }
 }
 
+function extractDateIso(dateIso, dateStr) {
+  const rawIso = String(dateIso || '').trim();
+  const isoMatch = rawIso.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+  if (isoMatch) {
+    return `${isoMatch[1]}-${String(isoMatch[2]).padStart(2, '0')}-${String(isoMatch[3]).padStart(2, '0')}`;
+  }
+  const rawDate = String(dateStr || '').trim();
+  const fullMatch = rawDate.match(/((?:19|20)\d\d)[-\/](\d{1,2})[-\/](\d{1,2})/);
+  if (fullMatch) {
+    return `${fullMatch[1]}-${String(fullMatch[2]).padStart(2, '0')}-${String(fullMatch[3]).padStart(2, '0')}`;
+  }
+  return '';
+}
+
+function parseGameDateYmd(g) {
+  if (!g) return null;
+  const isoMatch = g.dateIso && String(g.dateIso).trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+  if (isoMatch) {
+    return {
+      year: parseInt(isoMatch[1], 10),
+      month: parseInt(isoMatch[2], 10),
+      day: parseInt(isoMatch[3], 10)
+    };
+  }
+  const dateStr = g.date ? String(g.date).trim() : '';
+  if (!dateStr) return null;
+  const dStr = dateStr.replace(/[\s\(（].*$/, '').trim();
+  const matchFull = dStr.match(/((?:19|20)\d\d)[-\/](\d{1,2})[-\/](\d{1,2})/);
+  if (matchFull) {
+    return {
+      year: parseInt(matchFull[1], 10),
+      month: parseInt(matchFull[2], 10),
+      day: parseInt(matchFull[3], 10)
+    };
+  }
+  const matchShort = dStr.match(/(\d{1,2})[-\/](\d{1,2})/);
+  if (matchShort) {
+    const month = parseInt(matchShort[1], 10);
+    const day = parseInt(matchShort[2], 10);
+    const refDate = g.startTime ? new Date(g.startTime) : new Date();
+    let year = refDate.getFullYear();
+    const refMonth = refDate.getMonth() + 1;
+    if (refMonth >= 10 && month <= 3) year += 1;
+    else if (refMonth <= 3 && month >= 10) year -= 1;
+    return { year, month, day };
+  }
+  return null;
+}
+
 function parseTaipeiDateTime(value) {
   if (value == null) return null;
   const raw = String(value).trim();
@@ -2296,9 +2345,16 @@ function parseTaipeiDateTime(value) {
   matched = raw.match(/(\d{1,2})[\/月](\d{1,2})(?:日|號)?\s+(\d{1,2}):(\d{2})/);
   if (matched) {
     let year = new Date().getFullYear();
+    let curMonth = new Date().getMonth() + 1;
     try {
-      year = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Taipei', year: 'numeric' }).format(new Date()));
+      const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Taipei', year: 'numeric', month: 'numeric' }).formatToParts(new Date());
+      for (const p of parts) {
+        if (p.type === 'year') year = Number(p.value);
+        if (p.type === 'month') curMonth = Number(p.value);
+      }
     } catch (e) {}
+    const parsedMonth = Number(matched[1]);
+    if (curMonth >= 10 && parsedMonth <= 3) year += 1;
     const iso = `${year}-${String(matched[1]).padStart(2, '0')}-${String(matched[2]).padStart(2, '0')}T${String(matched[3]).padStart(2, '0')}:${matched[4]}:00+08:00`;
     const dt = new Date(iso);
     return isNaN(dt.getTime()) ? null : dt.getTime();
@@ -2920,22 +2976,16 @@ app.get('/api/game/:gid', async (req, res) => {
     });
   }
   
-  // 智慧排序：嘗試解析日期 (如 7/3, 10/1)，越早的排上面。若無日期則依建立時間排序
-  const parseDateStr = (dateStr) => {
-    if (!dateStr) return Number.MAX_SAFE_INTEGER;
-    let dStr = dateStr.replace(/[\s\(（].*$/, '').trim();
-    const match = dStr.match(/(?:(?:19|20)\d\d[-\/])?(\d{1,2})[-\/](\d{1,2})/);
-    if (match) {
-      const month = parseInt(match[1], 10);
-      const day = parseInt(match[2], 10);
-      return month * 100 + day;
-    }
-    return Number.MAX_SAFE_INTEGER;
+  // 智慧排序：嘗試解析日期 (含跨年與 YYYY-MM-DD)，越早的排上面。若無日期則依建立時間排序
+  const parseDateSortKey = (g) => {
+    const ymdParts = parseGameDateYmd(g);
+    if (!ymdParts) return Number.MAX_SAFE_INTEGER;
+    return ymdParts.year * 10000 + ymdParts.month * 100 + ymdParts.day;
   };
 
   groupGames.sort((a, b) => {
-    const dateA = parseDateStr(a.date);
-    const dateB = parseDateStr(b.date);
+    const dateA = parseDateSortKey(a);
+    const dateB = parseDateSortKey(b);
     if (dateA !== dateB) {
       return dateA - dateB; // 日期早的排前面
     }
@@ -3327,7 +3377,7 @@ function sessionHintMatches(game, hint) {
   const week = title.match(/週[一二三四五六日天]/);
   if (week && hint.includes(week[0])) return true;
   const dateText = String(game.date || '');
-  const date = dateText.match(/(\d{1,2})\s*[\/\-月]\s*(\d{1,2})/);
+  const date = dateText.match(/(?:(?:\d{4})\s*[\/\-年]\s*)?(\d{1,2})\s*[\/\-月]\s*(\d{1,2})/);
   if (!date) return false;
   return hint.includes(`${date[1]}/${date[2]}`) || hint.includes(`${date[1]}月${date[2]}`) || hint.includes(`${date[1]}-${date[2]}`);
 }
@@ -5624,7 +5674,7 @@ app.post('/api/action', express.json(), async (req, res) => {
     let triggerBumpMsg = null;
     
     if (action === 'createGame') {
-      const { title, date, time, loc, fee, limit, backupLimit, note, tag, publish, reminder, initialListStr, targetGid, targetGids } = req.body;
+      const { title, date, dateIso, time, loc, fee, limit, backupLimit, note, tag, publish, reminder, initialListStr, targetGid, targetGids } = req.body;
       const requestedGids = (Array.isArray(targetGids) && targetGids.length > 0) ? targetGids : [targetGid || gid];
       if (!isSuperAdminUser && !requestedGids.every((g) => g && isGroupAdmin(uid, g))) {
         return res.status(403).json({ error: '只能在超級管理員指定給你的群組開團' });
@@ -5697,6 +5747,7 @@ app.post('/api/action', express.json(), async (req, res) => {
         gameId: newGameId,
         title: title || `${date || ''} ${time || ''} ${loc || ''}`.trim() || '羽球接龍',
         date: date || '',
+        dateIso: extractDateIso(dateIso, date),
         time: time || '',
         location: loc || '',
         fee: fee || '',
@@ -5805,7 +5856,7 @@ app.post('/api/action', express.json(), async (req, res) => {
         return res.status(404).json({ error: '找不到該場次' });
       }
       
-      const { title, date, time, loc, fee, limit, backupLimit, note, tag, publish, reminder, isManualEnded } = req.body;
+      const { title, date, dateIso, time, loc, fee, limit, backupLimit, note, tag, publish, reminder, isManualEnded } = req.body;
       let targetGids = req.body.targetGids;
       const game = games[gameId];
       
@@ -5832,6 +5883,7 @@ app.post('/api/action', express.json(), async (req, res) => {
 
       game.title = title || `${date || ''} ${time || ''} ${loc || ''}`.trim() || '羽球接龍';
       game.date = date || '';
+      game.dateIso = extractDateIso(dateIso, date);
       game.time = time || '';
       game.location = loc || '';
       game.fee = fee || '';
@@ -6676,6 +6728,7 @@ async function handleEvent(event) {
         gameId: gameId,
         title: title,
         date: pDate,
+        dateIso: extractDateIso('', pDate),
         time: pTime,
         location: pLoc,
         fee: pFee,
@@ -6895,36 +6948,19 @@ async function handleEvent(event) {
       if (isPlusMinus) keyword = '';
       
       const getGameTime = (g) => {
-        if (!g.date) return g.startTime || 0;
-        
-        let year = new Date().getFullYear();
-        let month = 0, day = 1;
-        
-        const matchFull = g.date.match(/(\d{4})[-\/](\d{1,2})[-\/](\d{1,2})/);
-        if (matchFull) {
-          year = parseInt(matchFull[1]);
-          month = parseInt(matchFull[2]) - 1;
-          day = parseInt(matchFull[3]);
-        } else {
-          const matchShort = g.date.match(/(\d{1,2})[-\/](\d{1,2})/);
-          if (matchShort) {
-            month = parseInt(matchShort[1]) - 1;
-            day = parseInt(matchShort[2]);
-          } else {
-            return g.startTime || 0;
-          }
-        }
+        const ymdParts = parseGameDateYmd(g);
+        if (!ymdParts) return g.startTime || 0;
 
         let hour = 23, minute = 59;
         if (g.time) {
            const tm = g.time.match(/([01]?[0-9]|2[0-3]):([0-5][0-9])/g);
            if (tm && tm.length > 0) {
               const parts = tm[tm.length - 1].split(':');
-              hour = parseInt(parts[0]);
-              minute = parseInt(parts[1]);
+              hour = parseInt(parts[0], 10);
+              minute = parseInt(parts[1], 10);
            }
         }
-        return new Date(year, month, day, hour, minute).getTime();
+        return new Date(ymdParts.year, ymdParts.month - 1, ymdParts.day, hour, minute).getTime();
       };
 
       let groupGames = Object.values(games)
@@ -7223,7 +7259,10 @@ async function handleEvent(event) {
         }
       }
 
-      if (dateMatch) targetGame.date = (dateMatch[1] || dateMatch[2]).trim();
+      if (dateMatch) {
+        targetGame.date = (dateMatch[1] || dateMatch[2]).trim();
+        targetGame.dateIso = extractDateIso('', targetGame.date);
+      }
       if (timeMatch) targetGame.time = (timeMatch[1] || timeMatch[2]).trim();
       if (locMatch) targetGame.location = (locMatch[1] || locMatch[2]).trim();
       if (feeMatch) targetGame.fee = (feeMatch[1] || feeMatch[2]).trim();

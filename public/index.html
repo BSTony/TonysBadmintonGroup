@@ -533,7 +533,7 @@
     <div id="create-game-view" class="view hidden">
       <header class="detail-header">
         <button id="btn-cancel-create" class="btn-icon">⬅ 取消</button>
-        <h2>建立新場次</h2>
+        <h2 id="create-game-title">建立新場次</h2>
       </header>
       
       <div class="form-container">
@@ -669,8 +669,14 @@
           <button id="btn-back" class="btn-icon">⬅ 返回</button>
           <h2 id="detail-title" style="margin-left: 10px; margin-bottom: 0;">場次明細</h2>
         </div>
-        <div style="display:flex; gap: 5px;">
+        <div style="display:flex; gap: 5px; align-items: center;">
           <button id="btn-copy-list" class="btn-secondary hidden" style="padding: 5px 10px; font-size: 12px; margin: 0; background-color: #4CAF50; color: white; border: none; border-radius: 20px;">複製名單</button>
+          <button id="btn-duplicate-game" type="button" class="btn-secondary hidden" title="複製開場" aria-label="複製開場" style="padding: 5px 8px; font-size: 14px; line-height: 1; margin: 0; background-color: #FF9800; color: white; border: none; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+          </button>
           <button id="btn-edit-game" class="btn-primary hidden" style="padding: 5px 10px; font-size: 12px; margin: 0; background-color: #2196F3;">編輯</button>
           <button id="btn-close-game" class="btn-secondary hidden" style="padding: 5px 10px; font-size: 12px; margin: 0; background-color: #f8f9fa; color: #475569; border: 1px solid #cbd5e1; border-radius: 8px;">結束</button>
           <button id="btn-delete-game" class="btn-danger hidden" style="padding: 5px 10px; font-size: 12px; margin: 0; border-radius: 8px;">刪除</button>
@@ -1605,7 +1611,7 @@
   <script defer src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
   <script defer src="lottery.js?v=20260711_15"></script>
   <script defer src="pinball_v2.js?v=20260902_pure60fps"></script>
-  <script defer src="app.js?v=V20261102_lanes"></script>
+  <script defer src="app.js?v=V20261226_dup"></script>
 
   <datalist id="lobby-users"></datalist>
 </body>
