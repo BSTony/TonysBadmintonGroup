@@ -2107,7 +2107,7 @@ html.christmas .header-icon .pig-nostril { fill: #1A120C; }
 
 
 
-/* === Lightweight Canvas Snowfall & Mobile Performance Tuning === */
+/* === Lightweight Canvas Snowfall, Accumulation, Ice, Wiper & Mobile Performance Tuning === */
 #snow-canvas {
   position: fixed;
   inset: 0;
@@ -2116,17 +2116,98 @@ html.christmas .header-icon .pig-nostril { fill: #1A120C; }
   pointer-events: none;
   z-index: 4;
   opacity: 0;
-  transition: opacity 0.8s ease;
+  transition: opacity 0.6s ease;
 }
 #snow-canvas.is-ready {
   opacity: 1;
+}
+#frost-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9989;
+}
+#snow-shield {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 24px;
+  -webkit-tap-highlight-color: transparent;
+}
+#snow-shield.is-active {
+  pointer-events: auto;
+  touch-action: none;
+  cursor: pointer;
+}
+#snow-hint-pill {
+  background: rgba(15, 23, 42, 0.78);
+  color: #f8fafc;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.32);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.28s ease, transform 0.28s ease;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+#snow-hint-pill.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+#snow-hint-pill.is-wiping {
+  background: rgba(14, 116, 144, 0.85);
+}
+#snow-toggle-btn {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 9992;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(15, 23, 42, 0.45);
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.68;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+#snow-toggle-btn:hover,
+#snow-toggle-btn:active {
+  opacity: 1;
+  transform: scale(1.08);
+}
+#snow-toggle-btn.is-hidden {
+  display: none !important;
 }
 html.snow-canvas-active .xm-flake {
   display: none !important;
   animation: none !important;
 }
 @media (prefers-reduced-motion: reduce) {
-  #snow-canvas { display: none !important; }
+  #snow-canvas,
+  #frost-canvas,
+  #snow-shield,
+  #snow-toggle-btn { display: none !important; }
 }
 
 @media (max-width: 760px) {
