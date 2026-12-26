@@ -18799,7 +18799,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1798291436536,
+    "lastActiveTime": 1798291470583,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18851,13 +18851,21 @@
           "Yt",
           "小劉",
           "小胖",
-          "FB 毅凡1"
+          "FB 毅凡1",
+          "FB 毅凡2"
         ],
         "fee": "230/20人以上200"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/26 21:24",
+        "name": "FB 毅凡2",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/26 21:23",
         "name": "FB 毅凡1",
