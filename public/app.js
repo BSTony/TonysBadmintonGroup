@@ -4475,6 +4475,10 @@ function getCgListString() {
   const rows = document.querySelectorAll('#cg-initial-list-container .cg-list-row');
   let lines = [];
   rows.forEach(row => {
+     if (row.dataset.isDivider === 'true') {
+       lines.push('---SEPARATOR---');
+       return;
+     }
      const nameInput = row.querySelector('.cg-list-name');
      if (!nameInput) return;
      const n = nameInput.value.trim();
@@ -4485,7 +4489,7 @@ function getCgListString() {
      const p = !!(paidInput && paidInput.checked);
      if (!n) return;
      let line = n;
-     if (u) line += `[${u}]`;
+     if (u && n !== '__ANON__') line += `[${u}]`;
      if (l) line += `(${l})`;
      if (p) line += `(已繳費)`;
      lines.push(line);
@@ -4527,6 +4531,10 @@ function parseAndRenderCgList(text) {
   if (!text) return;
   const lines = text.split(/[\n、，,]+/).map(n => n.trim()).filter(Boolean);
   lines.forEach(line => {
+    if (line === '---SEPARATOR---') {
+      addCgListRow('---SEPARATOR---');
+      return;
+    }
     const parsed = parseTemplateLine(line);
     addCgListRow(parsed.name, parsed.level, parsed.isPaid, parsed.uuid);
   });
@@ -4540,6 +4548,34 @@ function addCgListRow(name = '', level = '', isPaid = false, uuid = '') {
   row.style.gap = '5px';
   row.style.marginBottom = '5px';
   row.style.alignItems = 'center';
+
+  if (name === '---SEPARATOR---') {
+    row.dataset.isDivider = 'true';
+    row.style.background = '#e2e8f0';
+    row.style.padding = '8px';
+    row.style.borderRadius = '5px';
+    row.style.justifyContent = 'space-between';
+
+    const label = document.createElement('span');
+    label.innerText = '--- 以下為下一個時段 ---';
+    label.style.fontWeight = 'bold';
+    label.style.fontSize = '12px';
+    label.style.color = '#475569';
+
+    const delBtn = document.createElement('button');
+    delBtn.type = 'button';
+    delBtn.className = 'btn-danger btn-cg-remove-row';
+    delBtn.style.padding = '3px 6px';
+    delBtn.style.fontSize = '12px';
+    delBtn.style.margin = '0';
+    delBtn.innerText = '刪除';
+    delBtn.onclick = () => row.remove();
+
+    row.appendChild(label);
+    row.appendChild(delBtn);
+    container.appendChild(row);
+    return;
+  }
   
   const nameInput = document.createElement('input');
   nameInput.type = 'text';
@@ -4899,9 +4935,10 @@ function showCreateGameForm(sourceGame = null) {
   document.getElementById('cg-reminder').value = src ? fmtLocalDatetime(src.reminderTime) : '';
   syncPublishHint('cg-publish', ['cg-publish-hint', 'cg-publish-hint-bottom']);
 
+  const hasSrcRoster = !!(src && srcSections.some(sec => Array.isArray(sec.list) && sec.list.length > 0));
   const advDetails = createGameView.querySelector('details.advanced-settings');
   if (advDetails) {
-    advDetails.open = !!(src && (src.note || src.scheduleTime || src.reminderTime));
+    advDetails.open = !!(src && (src.note || src.scheduleTime || src.reminderTime || hasSrcRoster));
   }
 
   // 多時段/分區設定
@@ -4962,7 +4999,23 @@ function showCreateGameForm(sourceGame = null) {
   
   loadTemplates();
   parseAndRenderCgList('');
-  addCgListRow(); // Default one empty row
+  if (hasSrcRoster) {
+    const srcLevelMap = src.levelMap || {};
+    const srcPaidMap = src.paidMap || {};
+    const srcUidMap = src.uidMap || {};
+    srcSections.forEach((sec, idx) => {
+      if (idx > 0) addCgListRow('---SEPARATOR---');
+      const secList = Array.isArray(sec.list) ? sec.list : [];
+      secList.forEach(playerName => {
+        const lvl = srcLevelMap[playerName] || '';
+        const paid = !!srcPaidMap[playerName];
+        const uid = playerName === '__ANON__' ? '' : (srcUidMap[playerName] || '');
+        addCgListRow(playerName, lvl, paid, uid);
+      });
+    });
+  } else {
+    addCgListRow(); // Default one empty row
+  }
   cgTemplateSelect.value = '';
 }
 
