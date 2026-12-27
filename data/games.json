@@ -18799,7 +18799,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1798291470583,
+    "lastActiveTime": 1798363864009,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18852,13 +18852,21 @@
           "小劉",
           "小胖",
           "FB 毅凡1",
-          "FB 毅凡2"
+          "FB 毅凡2",
+          "David"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/27 17:31",
+        "name": "David",
+        "operator": "海歐",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/26 21:24",
         "name": "FB 毅凡2",
