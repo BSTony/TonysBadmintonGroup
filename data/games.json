@@ -18799,7 +18799,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1798376554681,
+    "lastActiveTime": 1798384789407,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18844,7 +18844,6 @@
           "黃政豪",
           "John",
           "丁丁",
-          "宇恆",
           "曉君女神",
           "楊程鈞",
           "Jet",
@@ -18861,6 +18860,13 @@
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/27 23:19",
+        "name": "宇恆",
+        "operator": "丁偉翔（丁丁）",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/27 21:02",
         "name": "matt",
