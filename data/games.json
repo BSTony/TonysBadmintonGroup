@@ -18966,7 +18966,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797985796610,
-    "lastActiveTime": 1798355265658,
+    "lastActiveTime": 1798380353162,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19013,12 +19013,20 @@
           "Jet",
           "陳呈",
           "Sharon",
-          "afrahuang"
+          "afrahuang",
+          "FB 小安"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/27 22:05",
+        "name": "FB 小安",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/27 15:07",
         "name": "afrahuang",
