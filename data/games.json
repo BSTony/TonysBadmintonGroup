@@ -18794,7 +18794,7 @@
     "date": "12/28 (一)",
     "time": "19:15~21:30",
     "location": "南港高中",
-    "fee": "230/20人以上200",
+    "fee": "230",
     "note": "",
     "tag": "",
     "active": true,
@@ -18832,7 +18832,7 @@
     "sections": [
       {
         "title": "報名名單",
-        "limit": 22,
+        "limit": 19,
         "backupLimit": 5,
         "label": "",
         "list": [
@@ -18854,7 +18854,7 @@
           "FB 毅凡1",
           "FB 毅凡2"
         ],
-        "fee": "230/20人以上200"
+        "fee": "230"
       }
     ],
     "isManualEnded": false,
@@ -18929,7 +18929,8 @@
         "action": "+1",
         "section": "報名名單"
       }
-    ]
+    ],
+    "dateIso": "2026-12-28"
   },
   "1797985796603691": {
     "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
