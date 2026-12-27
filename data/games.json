@@ -18799,7 +18799,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1798363864009,
+    "lastActiveTime": 1798376554681,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18853,13 +18853,21 @@
           "小胖",
           "FB 毅凡1",
           "FB 毅凡2",
-          "David"
+          "David",
+          "matt"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/27 21:02",
+        "name": "matt",
+        "operator": "Matt孟錡",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/27 17:31",
         "name": "David",
