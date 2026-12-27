@@ -18799,7 +18799,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1798384789407,
+    "lastActiveTime": 1798413640287,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18825,7 +18825,8 @@
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
       "楊程鈞": "U4f877c526e048afcda3730edce9ba746",
       "Jet": "U94d0fd3752c6d2521d871658f63822b7",
-      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58"
+      "Yt": "U63501e5ef10ff9d0cca6450f85ba3b58",
+      "Brian 王暉鈞": "U5640de569b97f16342b7e1875f88599c"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -18853,13 +18854,21 @@
           "FB 毅凡1",
           "FB 毅凡2",
           "David",
-          "matt"
+          "matt",
+          "Brian 王暉鈞"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/28 07:20",
+        "name": "Brian 王暉鈞",
+        "operator": "Brian 王暉鈞",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/27 23:19",
         "name": "宇恆",
