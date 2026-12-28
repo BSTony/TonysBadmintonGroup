@@ -19097,7 +19097,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798432173301,
+    "lastActiveTime": 1798432178684,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19129,13 +19129,21 @@
           "Kay",
           "陳呈",
           "Chen H.R.",
-          "Mia"
+          "Mia",
+          "Kevin"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/28 12:29",
+        "name": "Kevin",
+        "operator": "賴鈺臻",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/28 12:29",
         "name": "Mia",
