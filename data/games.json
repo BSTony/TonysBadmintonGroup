@@ -18868,7 +18868,7 @@
         "fee": "230"
       }
     ],
-    "isManualEnded": false,
+    "isManualEnded": true,
     "history": [
       {
         "time": "12/28 10:20",
@@ -18983,7 +18983,10 @@
         "section": "報名名單"
       }
     ],
-    "dateIso": "2026-12-28"
+    "dateIso": "2026-12-28",
+    "manualEndTime": 1798468779006,
+    "shuttleCount": 20,
+    "shuttleType": "G2"
   },
   "1797985796603691": {
     "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
