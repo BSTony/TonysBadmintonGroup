@@ -18799,7 +18799,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1798417486906,
+    "lastActiveTime": 1798424440184,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18854,13 +18854,21 @@
           "FB 毅凡2",
           "David",
           "matt",
-          "Brian 王暉鈞"
+          "Brian 王暉鈞",
+          "小吳"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/28 10:20",
+        "name": "小吳",
+        "operator": "｜TOYOTA｜光復所-國熏🚗",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/28 08:24",
         "name": "Jet",
