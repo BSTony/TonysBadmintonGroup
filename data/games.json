@@ -19097,7 +19097,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798293324959,
+    "lastActiveTime": 1798432173301,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19128,11 +19128,21 @@
           "謝東霖 Tony",
           "Kay",
           "陳呈",
-          "Chen H.R."
+          "Chen H.R.",
+          "Mia"
         ],
         "fee": "230"
       }
     ],
-    "isManualEnded": false
+    "isManualEnded": false,
+    "history": [
+      {
+        "time": "12/28 12:29",
+        "name": "Mia",
+        "operator": "賴鈺臻",
+        "action": "+1",
+        "section": "報名名單"
+      }
+    ]
   }
 }
