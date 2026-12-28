@@ -18995,7 +18995,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797985796610,
-    "lastActiveTime": 1798436868009,
+    "lastActiveTime": 1798452703780,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19044,12 +19044,20 @@
           "Sharon",
           "afrahuang",
           "FB 小安",
-          "Sean"
+          "Sean",
+          "FB 小安2"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/28 18:11",
+        "name": "FB 小安2",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/28 13:47",
         "name": "Sean",
