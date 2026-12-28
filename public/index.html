@@ -1386,7 +1386,10 @@
     </div>
   </div>
 
-  <!-- 結束場次並紀錄耗球數 Modal -->
+    </div>
+  </div>
+
+  <!-- 結束場次並紀錄耗球數 Modal (必須在 body 最外層，不可包在 hidden 容器內) -->
   <div id="end-game-modal" class="modal-overlay hidden" style="position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);z-index:10002;display:flex;align-items:center;justify-content:center;padding:16px;">
     <div style="background:white;border-radius:16px;width:100%;max-width:420px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,0.2);">
       <div style="background:linear-gradient(135deg,#334155,#1e293b);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;">
@@ -1418,9 +1421,6 @@
           <button id="btn-cancel-end-game" type="button" style="flex:1;background:#64748b;padding:11px;font-weight:bold;border-radius:8px;color:white;border:none;cursor:pointer;font-size:15px;">取消</button>
         </div>
       </div>
-    </div>
-  </div>
-
     </div>
   </div>
   <!-- ===== 團購專區 View (position:fixed 全螢幕覆蓋) ===== -->
@@ -1655,7 +1655,7 @@
   <script defer src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
   <script defer src="lottery.js?v=20260711_15"></script>
   <script defer src="pinball_v2.js?v=20260902_pure60fps"></script>
-  <script defer src="app.js?v=V20261226_shuttle"></script>
+  <script defer src="app.js?v=V20261228_endfix"></script>
   <script async src="snow.js?v=20261227_santa"></script>
 
   <datalist id="lobby-users"></datalist>

@@ -3360,7 +3360,10 @@ async function submitEndGame() {
   closeEndGameModal();
   try {
     appDiv.className = 'loading';
-    const uid = (typeof getAdminRequestUid === 'function' && getAdminRequestUid()) || (currentUser && currentUser.userId) || '';
+    const uid = (typeof getAdminRequestUid === 'function' && getAdminRequestUid())
+      || (currentUser && currentUser.userId)
+      || (typeof getSystemLogsUid === 'function' ? getSystemLogsUid() : '')
+      || '';
     const res = await fetch('/api/action', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -3386,7 +3389,7 @@ async function submitEndGame() {
       await loadGamesLobby();
     }
   } catch (e) {
-    alert('網路錯誤');
+    alert((e && e.message) ? e.message : '網路錯誤');
   } finally {
     appDiv.className = '';
   }
@@ -5501,7 +5504,10 @@ document.getElementById('btn-submit-edit').onclick = async () => {
   
   const locStr = document.getElementById('eg-loc').value.trim();
   const targetGids = Array.from(document.querySelectorAll('#eg-target-gids-container input[name="targetGids"]:checked')).map(el => el.value);
-  const uid = (currentUser && currentUser.userId) || (typeof getSystemLogsUid === 'function' ? getSystemLogsUid() : '');
+  const uid = (typeof getAdminRequestUid === 'function' && getAdminRequestUid())
+    || (currentUser && currentUser.userId)
+    || (typeof getSystemLogsUid === 'function' ? getSystemLogsUid() : '')
+    || '';
   
   if (!uid) {
     alert('請先用 LINE 登入後再儲存');
