@@ -18799,7 +18799,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797895428382,
-    "lastActiveTime": 1798413640287,
+    "lastActiveTime": 1798417486906,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -18847,7 +18847,6 @@
           "丁丁",
           "曉君女神",
           "楊程鈞",
-          "Jet",
           "Yt",
           "小劉",
           "小胖",
@@ -18862,6 +18861,13 @@
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/28 08:24",
+        "name": "Jet",
+        "operator": "Jet",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/28 07:20",
         "name": "Brian 王暉鈞",
