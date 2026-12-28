@@ -18995,7 +18995,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797985796610,
-    "lastActiveTime": 1798380353162,
+    "lastActiveTime": 1798436868009,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19043,12 +19043,20 @@
           "陳呈",
           "Sharon",
           "afrahuang",
-          "FB 小安"
+          "FB 小安",
+          "Sean"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/28 13:47",
+        "name": "Sean",
+        "operator": "煜翔Sean",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/27 22:05",
         "name": "FB 小安",
