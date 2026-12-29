@@ -19009,7 +19009,7 @@
     "tag": "",
     "active": true,
     "startTime": 1797985796610,
-    "lastActiveTime": 1798452703780,
+    "lastActiveTime": 1798531972956,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19037,7 +19037,8 @@
       "Jet": "U94d0fd3752c6d2521d871658f63822b7",
       "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
       "Sharon": "U2f34481ad7c75487414b97ec63623fba",
-      "afrahuang": "U0134503a2d79a5bb7f92d876393b2fd8"
+      "afrahuang": "U0134503a2d79a5bb7f92d876393b2fd8",
+      "周則鼎": "Uf2f63c157d1e4f7e5d289d377c568582"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -19059,12 +19060,20 @@
           "afrahuang",
           "FB 小安",
           "Sean",
-          "FB 小安2"
+          "FB 小安2",
+          "周則鼎"
         ],
         "fee": "280"
       }
     ],
     "history": [
+      {
+        "time": "12/29 16:12",
+        "name": "周則鼎",
+        "operator": "周則鼎",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/28 18:11",
         "name": "FB 小安2",
