@@ -19228,7 +19228,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798552694553,
-    "lastActiveTime": 1798601186139,
+    "lastActiveTime": 1798601195823,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19238,7 +19238,8 @@
     "paidMap": {
       "謝東霖 Tony": true,
       "Kay": true,
-      "Robert": true
+      "Robert": true,
+      "偉舫": true
     },
     "uidMap": {
       "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
