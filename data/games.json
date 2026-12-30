@@ -19228,7 +19228,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798552694553,
-    "lastActiveTime": 1798552694553,
+    "lastActiveTime": 1798601176492,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19238,8 +19238,7 @@
     "paidMap": {
       "謝東霖 Tony": true,
       "Kay": true,
-      "Robert": true,
-      "陳呈": true
+      "Robert": true
     },
     "uidMap": {
       "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
@@ -19258,10 +19257,18 @@
         "list": [
           "謝東霖 Tony",
           "Kay",
-          "Robert",
-          "陳呈"
+          "Robert"
         ],
         "fee": "230"
+      }
+    ],
+    "history": [
+      {
+        "time": "12/30 11:26",
+        "name": "陳呈",
+        "operator": "謝東霖 Tony",
+        "action": "-1",
+        "section": "報名名單"
       }
     ]
   }
