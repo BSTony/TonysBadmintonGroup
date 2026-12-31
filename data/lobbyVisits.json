@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7755,
+    "viewCount": 7757,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -364,8 +364,8 @@
       "U8d28d03013fc8d69b56d79e9d0fcc33a": {
         "displayName": "東東",
         "firstVisit": 1783437497677,
-        "count": 39,
-        "lastVisit": 1798545020877,
+        "count": 40,
+        "lastVisit": 1798688235220,
         "pictureUrl": "https://profile.line-scdn.net/0hvdwShjiwKUtaKgZNIwZXNCp6KiF5W3BZIR80emwtJXhnST4acU5gLz9-dyxmSTwbd01iKG4rfnNWOV4tRHzVf10adHpnG2sVcERjqA"
       },
       "U37eeab877f020d3e3b84ed6a6bfe3140": {
@@ -1493,8 +1493,8 @@
       "Uc43566842467f11722b3ce7a8b6d5746": {
         "displayName": "蘑菇",
         "firstVisit": 1793284306294,
-        "count": 22,
-        "lastVisit": 1798126250043,
+        "count": 23,
+        "lastVisit": 1798689258939,
         "pictureUrl": "https://profile.line-scdn.net/0hJQQ2pF7oFX58Sz6ayVFrAQwbFhRfOkxsAy4KSkhCSRxIewd_UCUKEBtNHhlJKQF7ByxSEU4cH0xwWGIYYh3pSnt7SE9BelcgViVfnQ"
       },
       "Udcd911cf1eca1dd7ae1f9cedce18fbb0": {
@@ -1652,6 +1652,18 @@
       }
     },
     "logs": [
+      {
+        "time": 1798689258939,
+        "userId": "Uc43566842467f11722b3ce7a8b6d5746",
+        "displayName": "蘑菇",
+        "pictureUrl": "https://profile.line-scdn.net/0hJQQ2pF7oFX58Sz6ayVFrAQwbFhRfOkxsAy4KSkhCSRxIewd_UCUKEBtNHhlJKQF7ByxSEU4cH0xwWGIYYh3pSnt7SE9BelcgViVfnQ"
+      },
+      {
+        "time": 1798688235220,
+        "userId": "U8d28d03013fc8d69b56d79e9d0fcc33a",
+        "displayName": "東東",
+        "pictureUrl": "https://profile.line-scdn.net/0hvdwShjiwKUtaKgZNIwZXNCp6KiF5W3BZIR80emwtJXhnST4acU5gLz9-dyxmSTwbd01iKG4rfnNWOV4tRHzVf10adHpnG2sVcERjqA"
+      },
       {
         "time": 1798685291260,
         "userId": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
@@ -13639,18 +13651,6 @@
         "userId": "Ub4c61778cb877af5a3023fa5a98b811a",
         "displayName": "Leo Hu",
         "pictureUrl": "https://profile.line-scdn.net/0hvtvo3NOuKVtbFjjUYgRXZStGKjF4Z3BJIHNjOjkVdDw1cjtadyVgPmYQd2w1JG0Nf3g1bmYWfzt5TRlzIxZvRSlLNQJuTwhmJANiZG4RBR1lXhhLCCMdfRp_KQguJS1zBxEReRkTKy4BIABucgchTTERLndncQ5eHkFFDV4kR9g0FF4OdnBnOGYQf27j"
-      },
-      {
-        "time": 1793228648079,
-        "userId": "Ub4c61778cb877af5a3023fa5a98b811a",
-        "displayName": "Leo Hu",
-        "pictureUrl": "https://profile.line-scdn.net/0hvtvo3NOuKVtbFjjUYgRXZStGKjF4Z3BJIHNjOjkVdDw1cjtadyVgPmYQd2w1JG0Nf3g1bmYWfzt5TRlzIxZvRSlLNQJuTwhmJANiZG4RBR1lXhhLCCMdfRp_KQguJS1zBxEReRkTKy4BIABucgchTTERLndncQ5eHkFFDV4kR9g0FF4OdnBnOGYQf27j"
-      },
-      {
-        "time": 1793206451410,
-        "userId": "U1473353b8a73287cdf22605c5d95f353",
-        "displayName": "王志成",
-        "pictureUrl": "https://profile.line-scdn.net/0hktXedfm8NFt1HCvWbH9KZQVMNzFWbW1JXSlyaEQbOm0dLHMPC3x6ahUUPTxOeCQPCXh9aUMdYzhXbRdGLGYVORB-KDU7ci9RWR4OUx99bxZJS3R6PXgISjMZNHdJJS1ZWAEjRDQUFzsSLxNIJi98WCduMysJUjBKA0tYDXAuWtgaHkMOWHp6OEgaYm7N"
       }
     ]
   },
