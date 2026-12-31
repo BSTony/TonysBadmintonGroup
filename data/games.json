@@ -19319,7 +19319,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798707897718,
+    "lastActiveTime": 1798707967489,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19336,7 +19336,6 @@
       "陳文凱": true,
       "Bravo": true,
       "蘑菇": true,
-      "劉櫂弘": true,
       "陳呈": true,
       "小金(Chen Pei Hung)": true
     },
@@ -19372,7 +19371,6 @@
           "陳文凱",
           "Bravo",
           "蘑菇",
-          "劉櫂弘",
           "陳呈",
           "小金(Chen Pei Hung)",
           "忠諺",
@@ -19388,6 +19386,13 @@
       }
     ],
     "history": [
+      {
+        "time": "12/31 17:06",
+        "name": "劉櫂弘",
+        "operator": "劉櫂弘",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 17:04",
         "name": "wei",
