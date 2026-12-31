@@ -19328,7 +19328,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798728056608,
+    "lastActiveTime": 1798728062451,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19395,12 +19395,20 @@
           "wei",
           "John",
           "FiFi",
-          "賴柚子"
+          "賴柚子",
+          "jim"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/31 22:41",
+        "name": "jim",
+        "operator": "賴柚子",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 22:40",
         "name": "賴柚子",
