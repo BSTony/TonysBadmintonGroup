@@ -19319,7 +19319,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798700566573,
+    "lastActiveTime": 1798701084962,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19347,7 +19347,8 @@
       "Bravo": "Ucfe77916ae6fa86c19895f6f8cac5aca",
       "蘑菇": "Uc43566842467f11722b3ce7a8b6d5746",
       "劉櫂弘": "U09a1aa508e86556361cca6333ee4190e",
-      "忠諺": "U2426640115555c54e79de82f41fe48ee"
+      "忠諺": "U2426640115555c54e79de82f41fe48ee",
+      "陳呈": "U24c3b63e1d18834db9830f243aedaeae"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -19368,12 +19369,20 @@
           "劉櫂弘",
           "忠諺",
           "小黑",
-          "小胖"
+          "小胖",
+          "陳呈"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/31 15:11",
+        "name": "陳呈",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 15:02",
         "name": "小胖",
