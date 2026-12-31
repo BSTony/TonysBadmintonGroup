@@ -19145,7 +19145,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798679240048,
+    "lastActiveTime": 1798679253532,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19181,13 +19181,21 @@
           "Mia",
           "Kevin",
           "wayne",
-          "King"
+          "King",
+          "Alice"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/31 09:07",
+        "name": "Alice",
+        "operator": "King",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 09:07",
         "name": "King",
