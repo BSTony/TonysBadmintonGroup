@@ -19319,7 +19319,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798701110824,
+    "lastActiveTime": 1798701120769,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19336,7 +19336,9 @@
       "陳文凱": true,
       "Bravo": true,
       "蘑菇": true,
-      "劉櫂弘": true
+      "劉櫂弘": true,
+      "陳呈": true,
+      "小金(Chen Pei Hung)": true
     },
     "uidMap": {
       "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
@@ -19368,10 +19370,10 @@
           "Bravo",
           "蘑菇",
           "劉櫂弘",
+          "陳呈",
           "忠諺",
           "小黑",
           "小胖",
-          "陳呈",
           "小金(Chen Pei Hung)"
         ],
         "fee": "200/230"
