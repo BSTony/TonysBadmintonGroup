@@ -19298,5 +19298,75 @@
         "section": "報名名單"
       }
     ]
+  },
+  "1798695120441234": {
+    "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
+    "targetGids": [
+      "Cf6e94fdd7c4183eda46be86fccb4bfe0",
+      "C73ead06e46f4c3a00a3f87d946c7d18a",
+      "C7dbe1bfbc6a87f5842bdd39b63f7ef9e",
+      "C073dd061239f9bc2df13af0a1ecb4bdb"
+    ],
+    "gameId": "1798695120441234",
+    "title": "週四 港中 晚上715~930",
+    "date": "2027/1/7 (四)",
+    "dateIso": "2027-01-07",
+    "time": "19:15~21:30",
+    "location": "南港高中",
+    "fee": "200/230",
+    "note": "20人以上 臨打收200\n(季打優先)",
+    "tag": "",
+    "active": true,
+    "startTime": 1798695120441,
+    "lastActiveTime": 1798695120441,
+    "scheduleTime": null,
+    "reminderTime": null,
+    "scheduleInput": null,
+    "anonymous": [],
+    "anonymousCount": 0,
+    "levelMap": {
+      "Bravo": "小白"
+    },
+    "paidMap": {
+      "謝東霖 Tony": true,
+      "Kay": true,
+      "喻心平": true,
+      "何艾倫": true,
+      "陳文凱": true,
+      "Bravo": true,
+      "蘑菇": true,
+      "劉櫂弘": true
+    },
+    "uidMap": {
+      "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
+      "Kay": "U49e2484c80056990b759e9039a74e1a6",
+      "喻心平": "U0220a13b4aec2dec044ce073925f0df9",
+      "何艾倫": "Ue623275abc4c020b0e59b237cac313ba",
+      "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
+      "Bravo": "Ucfe77916ae6fa86c19895f6f8cac5aca",
+      "蘑菇": "Uc43566842467f11722b3ce7a8b6d5746",
+      "劉櫂弘": "U09a1aa508e86556361cca6333ee4190e"
+    },
+    "noteMap": {},
+    "allowUserNoteEdit": true,
+    "sections": [
+      {
+        "title": "報名名單",
+        "limit": 22,
+        "backupLimit": 5,
+        "label": "",
+        "list": [
+          "謝東霖 Tony",
+          "Kay",
+          "喻心平",
+          "何艾倫",
+          "陳文凱",
+          "Bravo",
+          "蘑菇",
+          "劉櫂弘"
+        ],
+        "fee": "200/230"
+      }
+    ]
   }
 }
