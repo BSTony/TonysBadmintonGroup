@@ -19319,7 +19319,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798701084962,
+    "lastActiveTime": 1798701110824,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19348,7 +19348,8 @@
       "蘑菇": "Uc43566842467f11722b3ce7a8b6d5746",
       "劉櫂弘": "U09a1aa508e86556361cca6333ee4190e",
       "忠諺": "U2426640115555c54e79de82f41fe48ee",
-      "陳呈": "U24c3b63e1d18834db9830f243aedaeae"
+      "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
+      "小金(Chen Pei Hung)": "Ue1d19fdc4f72d6fc04484fdc8c32b189"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -19370,12 +19371,20 @@
           "忠諺",
           "小黑",
           "小胖",
-          "陳呈"
+          "陳呈",
+          "小金(Chen Pei Hung)"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/31 15:11",
+        "name": "小金(Chen Pei Hung)",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 15:11",
         "name": "陳呈",
