@@ -19319,7 +19319,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798707574381,
+    "lastActiveTime": 1798707897718,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19381,12 +19381,20 @@
           "精靈",
           "Yt",
           "Sharon",
-          "周則鼎"
+          "周則鼎",
+          "wei"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/31 17:04",
+        "name": "wei",
+        "operator": "Wei",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 16:59",
         "name": "周則鼎",
