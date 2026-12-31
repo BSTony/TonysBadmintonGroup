@@ -19230,16 +19230,16 @@
     "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
     "targetGids": [
       "Cf6e94fdd7c4183eda46be86fccb4bfe0",
-      "C073dd061239f9bc2df13af0a1ecb4bdb",
+      "C73ead06e46f4c3a00a3f87d946c7d18a",
       "C7dbe1bfbc6a87f5842bdd39b63f7ef9e",
-      "C73ead06e46f4c3a00a3f87d946c7d18a"
+      "C073dd061239f9bc2df13af0a1ecb4bdb"
     ],
     "gameId": "1798552694553826",
     "title": "週二 松山國小 晚上6-8",
     "date": "2027/1/5 (二)",
     "dateIso": "2027-01-05",
     "time": "18:00~20:00",
-    "location": "南港運動中心",
+    "location": "松山國小",
     "fee": "230",
     "note": "",
     "tag": "",
@@ -19297,7 +19297,8 @@
         "action": "-1",
         "section": "報名名單"
       }
-    ]
+    ],
+    "isManualEnded": false
   },
   "1798695120441234": {
     "gid": "Cf6e94fdd7c4183eda46be86fccb4bfe0",
