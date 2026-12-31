@@ -19319,7 +19319,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798701124837,
+    "lastActiveTime": 1798701350509,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19374,12 +19374,20 @@
           "小金(Chen Pei Hung)",
           "忠諺",
           "小黑",
-          "小胖"
+          "小胖",
+          "精靈"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/31 15:15",
+        "name": "精靈",
+        "operator": "Jet",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 15:11",
         "name": "小金(Chen Pei Hung)",
