@@ -19328,7 +19328,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798728068791,
+    "lastActiveTime": 1798729562850,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19365,7 +19365,8 @@
       "周則鼎": "Uf2f63c157d1e4f7e5d289d377c568582",
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
       "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2",
-      "賴柚子": "U2ea89b78f1546c61adda03c7dd8704d5"
+      "賴柚子": "U2ea89b78f1546c61adda03c7dd8704d5",
+      "King": "U1302ddcec82bfd0d9b9eba641676ea0a"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -19397,12 +19398,20 @@
           "FiFi",
           "賴柚子",
           "jim",
-          "ashley"
+          "ashley",
+          "King"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/31 23:06",
+        "name": "King",
+        "operator": "King",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 22:41",
         "name": "ashley",
