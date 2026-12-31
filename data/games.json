@@ -19319,7 +19319,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798695120441,
+    "lastActiveTime": 1798698477087,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19346,7 +19346,8 @@
       "陳文凱": "U911c6faae5ae99cb4c24cbe5c22ac5e7",
       "Bravo": "Ucfe77916ae6fa86c19895f6f8cac5aca",
       "蘑菇": "Uc43566842467f11722b3ce7a8b6d5746",
-      "劉櫂弘": "U09a1aa508e86556361cca6333ee4190e"
+      "劉櫂弘": "U09a1aa508e86556361cca6333ee4190e",
+      "忠諺": "U2426640115555c54e79de82f41fe48ee"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -19364,9 +19365,19 @@
           "陳文凱",
           "Bravo",
           "蘑菇",
-          "劉櫂弘"
+          "劉櫂弘",
+          "忠諺"
         ],
         "fee": "200/230"
+      }
+    ],
+    "history": [
+      {
+        "time": "12/31 14:27",
+        "name": "忠諺",
+        "operator": "忠諺",
+        "action": "+1",
+        "section": "報名名單"
       }
     ]
   }
