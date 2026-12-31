@@ -19145,7 +19145,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798679253532,
+    "lastActiveTime": 1798708247396,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19163,7 +19163,8 @@
       "Kay": "U49e2484c80056990b759e9039a74e1a6",
       "陳呈": "U24c3b63e1d18834db9830f243aedaeae",
       "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e",
-      "King": "U1302ddcec82bfd0d9b9eba641676ea0a"
+      "King": "U1302ddcec82bfd0d9b9eba641676ea0a",
+      "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -19182,13 +19183,21 @@
           "Kevin",
           "wayne",
           "King",
-          "Alice"
+          "Alice",
+          "John"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "12/31 17:10",
+        "name": "John",
+        "operator": "John",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 09:07",
         "name": "Alice",
