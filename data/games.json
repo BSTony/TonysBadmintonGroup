@@ -19328,7 +19328,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798729562850,
+    "lastActiveTime": 1798730549572,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19366,7 +19366,8 @@
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
       "FiFi": "U1920cbbd7be6a8816939be44d4d0e1f2",
       "賴柚子": "U2ea89b78f1546c61adda03c7dd8704d5",
-      "King": "U1302ddcec82bfd0d9b9eba641676ea0a"
+      "King": "U1302ddcec82bfd0d9b9eba641676ea0a",
+      "Iven": "U7e762af3061a46f6a7e212cfc0afcb8f"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -19399,12 +19400,20 @@
           "賴柚子",
           "jim",
           "ashley",
-          "King"
+          "King",
+          "Iven"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/31 23:22",
+        "name": "Iven",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 23:06",
         "name": "King",
