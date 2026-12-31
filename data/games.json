@@ -19319,7 +19319,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798698540643,
+    "lastActiveTime": 1798700566573,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19367,12 +19367,20 @@
           "蘑菇",
           "劉櫂弘",
           "忠諺",
-          "小黑"
+          "小黑",
+          "小胖"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "12/31 15:02",
+        "name": "小胖",
+        "operator": "海歐",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 14:29",
         "name": "小黑",
