@@ -1,6 +1,6 @@
 {
   "C7dbe1bfbc6a87f5842bdd39b63f7ef9e": {
-    "viewCount": 7757,
+    "viewCount": 7758,
     "uniqueViewers": {
       "U8b602a8c930802b2cc6b4cc78606a943": {
         "displayName": "Queena娟",
@@ -73,8 +73,8 @@
       "Uc608f165fc93c9affa9b9d721d6d0efd": {
         "displayName": "YANG 阿傑",
         "firstVisit": 1783211742856,
-        "count": 106,
-        "lastVisit": 1798680282876,
+        "count": 107,
+        "lastVisit": 1798691391900,
         "pictureUrl": "https://profile.line-scdn.net/0hxqkHySt6J15GMTkKU79ZYDZhJDRlQH5MaQQ_OXtkej0rAzcJYlJtMXZhLG4sUWMIYwRpPXM4emdkR2dpMAI9QTMzDhUMZTVJLhcwcyVmGAgJYgdAOVIzcxFTOhwuVQtRKks6SCA5K24tdGB4azRtTihSIzMFdghzLmZLCEMDSd0pM1ALa1dpPXs3cWv-"
       },
       "Uc85aca08d5834bad3d829179ce81db1e": {
@@ -1652,6 +1652,12 @@
       }
     },
     "logs": [
+      {
+        "time": 1798691391900,
+        "userId": "Uc608f165fc93c9affa9b9d721d6d0efd",
+        "displayName": "YANG 阿傑",
+        "pictureUrl": "https://profile.line-scdn.net/0hxqkHySt6J15GMTkKU79ZYDZhJDRlQH5MaQQ_OXtkej0rAzcJYlJtMXZhLG4sUWMIYwRpPXM4emdkR2dpMAI9QTMzDhUMZTVJLhcwcyVmGAgJYgdAOVIzcxFTOhwuVQtRKks6SCA5K24tdGB4azRtTihSIzMFdghzLmZLCEMDSd0pM1ALa1dpPXs3cWv-"
+      },
       {
         "time": 1798689258939,
         "userId": "Uc43566842467f11722b3ce7a8b6d5746",
@@ -13642,12 +13648,6 @@
       },
       {
         "time": 1793228879753,
-        "userId": "Ub4c61778cb877af5a3023fa5a98b811a",
-        "displayName": "Leo Hu",
-        "pictureUrl": "https://profile.line-scdn.net/0hvtvo3NOuKVtbFjjUYgRXZStGKjF4Z3BJIHNjOjkVdDw1cjtadyVgPmYQd2w1JG0Nf3g1bmYWfzt5TRlzIxZvRSlLNQJuTwhmJANiZG4RBR1lXhhLCCMdfRp_KQguJS1zBxEReRkTKy4BIABucgchTTERLndncQ5eHkFFDV4kR9g0FF4OdnBnOGYQf27j"
-      },
-      {
-        "time": 1793228741264,
         "userId": "Ub4c61778cb877af5a3023fa5a98b811a",
         "displayName": "Leo Hu",
         "pictureUrl": "https://profile.line-scdn.net/0hvtvo3NOuKVtbFjjUYgRXZStGKjF4Z3BJIHNjOjkVdDw1cjtadyVgPmYQd2w1JG0Nf3g1bmYWfzt5TRlzIxZvRSlLNQJuTwhmJANiZG4RBR1lXhhLCCMdfRp_KQguJS1zBxEReRkTKy4BIABucgchTTERLndncQ5eHkFFDV4kR9g0FF4OdnBnOGYQf27j"
