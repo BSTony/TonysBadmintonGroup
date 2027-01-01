@@ -19145,7 +19145,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798708247396,
+    "lastActiveTime": 1798818616974,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19181,7 +19181,6 @@
           "Chen H.R.",
           "Mia",
           "Kevin",
-          "wayne",
           "King",
           "Alice",
           "John"
@@ -19191,6 +19190,13 @@
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "01/01 23:50",
+        "name": "wayne",
+        "operator": "Wayne",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "12/31 17:10",
         "name": "John",
