@@ -3355,6 +3355,53 @@ app.post('/api/templates/:gid', express.json({ limit: '2mb' }), async (req, res)
   }
 });
 
+// 僅在系統 /api/action 實際報名/取消成功後紀錄，webhook 核對到才由機器人回覆字卡
+const recentSystemActions = [];
+const RECENT_SYSTEM_ACTION_TTL_MS = 90 * 1000;
+
+function recordVerifiedSystemAction({ uid, gids, msg, action, gameId }) {
+  const cleanMsg = String(msg || '').trim();
+  if (!cleanMsg) return;
+  const now = Date.now();
+  while (recentSystemActions.length > 0 && now - recentSystemActions[0].ts > RECENT_SYSTEM_ACTION_TTL_MS) {
+    recentSystemActions.shift();
+  }
+  recentSystemActions.push({
+    uid: String(uid || ''),
+    gids: new Set((Array.isArray(gids) ? gids : []).filter(Boolean)),
+    msg: cleanMsg,
+    action: String(action || ''),
+    gameId: String(gameId || ''),
+    ts: now
+  });
+  if (recentSystemActions.length > 200) {
+    recentSystemActions.splice(0, recentSystemActions.length - 200);
+  }
+}
+
+function consumeVerifiedSystemAction(uid, gid, cleanText) {
+  const now = Date.now();
+  for (let i = recentSystemActions.length - 1; i >= 0; i--) {
+    if (now - recentSystemActions[i].ts > RECENT_SYSTEM_ACTION_TTL_MS) {
+      recentSystemActions.splice(i, 1);
+    }
+  }
+  const targetMsg = String(cleanText || '').trim();
+  if (!targetMsg) return null;
+  const isRealUid = (v) => /^U[a-zA-Z0-9]{32}$/.test(String(v || ''));
+  for (let i = 0; i < recentSystemActions.length; i++) {
+    const rec = recentSystemActions[i];
+    if (rec.msg !== targetMsg) continue;
+    const gidOk = !gid || rec.gids.size === 0 || rec.gids.has(gid) || (rec.uid && gid === rec.uid);
+    const uidOk = !isRealUid(rec.uid) || !isRealUid(uid) || rec.uid === uid;
+    if (gidOk && uidOk) {
+      recentSystemActions.splice(i, 1);
+      return rec;
+    }
+  }
+  return null;
+}
+
 // 聊天室 +1／-1 若有點名場次，先比對進行中的團，對到才發字卡
 function extractPlusMinusHint(cleanText) {
   if (!cleanText || /🔄順序更新|💰繳費更新/.test(cleanText)) return '';
@@ -3470,7 +3517,7 @@ function flexSnowflakes() {
 }
 
 // 產生完整名單字串的輔助函式
-function generateStatusBubble(targetGames, liffBaseUrl, cleanText, isPlusMinus) {
+function generateStatusBubble(targetGames, liffBaseUrl, cleanText, isPlusMinus, targetGameId = '') {
   const theme = getFlexCardTheme();
   const brand = theme.brand;
   const actionColor = theme.actionColor;
@@ -3505,9 +3552,13 @@ function generateStatusBubble(targetGames, liffBaseUrl, cleanText, isPlusMinus) 
       }
     }
 
-    const isTarget = isPlusMinus && cleanText && (
-      (g.title && g.title.length > 1 && cleanText.includes(g.title)) ||
-      (g.title && /週[一二三四五六日天]/.test(g.title) && cleanText.includes(g.title.match(/週[一二三四五六日天]/)[0]))
+    const isTarget = isPlusMinus && (
+      targetGameId
+        ? (g.gameId === targetGameId)
+        : (cleanText && (
+            (g.title && g.title.length > 1 && cleanText.includes(g.title)) ||
+            (g.title && /週[一二三四五六日天]/.test(g.title) && cleanText.includes(g.title.match(/週[一二三四五六日天]/)[0]))
+          ))
     );
 
     let finalBox = null;
@@ -6283,6 +6334,13 @@ app.post('/api/action', express.json(), async (req, res) => {
         }
         
         triggerBumpMsg = msg.trim();
+        recordVerifiedSystemAction({
+          uid: uid,
+          gids: [g.gid, ...(Array.isArray(g.targetGids) ? g.targetGids : []), gid],
+          msg: triggerBumpMsg,
+          action: action,
+          gameId: gameId
+        });
         
         // Fallback for desktop / external browser
         if (!clientSupportsLiffSendMessage) {
@@ -6360,9 +6418,9 @@ async function handleEvent(event) {
   const firstLine = text.split('\n')[0].trim();
   // 舊的單一場次卡片攔截已移除，改由下方統整的「接龍狀況」回覆
   
-  // 保留舊版相容
+  // 保留舊版相容（僅限超級管理員，避免遭一般訊息偽造代發）
   const triggerMatch = text.match(/^🤖 【系統觸發：自動推播】\n([\s\S]*)/);
-  if (triggerMatch) {
+  if (triggerMatch && isSuperAdmin(uid)) {
     const replyText = triggerMatch[1].trim();
     return await client.replyMessage(event.replyToken, { type: 'text', text: replyText });
   }
@@ -6576,15 +6634,14 @@ async function handleEvent(event) {
   // 只允許管理員下達文字指令 (但開放部分查詢指令給一般群友)
   const isAdmin = isSuperAdmin(uid) || isGroupAdmin(uid, gid);
   
+  const isSystemSent = /\n\n\[系統代發\]$/.test(text);
   const cleanText = text.replace(/\n\n\[系統代發\]$/, '').trim();
-  const isPlusMinus = cleanText.match(/(?:^|\s|[(\uff08])[+＋]\s*[1-9]/) || 
-                      cleanText.match(/(?:^|\s|[(\uff08])[-－]\s*[1-9]/) || 
-                      cleanText.match(/[+＋]\s*[1-9](?:\s|$|[)\uff09])/) || 
-                      cleanText.match(/[-－]\s*[1-9](?:\s|$|[)\uff09])/) || 
-                      cleanText.match(/🔄順序更新/) || 
-                      cleanText.match(/💰繳費更新/);
-  const isPublicCommand = text.startsWith('接龍名單') || 
-                          text.startsWith('推播提醒') ||
+  const verifiedSystemAction = isSystemSent ? consumeVerifiedSystemAction(uid, gid, cleanText) : null;
+  const isPlusMinus = !!verifiedSystemAction;
+  const isListCmd = /^接龍名單(?:\s|$)/.test(text);
+  const isMentionPushCmd = /^推播提醒(?:\s|$)/.test(text);
+  const isPublicCommand = isListCmd || 
+                          isMentionPushCmd ||
                           text === '接龍狀態' || 
                           text === '接龍狀況' || 
                           text === '接龍查詢' || 
@@ -6604,8 +6661,12 @@ async function handleEvent(event) {
   }
 
   try {
-    // 1. 接龍開始
-    if (text.startsWith('接龍開始')) {
+    // 1. 接龍開始（僅精準指令或附帶設定欄位時才建立，避免「接龍開始囉！」等閒聊誤建空場次）
+    const isStartCmd = text === '接龍開始' || (
+      /^接龍開始[\s\n]+/.test(text) &&
+      /(?:標題|日期|時間|地點|費用|人數|候補|備註|標籤|名單|匿名名單|發布時間|分區|提醒時間|群組)/.test(text)
+    );
+    if (isStartCmd) {
       const groupMatch = text.match(/群組(?:[:：])?\s*(?:\{|｛)(.*?)(?:\}|｝)/) || text.match(/群組[:：]\s*(\d{4})/);
       let targetGid = gid;
       let isRemote = false;
@@ -6813,7 +6874,9 @@ async function handleEvent(event) {
       }
     }
 
-    if (text.startsWith('接龍結束') || text.startsWith('接龍清空')) {
+    const isClearAllCmd = text === '接龍清空' || /^接龍清空\s+群組/.test(text);
+    const isEndGameCmd = text === '接龍結束' || /^接龍結束\s+\S/.test(text);
+    if (isEndGameCmd || isClearAllCmd) {
       const groupMatch = text.match(/群組(?:[:：])?\s*(?:\{|｛)(.*?)(?:\}|｝)/) || text.match(/群組[:：]\s*(\d{4})/);
       let targetGid = gid;
       if (groupMatch) {
@@ -6825,7 +6888,7 @@ async function handleEvent(event) {
           }
       }
 
-      let keyword = text.replace(/接龍結束|接龍清空/, '');
+      let keyword = text.replace(/^(?:接龍結束|接龍清空)/, '');
       if (groupMatch) keyword = keyword.replace(groupMatch[0], '');
       keyword = keyword.trim();
       
@@ -6835,7 +6898,7 @@ async function handleEvent(event) {
         !g.isManualEnded
       );
       
-      if (text.startsWith('接龍清空') || text === '接龍結束') {
+      if (isClearAllCmd || text === '接龍結束') {
         // 全清
         const count = groupGames.length;
         for(const g of groupGames) {
@@ -6928,7 +6991,7 @@ async function handleEvent(event) {
       return sendTestWithRetry(testMessages);
     }
 
-    if (text.startsWith('群組廣播')) {
+    if (/^群組廣播\s+/.test(text)) {
       const groupMatch = text.match(/群組(?:[:：])?\s*(?:\{|｛)?([a-zA-Z0-9]+)(?:\}|｝)?\s+內容(?:[:：])?\s*([\s\S]*)/);
       if (!groupMatch || !groupMatch[1] || !groupMatch[2]) {
         return client.replyMessage(event.replyToken, { type: 'text', text: '⚠️ 語法錯誤！正確格式為：\n群組廣播 群組: 1234 內容: 您的廣播訊息' });
@@ -6942,7 +7005,7 @@ async function handleEvent(event) {
         return client.replyMessage(event.replyToken, { type: 'text', text: `❌ 找不到代碼為 ${code} 的群組。` });
       }
       
-      if (!isSuperAdminUser && !(groupAdmins[targetGid] && groupAdmins[targetGid].has(uid))) {
+      if (!isSuperAdmin(uid) && !(groupAdmins[targetGid] && groupAdmins[targetGid].has(uid))) {
         return client.replyMessage(event.replyToken, { type: 'text', text: '❌ 您不是目標群組的管理員，無法對該群組發送廣播。' });
       }
 
@@ -6961,8 +7024,8 @@ async function handleEvent(event) {
       return null;
     }
 
-    if (text.startsWith('接龍名單') || text.startsWith('推播提醒') || text === '接龍狀況' || text === '接龍狀態' || text === '接龍查詢' || isPlusMinus) {
-      const isMentionPush = text.startsWith('推播提醒');
+    if (isListCmd || isMentionPushCmd || text === '接龍狀況' || text === '接龍狀態' || text === '接龍查詢' || isPlusMinus) {
+      const isMentionPush = isMentionPushCmd;
       
       if (isMentionPush && !isAdmin) {
           return client.replyMessage(event.replyToken, { type: 'text', text: '❌ 只有管理員可以使用「推播提醒」功能喔！' });
@@ -7008,7 +7071,7 @@ async function handleEvent(event) {
           groupGames = groupGames.filter(g => g.title.includes(keyword));
       }
 
-      if (isPlusMinus) {
+      if (isPlusMinus && !verifiedSystemAction) {
           const hint = extractPlusMinusHint(cleanText);
           // 場次比對只決定要不要回覆，字卡仍須列出全部場次（同「接龍狀況」）
           if (hint && hintLooksLikeSession(hint) && !groupGames.some(g => sessionHintMatches(g, hint))) {
@@ -7028,13 +7091,13 @@ async function handleEvent(event) {
       }
 
       // Generate the status summary bubble
-      const statusBubble = generateStatusBubble(groupGames, liffBaseUrl, cleanText, isPlusMinus);
+      const statusBubble = generateStatusBubble(groupGames, liffBaseUrl, cleanText, isPlusMinus, verifiedSystemAction ? verifiedSystemAction.gameId : '');
 
       // Generate the full carousel (Status Bubble + Detail Bubbles + Mentions)
       const messagesToSend = await generatePushMentionMessages(groupGames, targetGid, isMentionPush, nameToUidMap, statusBubble);
       
-      // If the incoming event is a bump notification and not already a full mention push, append the bump mention message
-      if (!isMentionPush) {
+      // If the incoming event is a verified bump notification and not already a full mention push, append the bump mention message
+      if (!isMentionPush && isPlusMinus) {
         const bumpMentionMsg = await buildBumpMentionMessage(cleanText, groupGames, targetGid, gid);
         if (bumpMentionMsg) {
           messagesToSend.push(bumpMentionMsg);
@@ -7226,9 +7289,13 @@ async function handleEvent(event) {
       };
 
       await sendWithRetry(messagesToSend, targetGid !== gid, targetGid);
+      return null;
     }
     
     if (text === '超級清空') {
+      if (!isSuperAdmin(uid)) {
+        return client.replyMessage(event.replyToken, { type: 'text', text: '❌ 只有超級管理員能使用「超級清空」喔！' });
+      }
       const count = Object.keys(games).length;
       const allKeys = Object.keys(games);
       allKeys.forEach(k => delete games[k]);
@@ -7244,7 +7311,7 @@ async function handleEvent(event) {
         return client.replyMessage(event.replyToken, { type: 'text', text: `Games in memory:\n${myGames || 'none'}\nCurrent GID: ${gid}` });
     }
 
-    if (text.startsWith('接龍修改')) {
+    if (/^接龍修改\s+/.test(text)) {
       const titleMatch = text.match(/標題\s*[:：]?\s*(?:[{\uff5b]([\s\S]*?)[}\uff5d]|([^\n]*?(?=\s*(?:日期|時間|地點|費用|人數|候補|備註|名單|$))))/);
       const dateMatch = text.match(/日期\s*[:：]?\s*(?:[{\uff5b]([\s\S]*?)[}\uff5d]|([^\n]*?(?=\s*(?:標題|時間|地點|費用|人數|候補|備註|名單|$))))/);
       const timeMatch = text.match(/時間\s*[:：]?\s*(?:[{\uff5b]([\s\S]*?)[}\uff5d]|([^\n]*?(?=\s*(?:標題|日期|地點|費用|人數|候補|備註|名單|$))))/);
@@ -7259,6 +7326,8 @@ async function handleEvent(event) {
       
       const limitMatch = text.match(/人數\s*[:：]?\s*(?:[{\uff5b](\d+)[}\uff5d]|(\d+))/);
       const backupMatch = text.match(/候補\s*[:：]?\s*(?:[{\uff5b](\d+)[}\uff5d]|(\d+))/);
+      const hasAnyEditField = !!(titleMatch || dateMatch || timeMatch || locMatch || feeMatch || noteMatch || tagMatch || listMatch || anonMatch || publishMatch || reminderMatch || limitMatch || backupMatch);
+      if (!hasAnyEditField) return null;
       
       // 取出除了 "接龍修改" 與 屬性 以外的文字當作 keyword
       let keyword = text.replace('接龍修改', '').trim();
@@ -7296,6 +7365,7 @@ async function handleEvent(event) {
         }
       }
 
+      const prevAutoTitle = [targetGame.date, targetGame.time, targetGame.location].filter(Boolean).join(' ');
       if (dateMatch) {
         targetGame.date = (dateMatch[1] || dateMatch[2]).trim();
         targetGame.dateIso = extractDateIso('', targetGame.date);
@@ -7307,9 +7377,9 @@ async function handleEvent(event) {
       if (titleMatch) {
          targetGame.title = (titleMatch[1] || titleMatch[2]).trim();
       } else if (dateMatch || timeMatch || locMatch) {
-         // 若修改了其中一項且沒有指定標題，更新自動生成的標題
-         const currentTitleWasAuto = targetGame.title === [targetGame.date, targetGame.time, targetGame.location].filter(Boolean).join(' ');
-         if (targetGame.title === '羽球接龍' || currentTitleWasAuto || true) {
+         // 若原本是自動生成的標題（非自訂標題），才同步更新自動標題
+         const currentTitleWasAuto = targetGame.title === prevAutoTitle;
+         if (targetGame.title === '羽球接龍' || currentTitleWasAuto) {
              const newAuto = [targetGame.date, targetGame.time, targetGame.location].filter(Boolean).join(' ');
              if (newAuto) targetGame.title = newAuto;
          }
