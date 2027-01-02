@@ -19145,7 +19145,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798879690102,
+    "lastActiveTime": 1798881630772,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19165,7 +19165,8 @@
       "Chen H.R.": "Ua4c9b87ae0f49f0e264f14642944a52e",
       "King": "U1302ddcec82bfd0d9b9eba641676ea0a",
       "John": "Uf954376c19d71cbc21ae2a7a2dc4ca84",
-      "周哲儁": "Ud9c980235866b4402d34cdfa250b9aed"
+      "周哲儁": "Ud9c980235866b4402d34cdfa250b9aed",
+      "Andrew Kuo": "Uef488c50ca6ba6bd1d36dc30086b92b1"
     },
     "noteMap": {},
     "allowUserNoteEdit": true,
@@ -19186,13 +19187,21 @@
           "Alice",
           "John",
           "FB 林麒",
-          "周哲儁"
+          "周哲儁",
+          "Andrew Kuo"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "01/02 17:20",
+        "name": "Andrew Kuo",
+        "operator": "Andrew Kuo",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "01/02 16:48",
         "name": "周哲儁",
