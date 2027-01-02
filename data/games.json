@@ -19360,7 +19360,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798882780511,
+    "lastActiveTime": 1798882786295,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19380,7 +19380,9 @@
       "陳呈": true,
       "小金(Chen Pei Hung)": true,
       "Iven": true,
-      "Sharon": true
+      "Sharon": true,
+      "jim": true,
+      "ashley": true
     },
     "uidMap": {
       "謝東霖 Tony": "U9dc6c7ab7d49487c4dcb70caf20195b0",
@@ -19433,8 +19435,8 @@
           "wei",
           "John",
           "FiFi",
-          "賴柚子",
           "jim",
+          "賴柚子",
           "ashley",
           "King"
         ],
