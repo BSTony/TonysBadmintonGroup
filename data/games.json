@@ -19360,7 +19360,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798695120441,
-    "lastActiveTime": 1798882771905,
+    "lastActiveTime": 1798882780511,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19436,13 +19436,19 @@
           "賴柚子",
           "jim",
           "ashley",
-          "King",
-          "曾Jim凱"
+          "King"
         ],
         "fee": "200/230"
       }
     ],
     "history": [
+      {
+        "time": "01/02 17:39",
+        "name": "曾Jim凱",
+        "operator": "謝東霖 Tony",
+        "action": "-1",
+        "section": "報名名單"
+      },
       {
         "time": "01/02 17:39",
         "name": "曾Jim凱",
