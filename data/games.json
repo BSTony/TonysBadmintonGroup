@@ -19145,7 +19145,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798818616974,
+    "lastActiveTime": 1798853372721,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19183,13 +19183,21 @@
           "Kevin",
           "King",
           "Alice",
-          "John"
+          "John",
+          "FB 林麒"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "01/02 09:29",
+        "name": "FB 林麒",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "01/01 23:50",
         "name": "wayne",
