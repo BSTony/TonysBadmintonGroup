@@ -19145,7 +19145,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798895585925,
+    "lastActiveTime": 1798895599717,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19191,13 +19191,21 @@
           "Andrew Kuo",
           "FB 思豪1",
           "FB 思豪2",
-          "FB 思豪3"
+          "FB 思豪3",
+          "FB 思豪4"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "01/02 21:13",
+        "name": "FB 思豪4",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "01/02 21:13",
         "name": "FB 思豪3",
