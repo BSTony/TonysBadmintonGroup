@@ -19145,7 +19145,7 @@
     "tag": "",
     "active": true,
     "startTime": 1798293324959,
-    "lastActiveTime": 1798881630772,
+    "lastActiveTime": 1798895550833,
     "scheduleTime": null,
     "reminderTime": null,
     "scheduleInput": null,
@@ -19188,13 +19188,21 @@
           "John",
           "FB 林麒",
           "周哲儁",
-          "Andrew Kuo"
+          "Andrew Kuo",
+          "FB 思豪1"
         ],
         "fee": "230"
       }
     ],
     "isManualEnded": false,
     "history": [
+      {
+        "time": "01/02 21:12",
+        "name": "FB 思豪1",
+        "operator": "謝東霖 Tony",
+        "action": "+1",
+        "section": "報名名單"
+      },
       {
         "time": "01/02 17:20",
         "name": "Andrew Kuo",
